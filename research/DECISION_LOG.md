@@ -28,3 +28,36 @@
 
 ### Change control
 Do not overwrite existing evidence or silently change the scope. Record material scope or methodology changes here with dates and reasons.
+
+
+## 2026-12-09 — Legacy workspace reconciliation
+
+### README review
+- The previous README's scope and purpose are already covered by the expanded README; the old README was not restored wholesale.
+- Its useful verification checklist has been carried forward into `analysis/VERIFICATION_STATUS.md`.
+- The explicit Rayls scope now includes Rayls Sovereign, Rayls Private Network, Rayls Public Chain, Enygma Sovereign, and Enygma Public as distinct items to investigate.
+- Rayls Public Chain and Enygma Public must not be conflated. Enygma Public remains described as a testnet pilot.
+- Empty legacy files `analysis/comparison-matrix.md` and `analysis/findings-summary.md` add no evidence and are not being restored; their intended roles are covered by the current comparison matrix and findings log.
+
+### Recovered legacy RPC observations
+- `ETH-RPC-LEGACY-001` preserves the prior Ethereum Mainnet RPC JSON snapshot.
+- `RAYLS-PUBLIC-RPC-LEGACY-001` preserves prior Rayls Public Mainnet and Testnet RPC JSON snapshots.
+- Both captures were imported from sanitized JSON; endpoint values were replaced with `[REDACTED]`.
+- Original observation timestamp in both files: 2026-12-09T10:13:25Z. Migration capture timestamps are separately recorded in each capture's metadata.
+- SHA-256 of each imported output was checked against its capture metadata and matched.
+- Both remain PENDING REVIEW. The old observation about unauthenticated Ethereum RPC access is not established because the original endpoint may have contained URL credentials.
+
+### Legacy collector review
+- The recovered `collect_evidence.sh` used POST JSON-RPC calls for `eth_chainId`, `eth_blockNumber`, `eth_getBlockTransactionCountByNumber`, and `web3_clientVersion`.
+- The displayed collector did not explicitly validate HTTP status codes or JSON-RPC error objects before extracting `.result`.
+- Do not treat the collector's prose observations as independently verified conclusions.
+- The old script has not been restored or executed. Its endpoint values were intentionally not copied into the new repository.
+
+### Tooling validation
+- `capture-evidence.sh` passed `bash -n` and two smoke tests in Codespaces.
+- The smoke tests validate the capture helper, not the behavior of Canton, Ethereum, or Rayls.
+- A fresh RPC test was not run; the local `RPC_URL` placeholder was unset.
+
+### Preservation
+- The original stash remains the recovery source for the prior workspace changes.
+- Do not drop the stash until all legacy content has been reviewed and any useful material has been safely migrated.
