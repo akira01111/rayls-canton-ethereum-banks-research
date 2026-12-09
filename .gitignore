@@ -1,0 +1,16 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.seed
+
+# Local/editor artifacts
+.DS_Store
+*.swp
+*.swo
+*.tmp
