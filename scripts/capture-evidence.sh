@@ -254,8 +254,6 @@ register_entry = f"""
 
 > Automated capture only. This record is not a verified finding. Inspect the artifacts and assess what they actually establish.
 """
-with register.open("a", encoding="utf-8") as f:
-    f.write(register_entry)
 
 pending = root / "analysis" / "PENDING_FINDINGS.md"
 pending_entry = f"""
@@ -266,14 +264,30 @@ pending_entry = f"""
 - **Proposed claim (unverified):** {claim}
 - **Review status:** {status}
 - **Captured (UTC):** {date}
-- **Evidence:** [stdout.txt]({artifact}) · [metadata.json]({metadata})
+- **Evidence:** [stdout.txt](../{artifact}) · [metadata.json](../{metadata})
 - **Source URL(s):**
 {source_bullets(data['source_urls'])}
 
 Review the raw output before interpreting or promoting this item. Command exit code: {data['exit_code']}.
 """
-with pending.open("a", encoding="utf-8") as f:
-    f.write(pending_entry)
+
+def insert_before_end_marker(path, marker, entry):
+    text = path.read_text(encoding="utf-8")
+    if marker not in text:
+        raise SystemExit(f"Required insertion marker missing from {path}")
+    text = text.replace(marker, entry + "\n" + marker, 1)
+    path.write_text(text, encoding="utf-8")
+
+insert_before_end_marker(
+    register,
+    "<!-- AUTO-EVIDENCE-REGISTER:END -->",
+    register_entry,
+)
+insert_before_end_marker(
+    pending,
+    "<!-- AUTO-PENDING-FINDINGS:END -->",
+    pending_entry,
+)
 PY
 
 echo "Evidence captured: ${EVIDENCE_ID}"
