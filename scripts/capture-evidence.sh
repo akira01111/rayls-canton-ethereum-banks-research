@@ -271,10 +271,11 @@ pending_entry = f"""
 Review the raw output before interpreting or promoting this item. Command exit code: {data['exit_code']}.
 """
 
-def insert_before_end_marker(path, marker, entry):
+def insert_before_end_marker(path, marker, entry, placeholder):
     text = path.read_text(encoding="utf-8")
     if marker not in text:
         raise SystemExit(f"Required insertion marker missing from {path}")
+    text = text.replace(placeholder, "", 1)
     text = text.replace(marker, entry + "\n" + marker, 1)
     path.write_text(text, encoding="utf-8")
 
@@ -282,11 +283,13 @@ insert_before_end_marker(
     register,
     "<!-- AUTO-EVIDENCE-REGISTER:END -->",
     register_entry,
+    "_No captured evidence yet.\n",
 )
 insert_before_end_marker(
     pending,
     "<!-- AUTO-PENDING-FINDINGS:END -->",
     pending_entry,
+    "_No pending findings yet.\n",
 )
 PY
 
