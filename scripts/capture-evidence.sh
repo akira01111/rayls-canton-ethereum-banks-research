@@ -316,7 +316,7 @@ pending_entry = f"""
 - **Proposed claim (unverified):** {claim}
 - **Review status:** {status}
 - **Captured (UTC):** {date}
-- **Evidence:** [stdout.txt](../{artifact}) · [metadata.json](../{metadata})
+- **Evidence:** [stdout.txt]({pending_artifact}) · [metadata.json]({pending_metadata})
 - **Source URL(s):**
 {source_bullets(data['source_urls'])}
 
