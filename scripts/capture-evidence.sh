@@ -182,6 +182,55 @@ out_dir = root / os.environ["REL_DIR"]
 sources_text = os.environ.get("SOURCE_URLS_TEXT", "")
 sources = [line for line in sources_text.splitlines() if line.strip()]
 
+def safe_command_args(args):
+    safe = []
+    redact_next = False
+    endpoint_flags = {"--rpc-url", "--url", "--endpoint", "--api-url", "--websocket-url"}
+    secret_flags = {"--api-key", "--apikey", "--token", "--password", "--secret",
+                    "--private-key", "--authorization", "--auth", "--bearer", "--project-id"}
+    for arg in args:
+        low = arg.lower()
+        if redact_next:
+            # Keep the endpoint host for context, but never store path/query credentials.
+            if "://" in arg:
+                from urllib.parse import urlsplit
+                try:
+                    parsed = urlsplit(arg)
+                    host = parsed.hostname or ""
+                    if parsed.port:
+                        host += f":{parsed.port}"
+                    safe.append(f"{parsed.scheme}://{host}/[PATH-REDACTED]" if host else "[REDACTED]")
+                except ValueError:
+                    safe.append("[REDACTED]")
+            else:
+                safe.append("[REDACTED]")
+            redact_next = False
+            continue
+        if low in endpoint_flags or low in secret_flags:
+            safe.append(arg)
+            redact_next = True
+            continue
+        matched = next((flag for flag in endpoint_flags | secret_flags if low.startswith(flag + "=")), None)
+        if matched:
+            safe.append(matched + "=[REDACTED]")
+            continue
+        # Redact URL path, query, and user info if a URL is passed positionally.
+        if "://" in arg:
+            from urllib.parse import urlsplit
+            try:
+                parsed = urlsplit(arg)
+                host = parsed.hostname or ""
+                if parsed.port:
+                    host += f":{parsed.port}"
+                safe.append(f"{parsed.scheme}://{host}/[PATH-REDACTED]" if host else "[REDACTED URL]")
+            except ValueError:
+                safe.append("[REDACTED URL]")
+            continue
+        safe.append(arg)
+    return safe
+
+safe_command = safe_command_args(command)
+
 data = {
     "evidence_id": os.environ["EVIDENCE_ID"],
     "project": os.environ["PROJECT"],
@@ -189,7 +238,7 @@ data = {
     "claim_to_review": os.environ["CLAIM"],
     "review_status": "PENDING REVIEW",
     "capture_mode": os.environ["CAPTURE_MODE"],
-    "command_argv": command,
+    "command_argv": safe_command,
     "source_urls": sources,
     "started_at_utc": os.environ["START_UTC"],
     "ended_at_utc": os.environ["END_UTC"],
