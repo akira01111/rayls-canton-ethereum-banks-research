@@ -230,9 +230,12 @@ title = clean(data["title"])
 claim = clean(data["claim_to_review"])
 date = clean(data["started_at_utc"])
 status = "PENDING REVIEW"
-artifact = f"{rel_dir}/stdout.txt"
-stderr = f"{rel_dir}/stderr.txt"
-metadata = f"{rel_dir}/metadata.json"
+raw_rel_dir = rel_dir.removeprefix("evidence/")
+artifact = f"{raw_rel_dir}/stdout.txt"
+stderr = f"{raw_rel_dir}/stderr.txt"
+metadata = f"{raw_rel_dir}/metadata.json"
+pending_artifact = f"../{rel_dir}/stdout.txt"
+pending_metadata = f"../{rel_dir}/metadata.json"
 command = " ".join(data["command_argv"]) or "(not recorded)"
 
 register = root / "evidence" / "EVIDENCE_REGISTER.md"
