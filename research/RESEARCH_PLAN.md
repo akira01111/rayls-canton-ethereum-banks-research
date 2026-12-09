@@ -50,7 +50,9 @@ Evaluate Canton Network and Ethereum against institutional banking requirements,
 - What are the trade-offs around composability, public settlement, privacy, and operational control?
 
 ### D. Rayls
-- Distinguish Rayls Sovereign, Rayls Private Network, Enygma Sovereign, and Enygma Public. Do not conflate products or environments.
+- Investigate Rayls Sovereign, Rayls Private Network, Rayls Public Chain, Enygma Sovereign, and Enygma Public as distinct components/environments. Do not conflate products or environments.
+- Treat these names as research scope, not as verified descriptions of architecture or capability. Establish each role from primary sources.
+- In particular, keep Rayls Public Chain distinct from Enygma Public; Enygma Public must be described as a testnet pilot.
 - Verify the architecture and claims against primary documentation, source code, deployed contracts, explorers, or reproducible tests.
 - State where Rayls fits and where Canton/Ethereum may be better suited.
 - Treat testnet behavior as testnet evidence, not proof of mainnet production behavior.
@@ -126,7 +128,9 @@ Only create a folder/file when it has actual content to hold; do not add empty d
 ## 9. Current status and blockers
 
 - Repository access and initial setup verified.
-- No Canton, Ethereum, or Rayls technical claims have yet been independently re-verified for this project.
+- Legacy Ethereum Mainnet and Rayls Public Mainnet/Testnet RPC snapshots have been recovered and captured as PENDING REVIEW; they are not yet adjudicated technical findings.
+- The legacy collector method has been inspected at a high level; explicit HTTP-status and JSON-RPC error validation were not present in the displayed collector.
+- No Canton, Ethereum, or Rayls technical claims have yet been adjudicated as verified findings for this project.
 - No comparison matrix has been populated with adjudicated findings.
 - No independent experiment has been selected or completed.
 - No article draft has been written.
