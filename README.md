@@ -32,10 +32,15 @@ Rayls is included as a third architectural option, not as the predetermined winn
 
 Product and environment boundaries matter:
 
+The research will keep these Rayls components and environments distinct:
+
 - **Rayls Sovereign**
 - **Rayls Private Network**
+- **Rayls Public Chain**
 - **Enygma Sovereign**
 - **Enygma Public** — treated as a testnet pilot, not represented as a production mainnet system.
+
+These names define the research scope; their architecture, roles, and capabilities still need to be established from primary evidence. In particular, Rayls Public Chain must not be conflated with Enygma Public.
 
 Privacy claims will be described precisely. Where relevant, the guiding distinction is: **“shielded from the public, not from the auditor.”** The research will specify what an auditor can see and what the available evidence does—and does not—demonstrate.
 
@@ -69,7 +74,8 @@ Evidence uses six labels: `VERIFIED FACT`, `OFFICIAL CLAIM`, `INDEPENDENT OBSERV
 │   ├── COMPARISON_MATRIX.md
 │   ├── FINDINGS_LOG.md
 │   ├── PENDING_FINDINGS.md
-│   └── OPEN_QUESTIONS.md
+│   ├── OPEN_QUESTIONS.md
+│   └── VERIFICATION_STATUS.md
 ├── experiments/
 │   └── EXPERIMENT_LOG.md
 ├── drafts/
@@ -144,7 +150,7 @@ The metadata records the command arguments, source URLs, UTC timestamps, exit co
 
 The research question, methodology, source/evidence registers, comparison matrix, review workflow, experiment log, and article outline have been created. Technical claims, comparison results, and independent experiments have not yet been adjudicated. No winner has been selected.
 
-Start with the [research plan](research/RESEARCH_PLAN.md), use the [source register](sources/SOURCE_REGISTER.md) and [evidence register](evidence/EVIDENCE_REGISTER.md), and record unresolved issues in [open questions](analysis/OPEN_QUESTIONS.md).
+Start with the [research plan](research/RESEARCH_PLAN.md), use the [source register](sources/SOURCE_REGISTER.md) and [evidence register](evidence/EVIDENCE_REGISTER.md), track check completion in [verification status](analysis/VERIFICATION_STATUS.md), and record unresolved issues in [open questions](analysis/OPEN_QUESTIONS.md).
 
 ## Intended output
 
