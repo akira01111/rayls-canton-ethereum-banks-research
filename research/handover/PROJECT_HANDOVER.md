@@ -19,7 +19,7 @@
 The remote repair branch records:
 - 31 source IDs.
 - 12 adjudicated findings for Workflows 1 and 2.
-- 12 evidence IDs.
+- 16 Evidence Register records: 12 research-related records plus 2 legacy RPC snapshots and 2 capture-tool smoke tests. The reconciliation crosswalk covers the 12 records relevant to the bank-workflow findings.
 - Evidence reconciliation crosswalk.
 - Workflow 1 and Workflow 2 comparison summaries for Canton and Ethereum Mainnet.
 - Three workflows and the 13 technical dimensions retained as scope.

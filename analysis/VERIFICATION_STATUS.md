@@ -12,7 +12,7 @@
 | Workflow 3 — confidential institutional transfers | NOT STARTED | OPEN_QUESTIONS.md | Actor-by-actor visibility, auditor/regulator access, key custody, roles and independent checks. |
 | Source Register | POPULATED | 31 source IDs | Restore SRC-CAN-010 URL; verify mutable/unpinned documentation locators before publication. |
 | Findings Log | POPULATED | 12 findings | Do not upgrade official claims without transaction/deployment evidence. |
-| Evidence Register | RECONCILED AT INDEX LEVEL | 12 evidence IDs | Import original local evidence bytes and recompute hashes in repository. |
+| Evidence Register | RECONCILED AT INDEX LEVEL | 16 records: 12 research records + 2 legacy RPC snapshots + 2 tooling smoke tests | Import original local evidence bytes and recompute hashes in repository. |
 | Evidence reconciliation | CREATED | analysis/EVIDENCE_RECONCILIATION.md | Obtain full Tokenomics outcome, recover CantonNews URL and import raw captures. |
 | Comparison Matrix | WORKFLOW 1–2 POPULATED | analysis/COMPARISON_MATRIX.md | 13 technical dimensions and Workflow 3 remain TBD. Rayls cells remain unadjudicated. |
 | Original independent on-chain observation | NOT YET ESTABLISHED | No independent transaction finding | Inspect and record a reproducible transaction, contract or RPC check linked to the bank workflow. |
@@ -25,6 +25,7 @@ On 12 Dec 2026, the user reported:
 - All eight stderr files were empty.
 - Original ICMA PDF hash matched.
 - Three SG-specific evidence files dated 12 Dec had recorded SHA-256 values.
+- The earlier Evidence Register also listed two 9 Dec legacy RPC snapshots and two capture-helper smoke tests. Smoke tests validate tooling only, not protocol behavior.
 
 These results are transcribed from the project handover. They have not been recalculated from original raw files in this remote repair. The source bytes must be migrated from Codespaces and hashes recomputed after transfer.
 

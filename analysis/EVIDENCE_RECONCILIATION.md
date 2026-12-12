@@ -5,9 +5,11 @@
 
 ## Summary
 
-- Eight primary captures were recorded on 11 December 2026.
+- Eight primary Workflow 1–2 source captures were recorded on 11 December 2026.
+- Two legacy RPC snapshots and two capture-helper smoke tests were captured on 9 December 2026. These are indexed separately and do not support the adjudicated bank-workflow findings.
 - Three SG-specific evidence records were recorded on 12 December 2026.
 - One additional Tokenomics Outcomes notice excerpt was reviewed during this repair on 12 December 2026.
+- The Evidence Register therefore indexes 16 records in total: 12 research-related records plus two legacy RPC snapshots and two tooling smoke tests; the reconciliation crosswalk intentionally contains only the 12 records relevant to current findings.
 - The user reported matching hashes for the original eight captures and three SG artifacts. The hash values are transcribed from the handover and have not been recalculated from the raw files here.
 - Original raw bytes are not present in the remote base branch. The local-to-remote artifact migration remains open.
 - A hash match verifies artifact integrity only, not the truth of the underlying institutional claim.
