@@ -1,45 +1,44 @@
 # Institutional Comparison Matrix
 
-**Research question:** Canton vs Ethereum for banks: which is better?
-
-This matrix is a working analysis tool, not a scorecard. Do not assign winners until evidence supports a use-case-specific conclusion. Cite source IDs and evidence IDs in every populated cell.
+**Research question:** Canton vs Ethereum for banks: which is better?  
+**Checkpoint:** 12 December 2026  
+This is a working evidence matrix, not a scorecard. The comparison is workflow-specific. Rayls remains a third architectural reference and must not be conflated with Ethereum Mainnet.
 
 ## Comparison guardrails
 
-- Compare the same capability and scope. Do not treat Ethereum Mainnet, private EVM deployments, and L2s as one architecture.
-- Distinguish protocol-level properties from application-level features and deployment choices.
-- Separate documented design, official claims, observed behavior, and inference.
-- Mark missing evidence as **UNKNOWN / NOT VERIFIED** instead of guessing.
-- Include trust assumptions, operational dependencies, and limitations—not only feature presence.
+- Compare equivalent workflows, not brand names or marketing claims.
+- Separate asset ledger, cash rail, legal instrument, issuer/custodian and operator.
+- Distinguish protocol properties from application logic, operator deployment and legal arrangements.
+- Cite source and finding IDs in every populated assessment.
+- Mark absent support as UNKNOWN / NOT VERIFIED. Do not turn a requirement into a platform capability.
+- Do not assign a universal winner or numeric score before all workflows and relevant dimensions are adjudicated.
 
-## Matrix
+## Banking workflow assessment
 
-| Dimension | Canton Network | Ethereum Mainnet | Rayls | Evidence / caveats |
-| --- | --- | --- | --- | --- |
-| Network and participation model | TBD | TBD | TBD | |
-| Transaction and state visibility | TBD | TBD | TBD | |
-| Privacy model and confidentiality boundary | TBD | TBD | TBD | |
-| Identity and permissioning | TBD | TBD | TBD | |
-| Governance and operational control | TBD | TBD | TBD | |
-| Auditor / regulator access | TBD | TBD | TBD | |
-| Smart-contract model and developer tooling | TBD | TBD | TBD | |
-| Interoperability and cross-network coordination | TBD | TBD | TBD | |
-| Settlement and finality assumptions | TBD | TBD | TBD | |
-| Deployment and infrastructure responsibilities | TBD | TBD | TBD | |
-| Security and trust assumptions | TBD | TBD | TBD | |
-| Production maturity and available evidence | TBD | TBD | TBD | |
-| Limitations and unresolved questions | TBD | TBD | TBD | |
+| Banking workflow | Canton Network | Ethereum Mainnet | Rayls | Evidence and confidence |
+|---|---|---|---|---|
+| **1. Wholesale interbank payments and settlement** | Officially announced cross-border intraday repo activity includes a tokenized Gilt repo using LSEG DiSH Cash. ICMA describes DiSH Cash as commercial-bank deposits held through a trust/prefunding structure. This is a cash-leg example, not proof of central-bank-money settlement or all-purpose Canton cash. Canton-specific USDCx redemption rights remain unverified. | J.P. Morgan announced JPMD as a USD deposit token brought to Ethereum L1 for institutional clients. This is an official launch claim; no token contract, on-chain transfer, interbank settlement or deposit agreement was independently inspected. Circle USDC redemption rights outside the EEA depend on customer type and Circle Mint access. | NOT ADJUDICATED for this workflow. Do not infer bank settlement suitability from architecture docs alone. | Canton: FND-CAN-DISH-001/002; FND-CAN-USDCX-001. Ethereum: FND-ETH-JPMD-001; FND-ETH-USDC-001. Evidence/source: CAN-DISH-PR-001, CAN-DISH-ICMA-001, ETH-JPMD-001, CAN-USDCX-TERMS-001, ETH-USDC-TERMS-001. No like-for-like independently verified wholesale settlement yet. |
+| **2. Tokenized assets and collateral lifecycle** | SG announced a controlled USD 10m tokenized U.S. Treasury collateral-acceptance transaction on Canton. CIP-0115 separates collateral acceptance, agent/principal repo and EURCV/USDCV production milestones. A 9 Dec Tokenomics outcome excerpt records approval language and a weight-1 request for SG Forge USDCV/EURCV, consistent with the separate stablecoin milestone; the underlying transaction proof is not exposed in the indexed excerpt. Do not infer repo completion from collateral acceptance. | NRW.BANK / DZ BANK announced a tokenized eWpG bond on public Ethereum with central-bank-money payment through Pontes using DvP. This is an asset issuance/purchase with an external cash-settlement rail, not proof of Ethereum-native central-bank money or a like-for-like collateral workflow. | NOT ADJUDICATED for this workflow. DTCC lists Canton and a private Hyperledger Besu integration; private Besu is not Ethereum Mainnet and not evidence of Rayls fit. | Canton: FND-CAN-SG-CIP-0115-001/002; FND-CAN-SG-COLLATERAL-001; FND-CAN-SG-COLLATERAL-DUPLICATE-001; FND-CAN-DISH-001. Ethereum: FND-ETH-NRWBANK-001; FND-CROSS-ECB-PONTES-001. Cross: FND-CROSS-DTCC-TOKENIZATION-001. Duplicate SG milestone remains UNKNOWN. |
+| **3. Confidential institutional payments and asset transfers** | **Documented design fit:** sub-transaction views limit contract content to entitled stakeholders. Auditors can be observers or use application-defined audit choices; this is not automatic network-wide access. Synchronizer routing/ordering metadata remains visible, and divulgence must be managed. | **Base-layer transparency:** standard transaction fields and state changes are publicly propagated. Ethereum Mainnet does not provide native confidentiality for ordinary L1 transactions; privacy systems are separate applications/layers. PoS finality is checkpoint/economic finality, not legal discharge of a bank obligation. | **Two distinct models:** Enygma Sovereign hides ordinary transfer details from peer members, but operator/auditor sees cross-Hub traffic and has separate token-freeze powers; internal Sovereign-chain activity stays outside that Hub view. Enygma Public hides sender/recipient/amount from public observers, while one deployment auditor sees every shielded payment. Enygma Public remains testnet with test tokens of no value. | Canton: FND-CAN-W3-PRIVACY-001; FND-CAN-W3-AUDIT-001. Ethereum: FND-ETH-W3-TRANSPARENCY-001; FND-ETH-POS-FINALITY-001. Rayls: FND-RAY-W3-SOV-001; FND-RAY-W3-PUB-001; FND-RAY-W3-CRYPTO-001. Evidence: W3-PRIMARY-DOCS-001. Documentation-level only; production deployments and independent transaction behavior remain unverified. |
 
-## Use-case assessment
+## Thirteen technical dimensions — adjudication status
 
-| Banking workflow | Requirements that matter most | Canton fit | Ethereum fit | Rayls fit | Evidence and confidence |
-| --- | --- | --- | --- | --- | --- |
-| Inter-institution asset transfer | To be assessed | TBD | TBD | TBD | |
-| Tokenized assets and lifecycle workflows | To be assessed | TBD | TBD | TBD | |
-| Private stablecoin payments with audit | To be assessed | TBD | TBD | TBD | |
-| Shared liquidity / public composability | To be assessed | TBD | TBD | TBD | |
-| Institution-controlled private execution | To be assessed | TBD | TBD | TBD | |
+| Dimension | Canton Network | Ethereum Mainnet | Rayls | What must be established |
+|---|---|---|---|---|
+| 1. Network and participation model | TBD | TBD | TBD | Roles, validators/operators, permission model, application boundaries. |
+| 2. Transaction and state visibility | Canton: sub-transaction views go to entitled participants; synchronizer receives encrypted content but routing/ordering metadata is documented as visible (FND-CAN-W3-PRIVACY-001). | Ethereum: standard L1 transaction fields and state changes are publicly propagated (FND-ETH-W3-TRANSPARENCY-001). | Rayls: Enygma Sovereign peers see selected Hub metadata while operator decrypts cross-Hub content; Enygma Public exposes event/commitment metadata publicly but shields sender/recipient/amount from public observers (FND-RAY-W3-SOV-001; FND-RAY-W3-PUB-001). | Evidence W3-PRIMARY-DOCS-001. Documentation-level only; deployment logs/configuration not inspected. |
+| 3. Privacy and confidentiality boundary | Canton: stakeholder-based sub-transaction privacy; divulgence can widen visibility when contracts are fetched in a transaction (FND-CAN-W3-PRIVACY-001). | Ethereum Mainnet: no native confidentiality for ordinary L1 transaction fields/state; external privacy solutions are separate systems (FND-ETH-W3-TRANSPARENCY-001). | Enygma Sovereign: private from peer members, not from Private Network operator for cross-Hub activity. Enygma Public: shielded from public, not from deployment auditor (FND-RAY-W3-SOV-001; FND-RAY-W3-PUB-001). | Evidence W3-PRIMARY-DOCS-001. Keep the two Enygma editions separate. |
+| 4. Identity and permissioning | TBD | TBD | TBD | Identity binding, roles, authorization and revocation. |
+| 5. Governance and operational control | TBD | TBD | TBD | Admission, upgrades, emergency powers and accountability. |
+| 6. Auditor / regulator access | Canton: auditor can be explicitly declared as observer; non-consuming audit choices can return selected data. Scope depends on Daml application design (FND-CAN-W3-AUDIT-001). | Ethereum Mainnet: cited base-layer docs establish public data, not a native designated institutional auditor role/key; application audit controls remain unassessed. | Enygma Sovereign: docs identify operator as auditor, no separate/scoped key; it reads cross-Hub traffic but cannot spend. Freeze is a separate Hub role. Enygma Public: one auditor per deployment reads all shielded payments but cannot spend or freeze (FND-RAY-W3-SOV-001; FND-RAY-W3-PUB-001). | Evidence W3-PRIMARY-DOCS-001. Legal authority, regulator onboarding and deployed permissions remain open. |
+| 7. Smart-contract model and developer tooling | TBD | TBD | TBD | Execution environment, languages, upgrade and testing. |
+| 8. Interoperability and cross-network coordination | TBD | TBD | TBD | Atomicity, messaging, bridges, sequencing and trust assumptions. |
+| 9. Settlement asset, liquidity and finality | TBD | PoS protocol finality uses checkpoint supermajority; reverting finalized history has a severe slashing condition. Legal settlement, cash asset, redemption and default remain separate (FND-ETH-POS-FINALITY-001). | TBD | Evidence W3-PRIMARY-DOCS-001. Updates only Ethereum consensus finality, not the full settlement/liquidity dimension. |
+| 10. Deployment and infrastructure responsibilities | TBD | TBD | TBD | Who operates nodes, keys, APIs, relayers and monitoring. |
+| 11. Security, resilience and third-party dependencies | TBD | TBD | Rayls docs map ML-KEM-768 to view keys/key agreement but state Groth16/BN254 proofs and Pedersen commitments are not quantum-resistant; open-source single-party setup is for development/testing, with multi-party ceremony expected for production (FND-RAY-W3-CRYPTO-001). | Evidence W3-PRIMARY-DOCS-001. No independent crypto audit or production setup review. |
+| 12. Production maturity and available evidence | TBD | TBD | Enygma Public is documented as live on testnet with test tokens of no value. This review did not independently verify production Enygma Sovereign deployment/transaction (FND-RAY-W3-PUB-001; FND-RAY-W3-SOV-001). | Evidence W3-PRIMARY-DOCS-001. Product documentation is not independent adoption evidence. |
+| 13. Limitations and unresolved questions | TBD | TBD | TBD | Known trade-offs, blockers and evidence gaps. |
 
-## Decision record
+## Provisional conclusion
 
-Do not write an overall conclusion here until the evidence has been adjudicated in `FINDINGS_LOG.md`. A final answer must explain **better for which bank, workflow, and constraints**.
+The current evidence does not justify declaring one platform better for all bank workflows. The Workflow 3 documentation review indicates that Canton, Ethereum Mainnet and Rayls make different trade-offs around peer confidentiality, operator visibility and auditor access. These are documented design distinctions, not a production-equivalence test. Complete deployment-specific checks, remaining technical dimensions and open legal/operational questions before drafting a comparative ranking.

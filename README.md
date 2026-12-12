@@ -1,165 +1,78 @@
-# Canton vs Ethereum for Banks: Where Does Rayls Fit?
+# Canton vs Ethereum for Banks — Where Does Rayls Fit?
 
-Independent research comparing Canton Network, Ethereum, and Rayls for institutional banking workflows.
+Independent, evidence-led research comparing Canton Network and Ethereum Mainnet across institutional banking workflows, with Rayls assessed as a separate third architectural reference.
 
-> **Research question:** [Canton vs Ethereum for banks: which is better?](research/RESEARCH_PLAN.md)
+> **Research question:** Canton vs Ethereum for banks: which is better?
 
-## Why this research exists
+## Research objective
 
-Banks evaluating blockchain infrastructure face a practical question: which network model best fits the way they need to move assets, coordinate with other institutions, protect sensitive information, and meet audit and compliance requirements?
+Banks do not choose a blockchain in isolation. They choose an architecture, settlement asset, legal arrangement, governance model and operational perimeter for a specific workflow. This project therefore avoids declaring a universal winner and compares evidence by use case.
 
-There is no single answer for every bank or workflow. A network designed for shared financial applications may make different trade-offs from a public blockchain or a private EVM environment.
+## Scope
 
-This project compares those trade-offs using technical documentation, source code, on-chain evidence where available, and documented independent checks. It compares Canton and Ethereum first, then assesses where Rayls may fit—and where another approach may be more suitable.
+### Primary platforms
+- Canton Network.
+- Ethereum Mainnet.
 
-The goal is not to declare a marketing winner. It is to produce a fair, evidence-led analysis that a technically informed reader or financial-institution professional can inspect and challenge.
+### Third architectural reference
+Rayls is assessed separately through Rayls Sovereign, Rayls Private Network, Rayls Public Chain, Enygma Sovereign and Enygma Public. Do not conflate these components. A private EVM or private Hyperledger Besu network is not Ethereum Mainnet. Enygma Public testnet evidence is not mainnet production evidence.
 
-## What the research examines
+### Banking workflows
+1. Wholesale interbank payments and settlement.
+2. Tokenized assets and collateral lifecycle.
+3. Confidential institutional payments and asset transfers.
 
-- **Privacy and data visibility:** What information is visible, to whom, and under which conditions?
-- **Governance and control:** Who can participate, operate infrastructure, and authorize activity?
-- **Auditability and compliance:** What can an auditor or other authorized party inspect?
-- **Smart contracts and execution:** What programming and execution models are available?
-- **Interoperability:** How can institutions and applications coordinate across networks?
-- **Settlement and operations:** What assumptions, dependencies, and operational responsibilities does each design introduce?
-- **Evidence and maturity:** Which capabilities are documented, independently observed, or still unverified?
+## Current research checkpoint — 12 December 2026
 
-The analysis distinguishes Ethereum Mainnet from private or permissioned EVM deployments, and distinguishes Rayls' different networks and products rather than treating them as interchangeable.
+- **Source Register:** 31 source IDs.
+- **Findings Log:** 12 adjudicated findings across Workflows 1 and 2.
+- **Evidence Register:** 16 records — 12 research-related records, 2 legacy RPC snapshots and 2 capture-tool smoke tests. The four 9 Dec RPC/tooling evidence sets are now mirrored in this branch. Eight 11 Dec Workflow 1–2 source captures and three SG raw artifacts remain in the submitted transfer archive and are not part of this commit; the Tokenomics observation note remains an indexed-excerpt note.
+- **Evidence Reconciliation:** Crosswalk links the eight original captures, three SG captures and the later Tokenomics Outcomes excerpt to findings.
+- **Comparison Matrix:** Workflow 1 and 2 Canton/Ethereum evidence summaries are populated. Workflow 3 and all 13 technical-dimension rows remain open. Rayls findings remain unadjudicated.
+- **Open Questions:** SG milestone duplication, stablecoin milestone proof, repo deliverables, legal settlement finality, and Workflow 3 privacy/control questions remain open.
+- **No winner selected.** Findings are not a scorecard.
 
-## How Rayls is evaluated
+A 9 Dec 2026 Tokenomics Outcomes notice excerpt records approval language and a weight-1 request relating to SG Forge's USDCV/EURCV deployment under CIP-0115. This is recorded as an official notice excerpt, not independent transaction verification; the underlying transaction hash/value was not available in the indexed excerpt.
 
-Rayls is included as a third architectural option, not as the predetermined winner. Relevant claims will be checked against primary documentation, source code, deployed contracts, explorers, and reproducible tests where accessible.
+## Evidence principles
 
-Product and environment boundaries matter:
+1. Prefer primary protocol documentation, source code, contracts, explorers, governance and operator records.
+2. Record exact locators and retrieval/check dates.
+3. Distinguish verified document contents, official claims, independent observations, inference, unknowns and contradictions.
+4. Keep protocol behavior separate from application features, deployment configuration and legal agreements.
+5. A hash proves byte integrity, not factual truth.
+6. Do not infer legal finality, redemption rights, production adoption or transaction completion from a product page or press release.
+7. Do not double-count SG's July and November collateral disclosures until a unique transaction is established.
 
-The research will keep these Rayls components and environments distinct:
-
-- **Rayls Sovereign**
-- **Rayls Private Network**
-- **Rayls Public Chain**
-- **Enygma Sovereign**
-- **Enygma Public** — treated as a testnet pilot, not represented as a production mainnet system.
-
-These names define the research scope; their architecture, roles, and capabilities still need to be established from primary evidence. In particular, Rayls Public Chain must not be conflated with Enygma Public.
-
-Privacy claims will be described precisely. Where relevant, the guiding distinction is: **“shielded from the public, not from the auditor.”** The research will specify what an auditor can see and what the available evidence does—and does not—demonstrate.
-
-## Research principles
-
-1. **Primary sources first.** Prefer protocol specifications, technical documentation, source code, deployed contracts, and explorers.
-2. **Traceable claims.** Important facts and numbers must link to the evidence supporting them.
-3. **Separate evidence from interpretation.** Do not present project statements, inference, or assumptions as independently verified facts.
-4. **Record uncertainty.** Missing, ambiguous, or conflicting evidence stays visible in the research record.
-5. **Compare like with like.** Explain when systems operate at different architectural layers or solve different problems.
-6. **Document independent checks.** Record the method, environment, result, and limitations of each inspection or experiment.
-7. **No predetermined winner.** Conclusions must follow from the use case and evidence.
-
-Evidence uses six labels: `VERIFIED FACT`, `OFFICIAL CLAIM`, `INDEPENDENT OBSERVATION`, `INFERENCE`, `UNKNOWN / NOT VERIFIED`, and `CONTRADICTION`. A terminal output captured by the helper starts as `PENDING REVIEW`; it is not automatically a verified finding.
-
-## Repository structure
-
-```text
-.
-├── README.md
-├── research/
-│   ├── RESEARCH_PLAN.md
-│   └── DECISION_LOG.md
-├── sources/
-│   └── SOURCE_REGISTER.md
-├── evidence/
-│   ├── EVIDENCE_REGISTER.md
-│   └── raw-data/
-│       └── README.md
-├── analysis/
-│   ├── COMPARISON_MATRIX.md
-│   ├── FINDINGS_LOG.md
-│   ├── PENDING_FINDINGS.md
-│   ├── OPEN_QUESTIONS.md
-│   └── VERIFICATION_STATUS.md
-├── experiments/
-│   └── EXPERIMENT_LOG.md
-├── drafts/
-│   └── ARTICLE_OUTLINE.md
-├── publication/
-│   ├── PUBLICATION_LOG.md
-│   └── DISCOVERABILITY_CHECKS.md
-└── scripts/
-    └── capture-evidence.sh
-```
+## Repository map
 
 | Location | Purpose |
-| --- | --- |
-| `research/` | Research scope, methodology, and decisions. |
-| `sources/` | Register of primary and secondary sources, with exact locators and checked dates. |
-| `evidence/` | Evidence index and raw command/document outputs. |
-| `analysis/` | Comparison matrix, reviewed findings, pending claims, and unresolved questions. |
-| `experiments/` | Reproducible checks, procedures, results, and limitations. |
-| `drafts/` | Article outline and later draft revisions. |
-| `publication/` | Canonical publication links and post-publication discoverability checks. |
-| `scripts/` | Small tools that preserve repeatable evidence-capture workflows. |
+|---|---|
+| research/ | Scope, requirements baseline, decision history and handover |
+| sources/ | Source Register |
+| evidence/ | Evidence Register and raw artifacts |
+| analysis/ | Findings, reconciliation, matrix, open questions and verification status |
+| experiments/ | Reproducible checks and experiment log |
+| drafts/ | Long-form article work |
+| publication/ | Publication and discoverability records |
+| scripts/ | Evidence capture and validation helpers |
 
-Folders and files are created as the work requires them; empty placeholder directories are avoided.
+## Exporting local raw evidence for review
 
-## Capturing Bash results automatically
+The original capture files and uncommitted edits remain in the Codespaces working tree. Run `scripts/package-evidence-transfer.sh` from the repository root to export the tracked diff, Git status, all non-ignored untracked files (including raw evidence), and a SHA-256 manifest into `research-workspace-transfer-2026-12-12.tar.gz`. It does not stage, commit, push, stash, switch branches, reset or merge. Inspect the archive for credentials/secrets before sharing it; do not add the transfer archive to Git.
 
-The capture helper runs a command (or imports an existing output file), preserves its output, and appends an evidence entry to both the evidence register and pending-findings inbox.
+## Start here
 
-Run commands from a local clone of this repository:
+1. Read research/RESEARCH_PLAN.md.
+2. Review research/INSTITUTIONAL_REQUIREMENTS.md.
+3. Use sources/SOURCE_REGISTER.md and evidence/EVIDENCE_REGISTER.md.
+4. Read analysis/FINDINGS_LOG.md and analysis/EVIDENCE_RECONCILIATION.md before using any conclusion.
+5. Check analysis/OPEN_QUESTIONS.md and analysis/VERIFICATION_STATUS.md before claiming that a workflow is complete.
 
-```bash
-git clone https://github.com/akira01111/rayls-canton-ethereum-banks-research.git
-cd rayls-canton-ethereum-banks-research
-```
+## Current limitations
 
-Example: execute and capture a check in one step.
+The remote branch initially contained empty source/evidence/findings placeholders. This repair adds a source register, adjudicated findings and reconciliation from the 12 Dec project handover. The remaining eight 11 Dec Workflow 1–2 captures and three SG raw artifacts are available in the reviewed transfer archive but have not been imported to this branch. SRC-CAN-010's exact CantonNews URL has been recovered and recorded; the related duplicate-transaction question remains open. The SG press release PDF was read through indexed text; the original PDF bytes were not archived in the earlier capture. The Tokenomics Outcomes page was not directly accessible in the current review; its finding is limited to the indexed excerpt.
 
-```bash
-bash scripts/capture-evidence.sh \
-  --id ETH-RPC-001 \
-  --project ethereum \
-  --title "Read chain ID from RPC" \
-  --claim "Check which chain the configured RPC endpoint reports" \
-  --source-url "https://ethereum.org/en/developers/docs/" \
-  -- cast chain-id --rpc-url "$RPC_URL"
-```
+## Publication intent
 
-To register a command that was already run and saved to a file:
-
-```bash
-bash scripts/capture-evidence.sh \
-  --id CAN-DOC-001 \
-  --project canton \
-  --title "Capture documentation inspection" \
-  --claim "Record the extracted text used to inspect transaction visibility" \
-  --from-file /path/to/inspection-output.txt
-```
-
-Each capture creates:
-
-- `evidence/raw-data/YYYY-MM-DD/EVIDENCE-ID/stdout.txt`
-- `evidence/raw-data/YYYY-MM-DD/EVIDENCE-ID/stderr.txt`
-- `evidence/raw-data/YYYY-MM-DD/EVIDENCE-ID/metadata.json`
-
-The metadata records the command arguments, source URLs, UTC timestamps, exit code, duration, byte counts, and SHA-256 hashes. The helper appends a linked entry to `evidence/EVIDENCE_REGISTER.md` and `analysis/PENDING_FINDINGS.md`.
-
-**Important:** the helper does not verify the claim, assign a final evidence classification, or commit/push anything. Review the raw output and source before promoting a conclusion to `analysis/FINDINGS_LOG.md`. Inspect all captured files for secrets, tokens, private keys, and personal data before committing them. Do not store secrets in this repository.
-
-## Current status
-
-**Repository setup is in place; evidence collection and technical verification are still pending.**
-
-The research question, methodology, source/evidence registers, comparison matrix, review workflow, experiment log, and article outline have been created. Technical claims, comparison results, and independent experiments have not yet been adjudicated. No winner has been selected.
-
-Start with the [research plan](research/RESEARCH_PLAN.md), use the [source register](sources/SOURCE_REGISTER.md) and [evidence register](evidence/EVIDENCE_REGISTER.md), track check completion in [verification status](analysis/VERIFICATION_STATUS.md), and record unresolved issues in [open questions](analysis/OPEN_QUESTIONS.md).
-
-## Intended output
-
-The final output will be a long-form article answering:
-
-**Canton vs Ethereum for banks: which is better?**
-
-It will present a qualified answer by institutional use case, explain the trade-offs, show where Rayls fits, link factual claims to inspectable sources, and disclose methodological limits. Search discoverability and AI citation are quality goals to measure—not outcomes this research can guarantee.
-
----
-
-*Independent, evidence-led research into blockchain infrastructure for institutional banking.*
+The primary deliverable is a long-form Deep Answer with the exact research question as its title, a direct answer in its opening sentences, a compact workflow table, original evidence, precise source links and explicit limitations. Medium is the canonical article target; Binance Square is the adapted second platform. Record publication URLs only after publication actually happens.

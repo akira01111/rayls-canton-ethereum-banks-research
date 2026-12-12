@@ -1,0 +1,9 @@
+{
+  "network": "ethereum-mainnet",
+  "checked_at_utc": "2026-12-09T10:13:25Z",
+  "rpc_endpoint": "[REDACTED]",
+  "eth_chainId_hex": "0x1",
+  "eth_blockNumber_hex": "0x195c2d8",
+  "latest_block_public_tx_count_hex": "0x11a",
+  "observation": "Standard JSON-RPC returns public block and transaction count without authentication."
+}

@@ -1,0 +1,16 @@
+{
+  "checked_at_utc": "2026-12-09T10:13:25Z",
+  "rayls_public_mainnet": {
+    "rpc_endpoint": "[REDACTED]",
+    "eth_chainId_hex": "0x11cfd",
+    "eth_blockNumber_hex": "0xf5b93a",
+    "web3_clientVersion": "1.5.3 (6611b476d571e09b10b7e580a82e218cd68696b0)"
+  },
+  "rayls_public_testnet": {
+    "rpc_endpoint": "[REDACTED]",
+    "eth_chainId_hex": "0x6f5337",
+    "eth_blockNumber_hex": "0x1a63de7",
+    "web3_clientVersion": "1.5.4 (fdf3c23afbb319fde2c7f4b599f306cfbb29ee2d)"
+  },
+  "observation": "Both Rayls Public networks respond to standard Ethereum JSON-RPC methods."
+}
