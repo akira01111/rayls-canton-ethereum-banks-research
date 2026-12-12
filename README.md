@@ -26,7 +26,7 @@ Rayls is assessed separately through Rayls Sovereign, Rayls Private Network, Ray
 
 - **Source Register:** 31 source IDs.
 - **Findings Log:** 12 adjudicated findings across Workflows 1 and 2.
-- **Evidence Register:** 12 evidence IDs. Historical raw capture files and their recorded hashes are indexed, but the original local artifact bytes are not yet mirrored in the remote branch.
+- **Evidence Register:** 16 records — 12 research-related records, 2 legacy RPC snapshots and 2 capture-tool smoke tests. The original local artifact bytes are not yet mirrored in the remote branch, except for the Tokenomics observation note created on this branch.
 - **Evidence Reconciliation:** Crosswalk links the eight original captures, three SG captures and the later Tokenomics Outcomes excerpt to findings.
 - **Comparison Matrix:** Workflow 1 and 2 Canton/Ethereum evidence summaries are populated. Workflow 3 and all 13 technical-dimension rows remain open. Rayls findings remain unadjudicated.
 - **Open Questions:** SG milestone duplication, stablecoin milestone proof, repo deliverables, legal settlement finality, and Workflow 3 privacy/control questions remain open.
@@ -71,7 +71,7 @@ The original capture files remain in the Codespaces working tree. To package the
 
 ## Current limitations
 
-The remote branch initially contained empty source/evidence/findings placeholders. This repair adds a source register, adjudicated findings and reconciliation from the 12 Dec project handover. Original local capture bytes still need to be transferred from Codespaces and re-hashed. SRC-CAN-010's exact CantonNews URL remains to be restored. The SG press release PDF was read through indexed text; the original PDF bytes were not archived in the earlier capture. The Tokenomics Outcomes page was not directly accessible in the current review; its finding is limited to the indexed excerpt.
+The remote branch initially contained empty source/evidence/findings placeholders. This repair adds a source register, adjudicated findings and reconciliation from the 12 Dec project handover. Original local capture bytes still need to be transferred from Codespaces and re-hashed. SRC-CAN-010's exact CantonNews URL has been recovered and recorded; the related duplicate-transaction question remains open. The SG press release PDF was read through indexed text; the original PDF bytes were not archived in the earlier capture. The Tokenomics Outcomes page was not directly accessible in the current review; its finding is limited to the indexed excerpt.
 
 ## Publication intent
 

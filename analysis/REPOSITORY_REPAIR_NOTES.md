@@ -15,7 +15,7 @@ This branch reconstructs the documented status in the remote repository using th
 
 - Source Register expanded to 31 source IDs.
 - Findings Log expanded to 12 findings covering Workflows 1 and 2.
-- Evidence Register includes 12 evidence IDs and records the local integrity results without claiming that raw bytes are already remote.
+- Evidence Register includes 16 records: 12 research-related records, 2 legacy RPC snapshots and 2 capture-tool smoke tests. It records local integrity values without claiming that historical raw bytes are already remote.
 - Evidence Reconciliation crosswalks evidence to findings.
 - Comparison Matrix contains workflow-specific summaries for Workflows 1 and 2; Workflow 3 and the 13 technical dimensions remain open.
 - Institutional Requirements baseline separated from platform claims.
@@ -24,7 +24,7 @@ This branch reconstructs the documented status in the remote repository using th
 
 ## Explicitly not done
 
-- No raw files from the user's local Codespaces workspace were fetched or recreated. Original 11 legacy evidence folders remain to be transferred as exact bytes and re-hashed.
+- No raw files from the user's local Codespaces workspace were fetched or recreated. Original 9 Dec, 11 Dec and 12 Dec evidence folders remain to be transferred as exact bytes and re-hashed.
 - No claim was made that raw artifacts are already archived in this branch.
 - No SG duplicate milestone was resolved.
 - No SG agency/principal repo completion was claimed.
@@ -40,7 +40,7 @@ The user's Codespaces terminal showed uncommitted local modifications to several
 
 1. Compare local Codespaces diffs against this branch's files.
 2. Import exact evidence/raw-data files from the local workspace and recompute SHA-256.
-3. Restore the exact CantonNews URL and archive the full Tokenomics outcome notice.
+3. Archive the full Tokenomics outcome notice. The exact CantonNews URL has been recovered and recorded in SRC-CAN-010.
 4. Continue the open questions in analysis/OPEN_QUESTIONS.md.
 5. Begin Workflow 3 only after protecting the imported evidence.
 6. Do not merge or publish the research article until approved.

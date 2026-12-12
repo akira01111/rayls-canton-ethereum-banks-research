@@ -10,10 +10,10 @@
 | Workflow 1 — wholesale payments and settlement | PARTIALLY ADJUDICATED | Five findings in FINDINGS_LOG.md | Legal finality, liquidity/default arrangements, underlying settlement records and like-for-like interbank activity. |
 | Workflow 2 — tokenized assets and collateral | PARTIALLY ADJUDICATED | Seven findings in FINDINGS_LOG.md | Separate SG collateral/repo/stablecoin milestones, source recovery, duplicate check and transaction evidence. |
 | Workflow 3 — confidential institutional transfers | NOT STARTED | OPEN_QUESTIONS.md | Actor-by-actor visibility, auditor/regulator access, key custody, roles and independent checks. |
-| Source Register | POPULATED | 31 source IDs | Restore SRC-CAN-010 URL; verify mutable/unpinned documentation locators before publication. |
+| Source Register | POPULATED | 31 source IDs | SRC-CAN-010 URL recovered; verify mutable/unpinned documentation locators before publication. |
 | Findings Log | POPULATED | 12 findings | Do not upgrade official claims without transaction/deployment evidence. |
 | Evidence Register | RECONCILED AT INDEX LEVEL | 16 records: 12 research records + 2 legacy RPC snapshots + 2 tooling smoke tests | Import original local evidence bytes and recompute hashes in repository. |
-| Evidence reconciliation | CREATED | analysis/EVIDENCE_RECONCILIATION.md | Obtain full Tokenomics outcome, recover CantonNews URL and import raw captures. |
+| Evidence reconciliation | CREATED | analysis/EVIDENCE_RECONCILIATION.md | Obtain full Tokenomics outcome and import raw captures. |
 | Comparison Matrix | WORKFLOW 1–2 POPULATED | analysis/COMPARISON_MATRIX.md | 13 technical dimensions and Workflow 3 remain TBD. Rayls cells remain unadjudicated. |
 | Original independent on-chain observation | NOT YET ESTABLISHED | No independent transaction finding | Inspect and record a reproducible transaction, contract or RPC check linked to the bank workflow. |
 

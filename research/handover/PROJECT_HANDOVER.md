@@ -41,7 +41,7 @@ Not yet adjudicated. Assess actor-by-actor privacy, metadata visibility, auditor
 
 - sources/SOURCE_REGISTER.md — 31 source IDs.
 - analysis/FINDINGS_LOG.md — 12 findings.
-- evidence/EVIDENCE_REGISTER.md — 12 evidence IDs and local/remote migration status.
+- evidence/EVIDENCE_REGISTER.md — 16 records (12 research-related, 2 legacy RPC and 2 tooling smoke-test captures), with local/remote migration status.
 - analysis/EVIDENCE_RECONCILIATION.md — source/evidence/finding crosswalk.
 - analysis/COMPARISON_MATRIX.md — workflow comparison and 13-dimension status.
 - research/INSTITUTIONAL_REQUIREMENTS.md — requirements baseline, not platform findings.
@@ -53,7 +53,7 @@ Not yet adjudicated. Assess actor-by-actor privacy, metadata visibility, auditor
 
 The user’s Codespaces checkpoint reported eight original 11 Dec captures and three SG files on 12 Dec, with matching recorded SHA-256 hashes. Those original raw bytes were not present in the remote base branch when it was inspected. This repair records the paths and hashes but does not claim that the original files have already been mirrored to GitHub. Import the exact local files and recompute the hashes after transfer.
 
-The original SG press-release PDF was not preserved in the earlier capture; indexed text was inspected. The 9 Dec Tokenomics outcome page was not directly accessible in this review; the new observation is an indexed excerpt only. The exact CantonNews URL must be restored from the local source register before that source is used again.
+The original SG press-release PDF was not preserved in the earlier capture; indexed text was inspected. The 9 Dec Tokenomics outcome page was not directly accessible in this review; the new observation is an indexed excerpt only. The exact CantonNews URL has now been recovered and recorded as SRC-CAN-010. It remains secondary reporting; the duplicate-transaction question is unresolved.
 
 ## Git/workspace safety
 
@@ -63,7 +63,7 @@ The Codespaces terminal showed uncommitted local changes to several files also u
 
 1. Compare the Codespaces local versions of Source Register, Findings Log, Evidence Register, Matrix and reconciliation against this branch.
 2. Import original raw evidence files from Codespaces and recompute SHA-256.
-3. Restore the CantonNews URL and full Tokenomics outcome notice.
+3. Archive the full Tokenomics outcome notice; the CantonNews URL is now recorded as SRC-CAN-010.
 4. Resolve the SG July/November duplicate question and separate repo deliverables.
 5. Begin Workflow 3 with primary sources and reproducible checks.
 6. Complete the 13 technical dimensions with linked evidence.
