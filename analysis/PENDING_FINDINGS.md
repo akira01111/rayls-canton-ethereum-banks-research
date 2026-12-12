@@ -5,6 +5,28 @@ This file is an intake queue for research claims attached to captured Bash outpu
 <!-- AUTO-PENDING-FINDINGS:START -->
 <!-- New entries are appended by scripts/capture-evidence.sh. Keep generated entries intact. -->
 _No pending findings yet._
+
+### ETH-RPC-LEGACY-001 — Archived Ethereum Mainnet RPC snapshot
+
+- **Project:** Ethereum
+- **Review status:** PENDING REVIEW
+- **Observed timestamp:** 2026-12-09T10:13:25Z
+- **Preserved values:** chain ID `0x1`; block number `0x195c2d8`; latest-block public transaction count `0x11a`.
+- **Evidence:** [stdout.txt](../evidence/raw-data/2026-12-09/ETH-RPC-LEGACY-001/stdout.txt) · [metadata.json](../evidence/raw-data/2026-12-09/ETH-RPC-LEGACY-001/metadata.json)
+- **Limitations:** RPC endpoint is redacted and no source URL is recorded. The saved observation that the endpoint worked "without authentication" is not established; the original URL may have contained credentials. The historic block values are not current network state.
+
+Review the original collector and response validation before promoting any claim. The previous collector used `curl -sS` and `jq` but did not visibly validate HTTP status or JSON-RPC error objects.
+
+### RAYLS-PUBLIC-RPC-LEGACY-001 — Archived Rayls Public Mainnet/Testnet RPC snapshot
+
+- **Project:** Rayls Public Chain
+- **Review status:** PENDING REVIEW
+- **Observed timestamp:** 2026-12-09T10:13:25Z
+- **Preserved values:** Mainnet chain ID `0x11cfd`, block `0xf5b93a`, client version `1.5.3`; Testnet chain ID `0x6f5337`, block `0x1a63de7`, client version `1.5.4`.
+- **Evidence:** [stdout.txt](../evidence/raw-data/2026-12-09/RAYLS-PUBLIC-RPC-LEGACY-001/stdout.txt) · [metadata.json](../evidence/raw-data/2026-12-09/RAYLS-PUBLIC-RPC-LEGACY-001/metadata.json)
+- **Limitations:** Both endpoints are redacted and no source URLs are recorded. These are historical snapshots only; the small set of tested methods does not establish full Ethereum JSON-RPC compatibility or current network state.
+
+Review exact network identity and endpoint mapping against primary sources before promoting any claim.
 <!-- AUTO-PENDING-FINDINGS:END -->
 
 ## Review checklist

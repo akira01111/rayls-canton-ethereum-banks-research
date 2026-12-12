@@ -12,22 +12,22 @@
 | Workflow 3 — confidential institutional transfers | NOT STARTED | OPEN_QUESTIONS.md | Actor-by-actor visibility, auditor/regulator access, key custody, roles and independent checks. |
 | Source Register | POPULATED | 31 source IDs | SRC-CAN-010 URL recovered; verify mutable/unpinned documentation locators before publication. |
 | Findings Log | POPULATED | 12 findings | Do not upgrade official claims without transaction/deployment evidence. |
-| Evidence Register | RECONCILED AT INDEX LEVEL | 16 records: 12 research records + 2 legacy RPC snapshots + 2 tooling smoke tests | Import original local evidence bytes and recompute hashes in repository. |
+| Evidence Register | PARTIALLY MIRRORED | 16 records total: 12 research-related + 2 legacy RPC + 2 tooling tests. The four 9 Dec RPC/tooling artifact sets are mirrored in this branch; eight 11 Dec source captures and three SG raw artifacts remain in the submitted transfer archive, not this commit. | Import the remaining eleven raw evidence sets in a separately reviewed change; preserve the Tokenomics indexed-excerpt limitation. |
 | Evidence reconciliation | CREATED | analysis/EVIDENCE_RECONCILIATION.md | Obtain full Tokenomics outcome and import raw captures. |
 | Comparison Matrix | WORKFLOW 1–2 POPULATED | analysis/COMPARISON_MATRIX.md | 13 technical dimensions and Workflow 3 remain TBD. Rayls cells remain unadjudicated. |
 | Original independent on-chain observation | NOT YET ESTABLISHED | No independent transaction finding | Inspect and record a reproducible transaction, contract or RPC check linked to the bank workflow. |
 
 ## Integrity results reported from Codespaces
 
-On 12 Dec 2026, the user reported:
-- Eight original 11 Dec capture stdout SHA-256 values matched their metadata.
-- All eight metadata JSON files parsed.
-- All eight stderr files were empty.
-- Original ICMA PDF hash matched.
-- Three SG-specific evidence files dated 12 Dec had recorded SHA-256 values.
-- The earlier Evidence Register also listed two 9 Dec legacy RPC snapshots and two capture-helper smoke tests. Smoke tests validate tooling only, not protocol behavior.
+On 12 Dec 2026, the following checks were performed against the submitted transfer materials:
+- Four 9 Dec auxiliary evidence sets were imported into this branch: ETH-RPC-LEGACY-001, RAYLS-PUBLIC-RPC-LEGACY-001, SCRIPT-SMOKE-001 and SCRIPT-SMOKE-002.
+- All four metadata JSON files parsed; all four stdout and stderr hashes matched the metadata; all four stderr files were empty.
+- The submitted archive also contained eight original 11 Dec capture directories. Their eight metadata JSON files parsed and their stdout/stderr hashes matched.
+- Three SG-specific raw files dated 12 Dec matched their recorded SHA-256 values.
+- The eight 11 Dec capture directories and three SG files are not included in this commit; only their integrity was checked in the extracted transfer archive.
+- The original ICMA PDF hash matched the recorded value.
 
-These results are transcribed from the project handover. They have not been recalculated from original raw files in this remote repair. The source bytes must be migrated from Codespaces and hashes recomputed after transfer.
+The four imported records remain PENDING REVIEW (the two RPC snapshots) or tooling-only (the two smoke tests). The RPC observations are dated 9 Dec and must not be presented as current network state. The claim that Ethereum JSON-RPC responded "without authentication" remains unverified because the endpoint is redacted. SCRIPT-SMOKE-002's command prints text and does not test link resolution.
 
 ## Important method limitations
 

@@ -63,12 +63,12 @@ A proposal milestone, press release or successful command is not independent tra
 - Workflow 3: not yet adjudicated.
 - Source Register: 31 IDs.
 - Findings Log: 12 findings.
-- Evidence Register: 12 IDs, but original local capture bytes are not yet mirrored in the remote base branch.
+- Evidence Register: 16 records (12 research-related + 2 legacy RPC + 2 tooling tests). The four 9 Dec auxiliary evidence sets are now mirrored; the eight Workflow 1–2 source captures and three SG raw artifacts remain in the reviewed transfer archive but are not in this commit.
 - Comparison Matrix: Workflow 1 and 2 rows populated for Canton and Ethereum Mainnet. Rayls remains unadjudicated. All 13 technical-dimension rows remain TBD.
 
 ## 6. Immediate work sequence
 
-1. Import original evidence files from Codespaces and recompute hashes.
+1. Import the eight Workflow 1–2 source-capture directories and three SG evidence artifacts from the reviewed transfer archive in a separately reviewed change; their hashes were checked during transfer review.
 2. Restore exact CantonNews URL and archive the full Tokenomics outcome notice.
 3. Resolve whether the July and November SG disclosures refer to one or two collateral transactions.
 4. Search for completion evidence for SG agency/principal repo deliverables separately from the stablecoin milestone.

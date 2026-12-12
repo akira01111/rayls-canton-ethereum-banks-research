@@ -10,8 +10,8 @@
 - Three SG-specific evidence records were recorded on 12 December 2026.
 - One additional Tokenomics Outcomes notice excerpt was reviewed during this repair on 12 December 2026.
 - The Evidence Register therefore indexes 16 records in total: 12 research-related records plus two legacy RPC snapshots and two tooling smoke tests; the reconciliation crosswalk intentionally contains only the 12 records relevant to current findings.
-- The user reported matching hashes for the original eight captures and three SG artifacts. The hash values are transcribed from the handover and have not been recalculated from the raw files here.
-- Original raw bytes are not present in the remote base branch. The local-to-remote artifact migration remains open.
+- The four 9 Dec auxiliary evidence sets (two legacy RPC snapshots and two tooling smoke tests) have been imported into this branch. Their metadata parsed, all stdout/stderr SHA-256 values matched, and all four stderr files were empty.
+- The submitted Codespaces archive also contains eight Workflow 1–2 source captures and three SG evidence artifacts. Their hashes were recalculated from the extracted archive and matched their metadata/register values, but those eleven raw evidence sets are not included in this commit.
 - A hash match verifies artifact integrity only, not the truth of the underlying institutional claim.
 
 ## Evidence-to-finding crosswalk
@@ -31,6 +31,15 @@
 | CAN-SG-INDEXED-PDF-001 | Observation note from indexed SG PDF text, pages 1–2 | FND-CAN-SG-COLLATERAL-001; FND-CAN-SG-COLLATERAL-DUPLICATE-001 | Supports what the official indexed text stated. It is not the original PDF and does not independently prove the transaction. |
 | CAN-SG-TOKENOMICS-OUTCOME-001 | Indexed Tokenomics Outcomes excerpt, 9 Dec 2026 | FND-CAN-SG-CIP-0115-002 | Records approval language and weight-1 release request related to SG Forge USDCV/EURCV deployment. Direct page inaccessible; excerpt contains no transaction hash/value. Not evidence of collateral or repo completion. |
 
+## Auxiliary RPC and tooling records — do not promote as protocol findings
+
+| Evidence ID | Preserved observation | Current disposition |
+|---|---|---|
+| ETH-RPC-LEGACY-001 | Ethereum Mainnet JSON-RPC snapshot dated 9 Dec 2026; reported chain ID `0x1`, block `0x195c2d8`, and latest-block transaction count `0x11a`. Endpoint redacted. | PENDING REVIEW. Historical observation only. The saved output's "without authentication" statement is not established because the original endpoint is redacted and may have contained credentials. |
+| RAYLS-PUBLIC-RPC-LEGACY-001 | Rayls Public Mainnet/Testnet snapshot dated 9 Dec 2026; reported chain IDs, block heights and client versions preserved in raw JSON. Endpoints redacted. | PENDING REVIEW. Historical observation only; does not establish current network state or full JSON-RPC compatibility. |
+| SCRIPT-SMOKE-001 | `printf` output captured with metadata and empty stderr. | Tooling smoke test only; no protocol evidence. |
+| SCRIPT-SMOKE-002 | `printf` output captured with metadata and empty stderr. | Tooling smoke test only. Despite the original metadata title, the command does not test link generation or link resolution. |
+
 ## Separate SG milestones — do not conflate
 
 CIP-0115 defines three relevant deliverables:
@@ -43,7 +52,7 @@ The 2 November SG press release reports a USD 10m collateral-acceptance transact
 
 ## Open reconciliation tasks
 
-- Import exact original capture directories from Codespaces and rerun hash verification after transfer.
+- Import the eight Workflow 1–2 raw capture directories and three SG evidence artifacts from the reviewed Codespaces archive in a separately reviewed change; hashes were verified in the extracted transfer package but the files are not part of this commit.
 - The exact CantonNews URL has now been recovered and recorded in SRC-CAN-010. Preserve its secondary-source status.
 - Obtain a direct, durable copy of the 9 December Tokenomics outcome page or preserve its full message and metadata; the current record is an indexed-excerpt observation.
 - Determine whether July and November SG collateral disclosures refer to the same transaction; otherwise retain UNKNOWN.

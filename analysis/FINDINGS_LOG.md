@@ -106,7 +106,7 @@
 - **Evidence:** CAN-SG-CANTONNEWS-001; CAN-SG-INDEXED-PDF-001. **Sources:** SRC-CAN-010; SRC-CAN-008.
 - **Direct support:** Two disclosures with different reported dates, as represented in the local secondary-source capture and official release.
 - **Interpretation:** Do not count two distinct USD 10m transactions without transaction identifiers or explicit official confirmation.
-- **Limitations:** Exact CantonNews URL was not recovered in the remote repair. No unique transaction IDs inspected.
+- **Limitations:** The exact CantonNews URL is recorded in SRC-CAN-010; this remains secondary reporting. No unique transaction IDs were inspected, and the July/November duplicate question remains UNKNOWN.
 - **Confidence:** High that duplication is unresolved; no conclusion on whether disclosures describe the same event.
 - **Adjudicated:** 2026-12-12.
 - **Banking implication:** Do not double-count collateral milestones in deployment or volume claims.
