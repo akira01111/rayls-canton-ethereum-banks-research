@@ -44,7 +44,7 @@ The 2 November SG press release reports a USD 10m collateral-acceptance transact
 ## Open reconciliation tasks
 
 - Import exact original capture directories from Codespaces and rerun hash verification after transfer.
-- Restore the exact CantonNews URL from the local Source Register before using that secondary source.
+- The exact CantonNews URL has now been recovered and recorded in SRC-CAN-010. Preserve its secondary-source status.
 - Obtain a direct, durable copy of the 9 December Tokenomics outcome page or preserve its full message and metadata; the current record is an indexed-excerpt observation.
 - Determine whether July and November SG collateral disclosures refer to the same transaction; otherwise retain UNKNOWN.
 - Independently inspect transaction, contract or settlement artifacts before upgrading official claims.

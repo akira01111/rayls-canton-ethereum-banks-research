@@ -11,7 +11,7 @@ Open questions must be testable. Do not silently convert an unresolved issue int
 - **Known:** SG announced USD 10m tokenized U.S. Treasury collateral acceptance on 2 Nov 2026. Secondary reporting described an earlier July milestone.
 - **Unknown:** Whether the two disclosures refer to the same underlying transaction.
 - **Evidence checked:** CAN-SG-CANTONNEWS-001; CAN-SG-INDEXED-PDF-001.
-- **Next step:** Restore the exact CantonNews URL and locate transaction IDs, official Tokenomics outcome or explicit SG confirmation.
+- **Next step:** The exact URL is now recorded in SRC-CAN-010. Locate transaction IDs, the original Tokenomics outcome record or explicit SG confirmation to determine whether the disclosures describe one or two transactions.
 - **Priority:** High. **Status:** Open.
 
 ### Q-CAN-SG-002 — What transaction evidence underlies the CIP-0115 USDCV/EURCV milestone approval?
