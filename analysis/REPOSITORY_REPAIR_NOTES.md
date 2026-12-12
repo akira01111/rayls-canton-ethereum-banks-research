@@ -24,7 +24,7 @@ This branch reconstructs the documented status in the remote repository using th
 
 ## Explicitly not done
 
-- No raw files from the user's local Codespaces workspace were fetched or recreated. Original 9 Dec, 11 Dec and 12 Dec evidence folders remain to be transferred as exact bytes and re-hashed.
+- No raw files or local diffs from the user's Codespaces workspace were fetched or recreated. Original 9 Dec, 11 Dec and 12 Dec evidence folders and uncommitted edits remain to be transferred as exact bytes and reviewed.
 - No claim was made that raw artifacts are already archived in this branch.
 - No SG duplicate milestone was resolved.
 - No SG agency/principal repo completion was claimed.
@@ -39,7 +39,7 @@ The user's Codespaces terminal showed uncommitted local modifications to several
 ## Next steps after review
 
 1. Compare local Codespaces diffs against this branch's files.
-2. Import exact evidence/raw-data files from the local workspace and recompute SHA-256.
+2. Run `scripts/package-evidence-transfer.sh` in Codespaces. It packages the tracked diff, Git status, all non-ignored untracked files and a SHA-256 manifest without modifying the working tree. Inspect the archive for secrets, transfer it for review, then compare local diffs and import exact raw evidence files.
 3. Archive the full Tokenomics outcome notice. The exact CantonNews URL has been recovered and recorded in SRC-CAN-010.
 4. Continue the open questions in analysis/OPEN_QUESTIONS.md.
 5. Begin Workflow 3 only after protecting the imported evidence.

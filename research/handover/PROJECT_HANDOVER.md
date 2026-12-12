@@ -61,8 +61,8 @@ The Codespaces terminal showed uncommitted local changes to several files also u
 
 ## Next actions
 
-1. Compare the Codespaces local versions of Source Register, Findings Log, Evidence Register, Matrix and reconciliation against this branch.
-2. Import original raw evidence files from Codespaces and recompute SHA-256.
+1. Run `scripts/package-evidence-transfer.sh` in Codespaces and inspect the generated archive for secrets. It packages tracked diffs and non-ignored untracked files without committing or modifying them.
+2. Upload the archive for review; compare the actual local file versions against this branch, then import original raw evidence files and recompute SHA-256.
 3. Archive the full Tokenomics outcome notice; the CantonNews URL is now recorded as SRC-CAN-010.
 4. Resolve the SG July/November duplicate question and separate repo deliverables.
 5. Begin Workflow 3 with primary sources and reproducible checks.

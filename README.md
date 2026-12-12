@@ -59,7 +59,7 @@ A 9 Dec 2026 Tokenomics Outcomes notice excerpt records approval language and a 
 
 ## Exporting local raw evidence for review
 
-The original capture files remain in the Codespaces working tree. To package the exact 9 Dec, 11 Dec and 12 Dec raw evidence directories without editing them, use `scripts/package-evidence-transfer.sh` from the repository root. The script creates a tar.gz archive and SHA-256 manifest in the repository root. Inspect the files for secrets before sharing the archive; do not add the transfer archive or manifest to Git.
+The original capture files and uncommitted edits remain in the Codespaces working tree. Run `scripts/package-evidence-transfer.sh` from the repository root to export the tracked diff, Git status, all non-ignored untracked files (including raw evidence), and a SHA-256 manifest into `research-workspace-transfer-2026-12-12.tar.gz`. It does not stage, commit, push, stash, switch branches, reset or merge. Inspect the archive for credentials/secrets before sharing it; do not add the transfer archive to Git.
 
 ## Start here
 
