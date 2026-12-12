@@ -1,7 +1,7 @@
 # Verification Status
 
 **Last updated:** 2026-12-12  
-**Overall status:** Workflows 1 and 2 adjudicated at source/document level; independent transaction verification and evidence-byte migration remain incomplete. Workflow 3 not started.
+**Overall status:** Workflows 1 and 2 remain partially adjudicated at source/document level. Workflow 3 has a first-pass official-document adjudication; deployment-specific verification and independent transaction checks remain incomplete. Evidence-byte migration remains incomplete.
 
 ## Tracker
 
@@ -9,12 +9,12 @@
 |---|---|---|---|
 | Workflow 1 — wholesale payments and settlement | PARTIALLY ADJUDICATED | Five findings in FINDINGS_LOG.md | Legal finality, liquidity/default arrangements, underlying settlement records and like-for-like interbank activity. |
 | Workflow 2 — tokenized assets and collateral | PARTIALLY ADJUDICATED | Seven findings in FINDINGS_LOG.md | Separate SG collateral/repo/stablecoin milestones, source recovery, duplicate check and transaction evidence. |
-| Workflow 3 — confidential institutional transfers | NOT STARTED | OPEN_QUESTIONS.md | Actor-by-actor visibility, auditor/regulator access, key custody, roles and independent checks. |
-| Source Register | POPULATED | 31 source IDs | SRC-CAN-010 URL recovered; verify mutable/unpinned documentation locators before publication. |
-| Findings Log | POPULATED | 12 findings | Do not upgrade official claims without transaction/deployment evidence. |
-| Evidence Register | PARTIALLY MIRRORED | 16 records total: 12 research-related + 2 legacy RPC + 2 tooling tests. The four 9 Dec RPC/tooling artifact sets are mirrored in this branch; eight 11 Dec source captures and three SG raw artifacts remain in the submitted transfer archive, not this commit. | Import the remaining eleven raw evidence sets in a separately reviewed change; preserve the Tokenomics indexed-excerpt limitation. |
+| Workflow 3 — confidential institutional transfers | PARTIALLY ADJUDICATED (DOCUMENTATION) | Six Workflow 3 findings in FINDINGS_LOG.md | Production Daml/deployment settings, auditor/regulator authority, Rayls operator/regulator boundary, CTS ACL/key custody and independent transaction/contract checks. |
+| Source Register | POPULATED | 37 source IDs | SRC-CAN-010 URL recovered; Canton, Ethereum PoS and Rayls implementation/cryptography docs added; verify mutable/unpinned locators before publication. |
+| Findings Log | POPULATED | 19 findings | Seven Workflow 3/cross-cutting documentation findings added. Do not upgrade documented design claims to production behavior without deployment/transaction evidence. |
+| Evidence Register | PARTIALLY MIRRORED | 17 records total: 13 research-related + 2 legacy RPC + 2 tooling tests. Four 9 Dec RPC/tooling sets and one Workflow 3 documentation-review note are in this branch; eight 11 Dec captures and three SG raw artifacts passed local recovery checks but remain outside this PR branch. | Import the remaining eleven raw evidence sets in a separately reviewed change; preserve the Tokenomics indexed-excerpt limitation and documentation-note scope. |
 | Evidence reconciliation | CREATED | analysis/EVIDENCE_RECONCILIATION.md | Obtain full Tokenomics outcome and import raw captures. |
-| Comparison Matrix | WORKFLOW 1–2 POPULATED | analysis/COMPARISON_MATRIX.md | 13 technical dimensions and Workflow 3 remain TBD. Rayls cells remain unadjudicated. |
+| Comparison Matrix | WORKFLOW 1–2 POPULATED; WORKFLOW 3 DOCUMENTATION PARTIAL | analysis/COMPARISON_MATRIX.md | Workflow 3 and selected aspects of dimensions 2, 3, 6, 9, 11 and 12 now cite findings. All 13 dimensions and deployment-level comparisons remain open. |
 | Original independent on-chain observation | NOT YET ESTABLISHED | No independent transaction finding | Inspect and record a reproducible transaction, contract or RPC check linked to the bank workflow. |
 
 ## Integrity results reported from Codespaces
@@ -24,7 +24,7 @@ On 12 Dec 2026, the following checks were performed against the submitted transf
 - All four metadata JSON files parsed; all four stdout and stderr hashes matched the metadata; all four stderr files were empty.
 - The submitted archive also contained eight original 11 Dec capture directories. Their eight metadata JSON files parsed and their stdout/stderr hashes matched.
 - Three SG-specific raw files dated 12 Dec matched their recorded SHA-256 values.
-- The eight 11 Dec capture directories and three SG files are not included in this commit; only their integrity was checked in the extracted transfer archive.
+- The recovery run subsequently validated/copied all eleven captures (11/11 PASS) locally. They are still not included in this PR branch.
 - The original ICMA PDF hash matched the recorded value.
 
 The four imported records remain PENDING REVIEW (the two RPC snapshots) or tooling-only (the two smoke tests). The RPC observations are dated 9 Dec and must not be presented as current network state. The claim that Ethereum JSON-RPC responded "without authentication" remains unverified because the endpoint is redacted. SCRIPT-SMOKE-002's command prints text and does not test link resolution.

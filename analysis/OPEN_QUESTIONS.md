@@ -51,10 +51,11 @@ Open questions must be testable. Do not silently convert an unresolved issue int
 ### Q-W3-001 — What does each actor see in confidential institutional transfers?
 - **Project / area:** Canton, Ethereum Mainnet and Rayls components.
 - **Why it matters:** Bank confidentiality requirements depend on visibility to counterparties, operators, validators, auditors and regulators.
-- **Known:** Primary documentation candidates are registered.
-- **Unknown:** End-to-end, actor-by-actor visibility and access model across equivalent deployments.
-- **Next step:** Reopen sources, document exact fields visible to each actor and test independently where possible.
-- **Priority:** High. **Status:** Not started.
+- **Known:** Official documentation has been reviewed for Canton sub-transaction views and observer/audit patterns; Ethereum Mainnet transaction transparency/PoS finality; Rayls Enygma Sovereign operator visibility/freeze powers; and Enygma Public auditor visibility/testnet status. See W3-PRIMARY-DOCS-001 and related findings.
+- **Unknown:** Production Daml observer/audit settings and divulgence paths; deployment metadata exposure; legal authority and regulator onboarding; production CTS/key custody/RPC ACLs; independent transaction/contract evidence; production Enygma Public status.
+- **Next step:** Inspect deployment/source-code artifacts and perform reproducible actor-by-actor tests where possible. Keep claims at documentation level until then.
+- **Evidence checked:** W3-PRIMARY-DOCS-001.
+- **Priority:** High. **Status:** Partially adjudicated; remains open.
 
 ### Q-RAY-001 — Are CTS key custody and governance access boundaries independently enforced in a Rayls deployment?
 - **Project / area:** Rayls Sovereign / Private Network / Enygma Sovereign.
@@ -63,6 +64,17 @@ Open questions must be testable. Do not silently convert an unresolved issue int
 - **Unknown:** Which workloads can access CTS, which RPC methods are client-identity-restricted, process isolation, mTLS rights and deployed key custody.
 - **Next step:** Bring exact source-code revision and test artifacts into this repository; verify ACL and key-access paths.
 - **Priority:** High. **Status:** Not started.
+
+### Q-RAY-002 — Does the Private Network Auditor View provide a separate or scoped regulator role in the current implementation?
+- **Project / area:** Rayls Sovereign / Enygma Sovereign / Rayls Private Network.
+- **Why it matters:** Institutions need to know whether a regulator is an independent auditor with restricted read access, or whether access is mediated through the network operator with network-wide visibility.
+- **Known:** The Rayls Sovereign overview describes a designated Private Network Auditor, usually a regulator, and selective audit. The specific operating guide says the operator itself registers as Auditor, institutions encrypt view keys to the operator, and no separate auditor key or scoped access is described.
+- **Unknown:** Whether production adds a separate regulatory path beyond the documented implementation, or whether external auditors receive operator-mediated access/distinct credentials.
+- **Next step:** Inspect contract/source-code and deployment configuration; obtain operator/regulator procedure evidence. Do not infer separate scoped keys from product-level “selective audit” wording.
+- **Evidence checked:** W3-PRIMARY-DOCS-001. **Sources:** SRC-RAY-009; SRC-RAY-010.
+- **Priority:** High. **Status:** Open.
+
+
 
 ## Resolution rule
 

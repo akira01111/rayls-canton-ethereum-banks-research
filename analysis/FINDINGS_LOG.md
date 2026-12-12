@@ -159,14 +159,99 @@
 - **Adjudicated:** 2026-12-12.
 - **Banking implication:** Record the official milestone outcome separately while leaving underlying transaction proof unresolved.
 
+## Workflow 3 — Confidential institutional payments and asset transfers
+
+### FND-CAN-W3-PRIVACY-001 — Canton documents sub-transaction privacy with synchronizer-visible routing metadata
+- **Classification:** VERIFIED FACT (scoped to official documentation)
+- **Statement:** Canton transactions are decomposed into views delivered to participant nodes entitled to see them under the stakeholder/party model. The AppDev comparison lists synchronizer-visible routing/ordering metadata including message sizes, timestamps, confirmation results, validator IDs and party IDs.
+- **Scope:** Canton Network protocol/application privacy design.
+- **Evidence:** W3-PRIMARY-DOCS-001. **Sources:** SRC-CAN-012; SRC-CAN-013.
+- **Interpretation:** Canton offers stakeholder-scoped content privacy, not invisibility of all network metadata.
+- **Limitations:** No bank deployment, Daml templates, topology or operator configuration was inspected.
+- **Confidence:** High for documentation contents; not an independent production assessment.
+- **Adjudicated:** 2026-12-12.
+- **Banking implication:** Compare confidentiality by actor and field, not only “private/public”.
+
+### FND-CAN-W3-AUDIT-001 — Canton supports application-configured observer and selective audit patterns
+- **Classification:** VERIFIED FACT (scoped to official documentation)
+- **Statement:** Canton illustrates an auditor declared as a Daml observer and non-consuming audit choices returning selected information. It also describes audit-trail contracts/time-bounded access. Observer access is application-configured, not an automatic global regulator role; divulgence can reveal contracts to transaction stakeholders when fetched/used.
+- **Scope:** Canton Daml application visibility and audit patterns.
+- **Evidence:** W3-PRIMARY-DOCS-001. **Source:** SRC-CAN-012.
+- **Interpretation:** Canton can support controlled read-only-style audit visibility; scope depends on the Daml model and workflow.
+- **Limitations:** Design pattern only; no particular bank/regulator deployment verified.
+- **Confidence:** High for documented patterns.
+- **Adjudicated:** 2026-12-12.
+- **Banking implication:** Define audit scope, authority, retention and revocation in application/governance design.
+
+### FND-ETH-W3-TRANSPARENCY-001 — Ethereum Mainnet standard transactions expose sender, recipient, value and input data
+- **Classification:** VERIFIED FACT (scoped to official documentation)
+- **Statement:** Ethereum transaction docs identify fields including `from`, `to`, signature, nonce, value, optional input data and fee parameters, and describe transaction broadcast/state propagation. The privacy roadmap treats private reads/writes as ongoing priorities; it does not establish native confidentiality for ordinary Mainnet transactions.
+- **Scope:** Ethereum Mainnet base-layer transaction/state model.
+- **Evidence:** W3-PRIMARY-DOCS-001. **Sources:** SRC-ETH-001; SRC-ETH-006; SRC-ETH-007.
+- **Interpretation:** Mainnet provides public transaction/state inspection by default; privacy systems must be assessed separately.
+- **Limitations:** Base layer only, not every wallet, private order flow, L2 or application.
+- **Confidence:** High for standard L1 transaction structure.
+- **Adjudicated:** 2026-12-12.
+- **Banking implication:** Assess which transaction/state information becomes publicly observable.
+
+### FND-RAY-W3-SOV-001 — Enygma Sovereign gives the Private Network operator cross-Hub visibility and separate control powers
+- **Classification:** VERIFIED FACT (scoped to official technical documentation)
+- **Statement:** Hub validators/members see metadata such as participant set (up to six), commitments, nullifiers, encrypted messages, token/time and mint/burn amount/participant; docs say they do not see ordinary transfer amounts, balances, receiver or sending wallet. The Private Network operator's Governance services hold an operator view secret key and decrypt cross-Hub traffic, including sender/receiver/amount, DvP terms and arbitrary inter-chain payloads. Same-institution activity that never reaches the Hub is outside this view.
+- **Scope:** Enygma Sovereign across Rayls Sovereign chains connected by a Private Network Hub.
+- **Evidence:** W3-PRIMARY-DOCS-001. **Sources:** SRC-RAY-008; SRC-RAY-009; SRC-RAY-010.
+- **Interpretation:** Ordinary transfer details are hidden from peer members, but not from the operator/auditor for cross-Hub activity. Reading is distinct from spending; token freezing is a separate Hub permission.
+- **Limitations:** No production configuration/live Hub traffic inspected. Product-level designated-regulator/selective-audit wording differs from the operating guide's operator-is-auditor/no-scoped-key description. See Q-RAY-002.
+- **Confidence:** High for current docs; production behavior unverified.
+- **Adjudicated:** 2026-12-12.
+- **Banking implication:** Assess Hub operator visibility and separately assess freeze permissions.
+
+### FND-RAY-W3-PUB-001 — Enygma Public testnet shields payment details from public observers but not its deployment auditor
+- **Classification:** VERIFIED FACT (scoped to official documentation)
+- **Statement:** Enygma Public is documented as live on Rayls Public Chain testnet with test tokens of no value. Public observers see registration details, shield/unshield address-token-amount events and shielded-payment metadata (relayer, gas, nullifiers, encrypted commitments), but not sender/recipient/amount of a shielded payment. The deployment auditor can decrypt every shielded payment; Rayls is the testnet auditor.
+- **Scope:** Enygma Public testnet, not Enygma Sovereign.
+- **Evidence:** W3-PRIMARY-DOCS-001. **Sources:** SRC-RAY-005; SRC-RAY-006.
+- **Interpretation:** “Shielded from the public, not from the auditor” describes this documented testnet boundary.
+- **Limitations:** Testnet only; tokens have no value. Auditor can read but cannot spend/move funds or freeze/pause/block under documented contracts. No independent transaction or production deployment inspected.
+- **Confidence:** High for testnet documentation; no production conclusion.
+- **Adjudicated:** 2026-12-12.
+- **Banking implication:** Design reference, not production institutional settlement evidence.
+
+### FND-RAY-W3-CRYPTO-001 — Enygma's post-quantum properties apply to selected primitives, not its entire cryptographic stack
+- **Classification:** VERIFIED FACT (scoped to official documentation)
+- **Statement:** Rayls maps ML-KEM-768 to view keys/key agreement and AES-256-GCM/HKDF-SHA3-256 to message/DvP encryption. It identifies Groth16 proofs over BN254 and Pedersen commitments over Baby Jubjub and says these proof/commitment components are not resistant to a sufficiently large quantum computer. Open-source single-party setup keys are development/testing material; production should use a multi-party ceremony.
+- **Scope:** Enygma cryptographic design in Rayls docs.
+- **Evidence:** W3-PRIMARY-DOCS-001. **Source:** SRC-RAY-011.
+- **Interpretation:** ML-KEM-768 applies to specific key-agreement/view-key functions; it does not make every proof, commitment or system component post-quantum.
+- **Limitations:** Documentation review, not independent crypto audit, formal verification or production setup review.
+- **Confidence:** High for docs' primitive mapping/caveats.
+- **Adjudicated:** 2026-12-12.
+- **Banking implication:** Describe each primitive and role; avoid blanket post-quantum claims.
+
+
+
+## Cross-cutting technical finding — Ethereum consensus finality
+
+### FND-ETH-POS-FINALITY-001 — Ethereum PoS finalized checkpoints have economic finality, not merely probabilistic confirmation
+- **Classification:** VERIFIED FACT (scoped to official documentation)
+- **Statement:** Ethereum PoS finality uses checkpoint pairs supported by votes representing at least two-thirds of staked ETH. The docs say reverting finalized history would require at least one-third of staked ETH to be slashed.
+- **Scope:** Ethereum Mainnet Proof-of-Stake consensus finality.
+- **Evidence:** W3-PRIMARY-DOCS-001. **Source:** SRC-ETH-011.
+- **Interpretation:** Calling Ethereum finality simply “probabilistic” is incomplete; distinguish ordinary block inclusion from finalized checkpoint status.
+- **Limitations:** Protocol finality is not legal discharge of a bank obligation, external cash-leg finality, asset redemption or insolvency treatment.
+- **Confidence:** High for the documented consensus rule.
+- **Adjudicated:** 2026-12-12.
+- **Banking implication:** State whether analysis discusses inclusion, protocol finality or legally final settlement.
+
 ## Workflow assessments
 
-**Workflow 1:** Evidence supports Canton-linked repo and commercial-bank cash examples, plus an official JPMD launch announcement on Ethereum. It does not establish a like-for-like independently verified interbank settlement comparison. Legal finality, insolvency treatment, liquidity backstops, default waterfalls and matched interbank records remain unresolved.
+**Workflow 1:** Evidence supports Canton-linked repo and commercial-bank cash examples, plus an official JPMD launch announcement on Ethereum. It does not establish a like-for-like independently verified interbank settlement comparison. Legal finality, insolvency treatment, liquidity backstops, default waterfalls and matched interbank records remain unresolved. Ethereum PoS checkpoint finality is clarified in FND-ETH-POS-FINALITY-001; this does not establish legal settlement finality.
 
 **Workflow 2:** Evidence spans repo, collateral acceptance, tokenized bond issuance and central-bank cash settlement across different lifecycle stages. This is not a like-for-like comparison of every lifecycle control. SG collateral acceptance is not repo completion. CIP-0115 stablecoin milestone approval is separate from collateral and repo milestones.
 
+**Workflow 3:** Official-document findings cover Canton sub-transaction privacy/audit patterns, Ethereum Mainnet transaction transparency, and the distinct Rayls Enygma Sovereign / Enygma Public visibility and auditor models. This is documentation-level adjudication, not production deployment or transaction-level verification. The Rayls auditor role difference remains open.
+
 ## Not yet adjudicated
 
-- Workflow 3: confidential institutional payments and asset transfers.
-- All 13 cross-platform technical dimensions.
-- Rayls-specific findings for this banking comparison. Rayls sources are registered, but official descriptions alone do not prove deployment behavior.
+- Deployment-specific Workflow 3 behavior: production Daml observer/audit configuration, actual Canton metadata exposure, Rayls CTS/key custody/ACLs, regulator access arrangements and independent contract/transaction checks.
+- All 13 cross-platform technical dimensions remain partially open. Documentation-backed entries have been added for dimensions 2, 3, 6, 9, 11 and 12; these dimensions are not closed end-to-end.
+- Rayls production deployment evidence and exact regulator/operator role configuration remain unverified.

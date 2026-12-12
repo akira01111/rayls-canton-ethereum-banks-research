@@ -18,6 +18,8 @@
 | SRC-CAN-009 | https://github.com/canton-foundation/cips/blob/main/cip-0115/cip-0115.md | Canton Foundation CIP-0115, approved 27 Apr 2026. Proposal criteria do not themselves prove completion. |
 | SRC-CAN-010 | CantonNews — Société Générale details $10 million tokenized Treasury collateral move on Canton | Secondary article; published 3 Nov 2026, updated 27 Nov 2026. URL: https://cantonnews.org/soci-t-g-n-rale-details-10-million-tokenized-treasury-collateral-move-on-canton | Context for the earlier July 15 collateral milestone / 30 Sep Tokenomics approval and for the unresolved July–November duplicate question. The article is secondary reporting, not transaction-level proof. |
 | SRC-CAN-011 | https://lists.sync.global/g/tokenomics-announce/topic/tokenomics_outcomes_dec_9th/122676151 | Tokenomics Outcomes, 9 Dec 2026. Direct page could not be opened in this review; indexed excerpt records CIP-0115 approval language and a weight-1 request relating to SG Forge USDCV/EURCV. No transaction hash/value in excerpt. |
+| SRC-CAN-012 | https://docs.canton.network/overview/learn/privacy-model | Official Canton privacy model. Checked 2026-12-12; covers stakeholder/sub-transaction privacy, observer audit patterns and divulgence. Application documentation, not deployment audit. |
+| SRC-CAN-013 | https://docs.canton.network/appdev/modules/m2-privacy-differences | Official Canton AppDev privacy comparison. Checked 2026-12-12; lists synchronizer-visible routing/ordering metadata. Not an independent evaluation.
 
 ## Ethereum Mainnet
 
@@ -33,6 +35,7 @@
 | SRC-ETH-008 | https://www.jpmorgan.com/payments/newsroom/jpm-coin-live-on-ethereum | J.P. Morgan announcement, 19 Oct 2026, JPMD on Ethereum L1 for institutional clients. No contract/transfer independently inspected. |
 | SRC-ETH-009 | https://www.circle.com/legal/usdc-terms | Circle USDC Terms, last updated 15 Oct 2026. Applies outside the EEA; EEA holders use separate terms. |
 | SRC-ETH-010 | https://www.dzbank.de/content/dzbank/de/home/ueber-uns/presse/aktuelle-mitteilungen/schwerpunktthemen/2026/smart-bond-contract-auf-ethereum--dz-bank-und-nrw-bank-wickeln-t.html | DZ BANK announcement, 17 Nov 2026. Transaction report: https://www.dzbank.de/content/dam/dzbank/ueber-uns/presse/downloads/2026/Transactionreport_SmartBondContract_NRW.BANK_DZBANK_112026.pdf. No tx hash independently inspected. |
+| SRC-ETH-011 | https://ethereum.org/developers/docs/consensus-mechanisms/pos/ | Official Ethereum PoS documentation. Checked 2026-12-12; “Finality” describes checkpoint finality and economic slashing conditions for reverting finalized blocks. Not legal bank settlement finality. |
 
 ## Rayls — third architectural reference only
 
@@ -46,6 +49,9 @@
 | SRC-RAY-006 | https://docs.rayls.com/docs/enygma-public-who-sees-what | Official Enygma Public visibility and auditor model; does not independently prove deployment key custody. |
 | SRC-RAY-007 | https://docs.rayls.com/docs/a-warm-intro-do-rayls-public-chain | Official Rayls Public Chain reference. Earlier snapshots conflict on client attribution; do not make a definitive client claim until reconciled. |
 | SRC-RAY-008 | https://docs.rayls.com/docs/enygma-privacy-and-auditing | Official Enygma Sovereign privacy/auditing description; does not prove deployment-specific access controls or CTS isolation. |
+| SRC-RAY-009 | https://docs.rayls.com/docs/operating-a-rayls-private-network | Official Rayls Private Network operating guide. Checked 2026-12-12; documents Hub operator, Governance Listener, operator view key, Auditor=operator and no scoped auditor access. Not a production audit. |
+| SRC-RAY-010 | https://docs.rayls.com/docs/a-warm-introduction-rayls-sovereign | Official Rayls Sovereign overview. Checked 2026-12-12; describes designated auditor/Auditor View wording; read alongside SRC-RAY-009. |
+| SRC-RAY-011 | https://docs.rayls.com/docs/cryptographic-foundations-of-enygma | Official Enygma crypto foundations. Checked 2026-12-12; documents ML-KEM/AES use, Groth16/BN254 and Pedersen limits, trusted-setup guidance. Not an independent audit.
 
 ## Cross-comparison
 
@@ -59,6 +65,9 @@
 - Record the exact section, page, commit, contract, transaction, block or line range for any material claim.
 - Official claim is not equivalent to verified fact.
 - A proposal, product page, roadmap or press release does not prove live activity unless it explicitly records it and supporting artifacts are inspected.
-- SRC-CAN-010 is unusable until its URL/content is restored.
+- SRC-CAN-010's URL has been restored and captured locally; retain it as secondary context only, not transaction-level proof.
 - SRC-CAN-011 is currently supported only by an indexed excerpt; preserve this limitation.
+- SRC-CAN-012/013 describe Canton privacy and synchronizer metadata; do not summarize this as zero metadata visibility or automatic regulator access.
+- SRC-RAY-009 is the specific Private Network operating guide. Read SRC-RAY-010's product-level Auditor View wording alongside it; current docs do not establish a separate/scoped auditor key.
+- SRC-RAY-011 limits post-quantum properties to selected primitives; do not call all Enygma proofs/commitments quantum-resistant.
 - Rayls materials are a third architectural reference. Do not conflate Rayls Sovereign, Private Network, Public Chain, Enygma Sovereign and Enygma Public.
