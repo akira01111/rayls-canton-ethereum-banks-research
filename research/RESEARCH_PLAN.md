@@ -1,7 +1,7 @@
 # Research Plan — Canton vs Ethereum for Banks
 
 **Exact research question:** Canton vs Ethereum for banks: which is better?  
-**Checkpoint:** 12 December 2026  
+**Checkpoint:** 13 December 2026  
 **Primary output:** Evidence-led long-form Deep Answer  
 **Primary publication target:** Medium; Binance Square as adapted second platform after final review.
 
@@ -56,15 +56,18 @@ Every populated matrix cell must cite source and finding/evidence IDs. Mark unsu
 
 A proposal milestone, press release or successful command is not independent transaction evidence.
 
-## 5. Current status at 12 December 2026
+## 5. Current status at 13 December 2026
 
-- Workflow 1: source/document-level findings entered; legal finality, liquidity/default and matched settlement evidence remain open.
-- Workflow 2: source/document-level findings entered; SG collateral, repo and EURCV/USDCV milestones separated. A 9 Dec Tokenomics outcome excerpt adds an official milestone-approval signal, but the underlying transaction detail is not available in the indexed excerpt.
-- Workflow 3: not yet adjudicated.
-- Source Register: 31 IDs.
-- Findings Log: 12 findings.
-- Evidence Register: 16 records (12 research-related + 2 legacy RPC + 2 tooling tests). The four 9 Dec auxiliary evidence sets are now mirrored; the eight Workflow 1–2 source captures and three SG raw artifacts remain in the reviewed transfer archive but are not in this commit.
-- Comparison Matrix: Workflow 1 and 2 rows populated for Canton and Ethereum Mainnet. Rayls remains unadjudicated. All 13 technical-dimension rows remain TBD.
+- Workflow 1: partially adjudicated at source/document level; legal finality, liquidity/default arrangements, transaction-level evidence, and matched interbank comparison remain open.
+- Workflow 2: partially adjudicated at source/document level; SG collateral, repo, and stablecoin milestones remain separate, with duplicate and underlying transaction questions open.
+- Workflow 3: first-pass official-document adjudication recorded; production Daml settings, regulator access, Rayls CTS key custody/ACLs, and independent transaction checks remain open.
+- Source Register: 37 source IDs.
+- Findings Log: 19 adjudicated findings, each with a separate platform/component-specific detail file.
+- Evidence Register: 17 records (13 research-related + 2 historical RPC + 2 tooling tests), including W3-PRIMARY-DOCS-001.
+- Workflow 1–2 raw evidence: 11 capture directories are hash-checked in the supplied transfer archive but are not committed to this branch.
+- Comparison Matrix: Workflow 1–2 and Workflow 3 documentation findings recorded; 13 dimensions remain partially open.
+- Rayls remains the third architectural reference; its components are distinct.
+- Independent bank-workflow on-chain observation: not yet established.
 
 ## 6. Immediate work sequence
 
@@ -89,3 +92,12 @@ A proposal milestone, press release or successful command is not independent tra
 - Do not conflate Enygma Sovereign and Enygma Public or call all Rayls technology post-quantum.
 - Avoid unsupported statements about anonymity, untraceability, yield/APY, token price or adoption.
 - Medium is the canonical long-form platform; Binance Square is an adapted second version. X is distribution, not primary evidence.
+
+
+## 8. Finding record and evidence-handling standard
+
+Every adjudicated finding is stored as one Markdown file under analysis/findings/, grouped by platform. Rayls records are further separated into Private Network / Enygma Sovereign, Enygma Public, and cryptographic scope. Cross-platform infrastructure findings have their own folder.
+
+Each finding records the research question, claim, scope, Source IDs, Evidence IDs, observation, finding/classification, interpretation, limitations, confidence, reproduction guidance, banking implication, and related open questions. analysis/FINDINGS_LOG.md remains the master index. Use analysis/findings/TEMPLATE.md for new records.
+
+Never edit raw evidence to fit a conclusion; a hash proves byte integrity, not factual truth. Official announcements remain OFFICIAL CLAIMS unless underlying behavior is independently established.

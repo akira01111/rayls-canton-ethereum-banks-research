@@ -1,6 +1,6 @@
 # Verification Status
 
-**Last updated:** 2026-12-12  
+**Last updated:** 2026-12-13  
 **Overall status:** Workflows 1 and 2 remain partially adjudicated at source/document level. Workflow 3 has a first-pass official-document adjudication; deployment-specific verification and independent transaction checks remain incomplete. Evidence-byte migration remains incomplete.
 
 ## Tracker
@@ -41,3 +41,16 @@ The four imported records remain PENDING REVIEW (the two RPC snapshots) or tooli
 ## Closure rule
 
 Mark a check COMPLETE only after its source, method, environment, scope, output, limitations and reproducibility have been reviewed. Link the resulting finding. Keep unresolved items explicitly open.
+
+
+## 13 December 2026 — structural migration checkpoint
+
+- Source Register: 37 source IDs.
+- Findings Log: 19 findings, each with a separate detail file under analysis/findings/.
+- Evidence Register: 17 records (13 research-related, two historical RPC snapshots, two tooling smoke tests), including W3-PRIMARY-DOCS-001.
+- Workflow 1 and 2 remain partially adjudicated at source/document level; legal finality, liquidity/default arrangements, underlying settlement records, and matched comparisons remain open.
+- Workflow 3 remains partially adjudicated at documentation level. Production configuration and independent tests remain open.
+- Independent banking-workflow on-chain observation: NOT YET ESTABLISHED.
+- Raw evidence transfer: 11 Workflow 1–2 directories passed recorded transfer-archive integrity checks, but raw bytes remain outside this Git branch. See evidence/RAW_EVIDENCE_IMPORT_STATUS.md.
+
+The per-platform files are a navigation and traceability change. They do not promote findings, close open questions, or claim new production verification.

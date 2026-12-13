@@ -1,6 +1,6 @@
 # Open Questions and Verification Gaps
 
-**Checkpoint:** 12 December 2026  
+**Checkpoint:** 13 December 2026  
 Open questions must be testable. Do not silently convert an unresolved issue into a conclusion.
 
 ## Priority queue
@@ -79,3 +79,13 @@ Open questions must be testable. Do not silently convert an unresolved issue int
 ## Resolution rule
 
 Close a question only when the evidence and scope are explicit. Link any resulting adjudicated finding in FINDINGS_LOG.md. Missing evidence stays UNKNOWN / NOT VERIFIED.
+
+
+## Finding-record navigation
+
+- [Canton](findings/canton/README.md)
+- [Ethereum Mainnet](findings/ethereum/README.md)
+- [Rayls](findings/rayls/README.md)
+- [Cross-platform infrastructure](findings/cross-platform/README.md)
+
+The migration does not close or downgrade any open question.

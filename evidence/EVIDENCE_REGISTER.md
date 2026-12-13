@@ -1,6 +1,6 @@
 # Evidence Register
 
-**Checkpoint:** 12 December 2026. This index separates source captures, legacy RPC snapshots and capture-tool tests. The four 9 Dec RPC/tooling artifact sets below are mirrored in this branch. Eight Workflow 1–2 source captures and three SG artifact sets remain in the submitted Codespaces transfer archive and are not included in this commit.
+**Checkpoint:** 13 December 2026. This index separates source captures, legacy RPC snapshots and capture-tool tests. The four 9 Dec RPC/tooling artifact sets below are mirrored in the prior research branch. Eight Workflow 1–2 source captures and three SG artifact sets were recovered and hash-checked in the submitted transfer archive, but their raw bytes are not included in this branch. See RAW_EVIDENCE_IMPORT_STATUS.md.
 
 ## Handling rules
 - Preserve original captures; do not edit them to improve readability.
@@ -29,9 +29,12 @@
 | CAN-SG-CIP-0115-001 | `evidence/raw-data/2026-12-12/CAN-SG-CIP-0115-001/source.md` | `50148356950e5d94f0e532f197b6ce2b5d2afd62af545056be910948e9200436` | Local hash match reported. Supports FND-CAN-SG-CIP-0115-001 on proposal criteria only. |
 | CAN-SG-CANTONNEWS-001 | `evidence/raw-data/2026-12-12/CAN-SG-CANTONNEWS-001/source.html` | `4719874d99eae9b336a1e5650467050a7fed4f3b0c82c150cab7e257be758eff` | Present in submitted Codespaces archive; not included in this commit. Exact URL is recorded in SRC-CAN-010; secondary source only, not a transaction identifier. |
 | CAN-SG-INDEXED-PDF-001 | `evidence/raw-data/2026-12-12/CAN-SG-INDEXED-PDF-001/observations.md` | `fb6b6baffe0cdee11159e6bfd1c487831207346cf9140527c82e1006e0d0c428` | Local hash match reported. Observation note of indexed SG PDF text, not the original PDF or independent transaction proof. |
+| W3-PRIMARY-DOCS-001 | evidence/raw-data/2026-12-12/W3-PRIMARY-DOCS-001/observations.md | cac5f0132a59868c4529eeba2c6a891db2cbcd07 | **Present in the research branch; documentation-review note only.** Supports seven Workflow 3/cross-cutting findings at official-documentation scope; not a raw page archive, deployment audit, or independent test. |
 | CAN-SG-TOKENOMICS-OUTCOME-001 | `evidence/raw-data/2026-12-12/CAN-SG-TOKENOMICS-OUTCOME-001/observations.md` | Recompute from the observation file in this branch | Indexed Tokenomics Outcomes excerpt; supports an official notice finding only, not an independently inspected transaction. |
 
 ## Integrity and transfer status
+
+Current count: **17 entries** — 13 research-related records, two historical RPC snapshots, and two tooling smoke tests. The Workflow 3 documentation-review note is registered as W3-PRIMARY-DOCS-001.
 
 The four auxiliary evidence sets dated 9 Dec 2026 are now mirrored in this branch:
 - `ETH-RPC-LEGACY-001`

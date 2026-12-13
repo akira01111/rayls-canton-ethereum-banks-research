@@ -1,7 +1,7 @@
 # Source Register
 
 **Research question:** Canton vs Ethereum for banks: which is better?  
-**Checkpoint:** 12 December 2026. Registration does not mean a source supports every claim attached to its topic.
+**Checkpoint:** 13 December 2026. Registration does not mean a source supports every claim attached to its topic.
 
 ## Canton Network
 
@@ -71,3 +71,13 @@
 - SRC-RAY-009 is the specific Private Network operating guide. Read SRC-RAY-010's product-level Auditor View wording alongside it; current docs do not establish a separate/scoped auditor key.
 - SRC-RAY-011 limits post-quantum properties to selected primitives; do not call all Enygma proofs/commitments quantum-resistant.
 - Rayls materials are a third architectural reference. Do not conflate Rayls Sovereign, Private Network, Public Chain, Enygma Sovereign and Enygma Public.
+
+
+## Findings navigation
+
+- [Canton finding notes](../analysis/findings/canton/README.md)
+- [Ethereum Mainnet finding notes](../analysis/findings/ethereum/README.md)
+- [Rayls component-specific finding notes](../analysis/findings/rayls/README.md)
+- [Cross-platform infrastructure findings](../analysis/findings/cross-platform/README.md)
+
+The register contains 37 source IDs at this checkpoint. This restructuring does not add, delete, or reclassify any source.

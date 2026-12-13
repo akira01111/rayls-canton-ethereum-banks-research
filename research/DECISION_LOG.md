@@ -61,3 +61,16 @@ Do not overwrite existing evidence or silently change the scope. Record material
 ### Preservation
 - The original stash remains the recovery source for the prior workspace changes.
 - Do not drop the stash until all legacy content has been reviewed and any useful material has been safely migrated.
+
+
+## 2026-12-13 — per-platform finding records adopted
+
+- One detailed adjudicated finding per file under analysis/findings/.
+- Canton and Ethereum Mainnet remain the primary comparison; Rayls remains the third architectural reference.
+- Rayls Private Network / Enygma Sovereign and Enygma Public are separate research folders; cryptographic scope is recorded separately.
+- Cross-platform infrastructure findings have their own folder.
+- FINDINGS_LOG.md remains the master index; existing Finding IDs, Source IDs, and Evidence IDs are preserved.
+- Use the same research question, claim, scope, evidence, observation, finding/classification, interpretation, limitations, confidence, reproduction, banking implication, and related-record structure.
+- Do not upgrade classifications, close open questions, or claim independent verification as a result of restructuring.
+- The 11 Workflow 1–2 raw evidence directories are in the transfer archive and validated there; raw bytes are not included in this branch update.
+- W3-PRIMARY-DOCS-001 is registered as a documentation-review note and supports documentation-scoped findings only.

@@ -1,78 +1,81 @@
 # Canton vs Ethereum for Banks — Where Does Rayls Fit?
 
-Independent, evidence-led research comparing Canton Network and Ethereum Mainnet across institutional banking workflows, with Rayls assessed as a separate third architectural reference.
+Independent, evidence-led research comparing **Canton Network** and **Ethereum Mainnet** across institutional banking workflows, with **Rayls** assessed separately as a third architectural reference.
 
 > **Research question:** Canton vs Ethereum for banks: which is better?
 
 ## Research objective
 
-Banks do not choose a blockchain in isolation. They choose an architecture, settlement asset, legal arrangement, governance model and operational perimeter for a specific workflow. This project therefore avoids declaring a universal winner and compares evidence by use case.
+Banks evaluate financial-market infrastructure against a specific workflow, settlement asset, legal arrangement, governance model, privacy boundary, and operating perimeter. This project compares platforms by banking use case rather than declaring a universal winner.
 
-## Scope
+## Research scope
 
-### Primary platforms
+### Primary comparison
 - Canton Network.
 - Ethereum Mainnet.
 
 ### Third architectural reference
-Rayls is assessed separately through Rayls Sovereign, Rayls Private Network, Rayls Public Chain, Enygma Sovereign and Enygma Public. Do not conflate these components. A private EVM or private Hyperledger Besu network is not Ethereum Mainnet. Enygma Public testnet evidence is not mainnet production evidence.
+Rayls is examined through distinct components: Rayls Sovereign, Rayls Private Network, Rayls Public Chain, Enygma Sovereign, and Enygma Public. Do not conflate these components. A private EVM or private Hyperledger Besu network is not Ethereum Mainnet. Enygma Public testnet evidence is not production-mainnet evidence.
 
-### Banking workflows
+### Three banking workflows
 1. Wholesale interbank payments and settlement.
 2. Tokenized assets and collateral lifecycle.
 3. Confidential institutional payments and asset transfers.
 
-## Current research checkpoint — 12 December 2026
+## Research checkpoint — 13 December 2026
 
-- **Source Register:** 31 source IDs.
-- **Findings Log:** 12 adjudicated findings across Workflows 1 and 2.
-- **Evidence Register:** 16 records — 12 research-related records, 2 legacy RPC snapshots and 2 capture-tool smoke tests. The four 9 Dec RPC/tooling evidence sets are now mirrored in this branch. Eight 11 Dec Workflow 1–2 source captures and three SG raw artifacts remain in the submitted transfer archive and are not part of this commit; the Tokenomics observation note remains an indexed-excerpt note.
-- **Evidence Reconciliation:** Crosswalk links the eight original captures, three SG captures and the later Tokenomics Outcomes excerpt to findings.
-- **Comparison Matrix:** Workflow 1 and 2 Canton/Ethereum evidence summaries are populated. Workflow 3 and all 13 technical-dimension rows remain open. Rayls findings remain unadjudicated.
-- **Open Questions:** SG milestone duplication, stablecoin milestone proof, repo deliverables, legal settlement finality, and Workflow 3 privacy/control questions remain open.
-- **No winner selected.** Findings are not a scorecard.
+| Register | Current count / status |
+|---|---|
+| Source Register | **37 source IDs** |
+| Adjudicated Findings | **19 findings**, with one detailed file per finding |
+| Evidence Register | **17 records**: 13 research-related, 2 historical RPC snapshots, 2 tooling smoke tests |
+| Workflow 1 | Partially adjudicated at source/document level |
+| Workflow 2 | Partially adjudicated at source/document level |
+| Workflow 3 | First-pass documentation adjudication; production and independent checks remain open |
+| Independent banking-workflow transaction observation | Not yet established |
 
-A 9 Dec 2026 Tokenomics Outcomes notice excerpt records approval language and a weight-1 request relating to SG Forge's USDCV/EURCV deployment under CIP-0115. This is recorded as an official notice excerpt, not independent transaction verification; the underlying transaction hash/value was not available in the indexed excerpt.
+The 11 raw Workflow 1–2 capture directories were recovered and hash-checked in the supplied transfer archive. **Their raw bytes are not included in this branch update.** See [raw evidence import status](evidence/RAW_EVIDENCE_IMPORT_STATUS.md). A hash match proves byte integrity, not the truth of an institutional claim.
 
-## Evidence principles
+## Evidence and research method
 
-1. Prefer primary protocol documentation, source code, contracts, explorers, governance and operator records.
-2. Record exact locators and retrieval/check dates.
-3. Distinguish verified document contents, official claims, independent observations, inference, unknowns and contradictions.
-4. Keep protocol behavior separate from application features, deployment configuration and legal agreements.
-5. A hash proves byte integrity, not factual truth.
-6. Do not infer legal finality, redemption rights, production adoption or transaction completion from a product page or press release.
-7. Do not double-count SG's July and November collateral disclosures until a unique transaction is established.
+1. Prefer primary protocol documentation, source code, contracts, explorers, governance records, and operator records.
+2. Record exact locators, dates, versions, and environments.
+3. Separate VERIFIED FACT, OFFICIAL CLAIM, INDEPENDENT OBSERVATION, INFERENCE, UNKNOWN / NOT VERIFIED, and CONTRADICTION.
+4. Keep protocol behavior separate from application logic, deployment configuration, and legal arrangements.
+5. Preserve original outputs; never edit raw evidence to improve a conclusion.
+6. Do not infer legal finality, redemption rights, production adoption, or transaction completion from a product page or press release.
+7. Keep the July/November Société Générale collateral disclosure question unresolved until a unique transaction is established.
+
+## Start here
+
+1. [Research Plan](research/RESEARCH_PLAN.md)
+2. [Institutional Requirements Baseline](research/INSTITUTIONAL_REQUIREMENTS.md)
+3. [Source Register](sources/SOURCE_REGISTER.md)
+4. [Evidence Register](evidence/EVIDENCE_REGISTER.md)
+5. [Adjudicated Findings — master index](analysis/FINDINGS_LOG.md)
+6. [Per-platform findings](analysis/findings/README.md)
+7. [Evidence Reconciliation](analysis/EVIDENCE_RECONCILIATION.md)
+8. [Comparison Matrix](analysis/COMPARISON_MATRIX.md)
+9. [Open Questions](analysis/OPEN_QUESTIONS.md)
+10. [Verification Status](analysis/VERIFICATION_STATUS.md)
 
 ## Repository map
 
 | Location | Purpose |
 |---|---|
-| research/ | Scope, requirements baseline, decision history and handover |
-| sources/ | Source Register |
-| evidence/ | Evidence Register and raw artifacts |
-| analysis/ | Findings, reconciliation, matrix, open questions and verification status |
-| experiments/ | Reproducible checks and experiment log |
-| drafts/ | Long-form article work |
+| research/ | Research scope, requirements, decision history, and handover |
+| sources/ | Source Register and source locators |
+| evidence/ | Evidence Register, raw artifact references, and transfer status |
+| analysis/findings/canton/ | Canton finding notes |
+| analysis/findings/ethereum/ | Ethereum Mainnet finding notes |
+| analysis/findings/rayls/ | Rayls component-specific finding notes |
+| analysis/findings/cross-platform/ | External and shared infrastructure findings |
+| analysis/ | Master Findings Log, Comparison Matrix, Open Questions, and verification records |
+| experiments/ | Reproducible technical checks and experiment logs |
+| drafts/ | Long-form article drafts |
 | publication/ | Publication and discoverability records |
 | scripts/ | Evidence capture and validation helpers |
 
-## Exporting local raw evidence for review
-
-The original capture files and uncommitted edits remain in the Codespaces working tree. Run `scripts/package-evidence-transfer.sh` from the repository root to export the tracked diff, Git status, all non-ignored untracked files (including raw evidence), and a SHA-256 manifest into `research-workspace-transfer-2026-12-12.tar.gz`. It does not stage, commit, push, stash, switch branches, reset or merge. Inspect the archive for credentials/secrets before sharing it; do not add the transfer archive to Git.
-
-## Start here
-
-1. Read research/RESEARCH_PLAN.md.
-2. Review research/INSTITUTIONAL_REQUIREMENTS.md.
-3. Use sources/SOURCE_REGISTER.md and evidence/EVIDENCE_REGISTER.md.
-4. Read analysis/FINDINGS_LOG.md and analysis/EVIDENCE_RECONCILIATION.md before using any conclusion.
-5. Check analysis/OPEN_QUESTIONS.md and analysis/VERIFICATION_STATUS.md before claiming that a workflow is complete.
-
-## Current limitations
-
-The remote branch initially contained empty source/evidence/findings placeholders. This repair adds a source register, adjudicated findings and reconciliation from the 12 Dec project handover. The remaining eight 11 Dec Workflow 1–2 captures and three SG raw artifacts are available in the reviewed transfer archive but have not been imported to this branch. SRC-CAN-010's exact CantonNews URL has been recovered and recorded; the related duplicate-transaction question remains open. The SG press release PDF was read through indexed text; the original PDF bytes were not archived in the earlier capture. The Tokenomics Outcomes page was not directly accessible in the current review; its finding is limited to the indexed excerpt.
-
 ## Publication intent
 
-The primary deliverable is a long-form Deep Answer with the exact research question as its title, a direct answer in its opening sentences, a compact workflow table, original evidence, precise source links and explicit limitations. Medium is the canonical article target; Binance Square is the adapted second platform. Record publication URLs only after publication actually happens.
+The primary output is a long-form Deep Answer using the exact research question as its title, a direct answer in the opening sentences, workflow-based comparison, original evidence, precise source links, and explicit limitations. Medium is the canonical article target; Binance Square is the adapted second platform. Publication URLs are recorded only after publication actually occurs.

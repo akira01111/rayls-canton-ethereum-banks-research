@@ -9,7 +9,7 @@
 - Two legacy RPC snapshots and two capture-helper smoke tests were captured on 9 December 2026. These are indexed separately and do not support the adjudicated bank-workflow findings.
 - Three SG-specific evidence records were recorded on 12 December 2026.
 - One additional Tokenomics Outcomes notice excerpt was reviewed during this repair on 12 December 2026.
-- The Evidence Register therefore indexes 16 records in total: 12 research-related records plus two legacy RPC snapshots and two tooling smoke tests; the reconciliation crosswalk intentionally contains only the 12 records relevant to current findings.
+- The Evidence Register now indexes 17 records in total: 13 research-related records (including the Workflow 3 documentation-review note) plus two legacy RPC snapshots and two tooling smoke tests. The original crosswalk below covers the 12 Workflow 1–2 records; Workflow 3 is recorded separately below.
 - The four 9 Dec auxiliary evidence sets (two legacy RPC snapshots and two tooling smoke tests) have been imported into this branch. Their metadata parsed, all stdout/stderr SHA-256 values matched, and all four stderr files were empty.
 - The submitted Codespaces archive also contains eight Workflow 1–2 source captures and three SG evidence artifacts. Their hashes were recalculated from the extracted archive and matched their metadata/register values, but those eleven raw evidence sets are not included in this commit.
 - A hash match verifies artifact integrity only, not the truth of the underlying institutional claim.
@@ -57,6 +57,18 @@ The 2 November SG press release reports a USD 10m collateral-acceptance transact
 - Obtain a direct, durable copy of the 9 December Tokenomics outcome page or preserve its full message and metadata; the current record is an indexed-excerpt observation.
 - Determine whether July and November SG collateral disclosures refer to the same transaction; otherwise retain UNKNOWN.
 - Independently inspect transaction, contract or settlement artifacts before upgrading official claims.
+
+
+
+## Workflow 3 — Confidential institutional payments and asset transfers
+
+### Evidence-to-finding crosswalk
+
+| Evidence ID | Source / observation | Finding(s) | Disposition |
+|---|---|---|---|
+| W3-PRIMARY-DOCS-001 | Curated review of official Canton, Ethereum, and Rayls primary documentation | FND-CAN-W3-PRIVACY-001; FND-CAN-W3-AUDIT-001; FND-ETH-W3-TRANSPARENCY-001; FND-RAY-W3-SOV-001; FND-RAY-W3-PUB-001; FND-RAY-W3-CRYPTO-001; FND-ETH-POS-FINALITY-001 | VERIFIED FACT about cited official documentation only. Not a raw page archive, production deployment audit, source-code audit, regulator-access test, or independent transaction test. SHA-256 of observations.md: cac5f0132a59868c4529eeba2c6a891db2cbcd07. |
+
+These seven notes are linked in [FINDINGS_LOG.md](FINDINGS_LOG.md) and stored under [analysis/findings/](findings/README.md). No production Daml configuration, deployed regulator access, Rayls CTS ACL/key custody, or independent confidential-transfer transaction was tested in this evidence note. See [Q-W3-001](OPEN_QUESTIONS.md), [Q-RAY-001](OPEN_QUESTIONS.md), and [Q-RAY-002](OPEN_QUESTIONS.md).
 
 ## Disposition rule
 

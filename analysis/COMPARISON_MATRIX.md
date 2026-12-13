@@ -42,3 +42,27 @@ This is a working evidence matrix, not a scorecard. The comparison is workflow-s
 ## Provisional conclusion
 
 The current evidence does not justify declaring one platform better for all bank workflows. The Workflow 3 documentation review indicates that Canton, Ethereum Mainnet and Rayls make different trade-offs around peer confidentiality, operator visibility and auditor access. These are documented design distinctions, not a production-equivalence test. Complete deployment-specific checks, remaining technical dimensions and open legal/operational questions before drafting a comparative ranking.
+
+
+## Detailed finding records
+
+Use these linked notes to inspect supporting evidence, scope, confidence, and limitations. The index does not change the matrix's existing assessments.
+
+### Workflow 1 — Wholesale interbank payments and settlement
+
+- **Canton:** [FND-CAN-DISH-001](findings/canton/FND-CAN-DISH-001.md); [FND-CAN-DISH-002](findings/canton/FND-CAN-DISH-002.md); [FND-CAN-USDCX-001](findings/canton/FND-CAN-USDCX-001.md)
+- **Ethereum Mainnet:** [FND-ETH-JPMD-001](findings/ethereum/FND-ETH-JPMD-001.md); [FND-ETH-USDC-001](findings/ethereum/FND-ETH-USDC-001.md)
+
+### Workflow 2 — Tokenized assets and collateral lifecycle
+
+- **Canton:** [FND-CAN-SG-CIP-0115-001](findings/canton/FND-CAN-SG-CIP-0115-001.md); [FND-CAN-SG-COLLATERAL-001](findings/canton/FND-CAN-SG-COLLATERAL-001.md); [FND-CAN-SG-COLLATERAL-DUPLICATE-001](findings/canton/FND-CAN-SG-COLLATERAL-DUPLICATE-001.md); [FND-CAN-SG-CIP-0115-002](findings/canton/FND-CAN-SG-CIP-0115-002.md)
+- **Ethereum Mainnet:** [FND-ETH-NRWBANK-001](findings/ethereum/FND-ETH-NRWBANK-001.md)
+- **Cross-platform:** [FND-CROSS-ECB-PONTES-001](findings/cross-platform/FND-CROSS-ECB-PONTES-001.md); [FND-CROSS-DTCC-TOKENIZATION-001](findings/cross-platform/FND-CROSS-DTCC-TOKENIZATION-001.md)
+
+### Workflow 3 — Confidential institutional payments and asset transfers
+
+- **Canton:** [FND-CAN-W3-PRIVACY-001](findings/canton/FND-CAN-W3-PRIVACY-001.md); [FND-CAN-W3-AUDIT-001](findings/canton/FND-CAN-W3-AUDIT-001.md)
+- **Ethereum Mainnet:** [FND-ETH-W3-TRANSPARENCY-001](findings/ethereum/FND-ETH-W3-TRANSPARENCY-001.md)
+- **Rayls:** [FND-RAY-W3-SOV-001](findings/rayls/private-network-enygma-sovereign/FND-RAY-W3-SOV-001.md); [FND-RAY-W3-PUB-001](findings/rayls/enygma-public/FND-RAY-W3-PUB-001.md); [FND-RAY-W3-CRYPTO-001](findings/rayls/cryptographic-scope/FND-RAY-W3-CRYPTO-001.md)
+
+[Full per-platform findings index](findings/README.md).
