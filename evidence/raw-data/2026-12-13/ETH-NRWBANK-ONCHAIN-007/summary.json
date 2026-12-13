@@ -1,0 +1,90 @@
+{
+  "evidenceId": "ETH-NRWBANK-ONCHAIN-007",
+  "sourceTemplate": "evidence/raw-data/2026-12-13/ETH-NRWBANK-ONCHAIN-006/derived/stateXmlTemplate.xml",
+  "sourceTemplateSHA256": "ed3b57871dbe4e9176eaea4d3fc297b6ee3f4a017848fc9563d5ee251e774d46",
+  "branch": "research/structured-findings-2026-12-13",
+  "block": "0x19359a5",
+  "selectorSignature": "content()",
+  "selector": "0x8a4d5a67",
+  "references": [
+    {
+      "index": 0,
+      "href": "web3://0x80822797b392762eb3b05c1d13be7f37e81246b4:1/content",
+      "address": "0x80822797b392762eb3b05c1d13be7f37e81246b4",
+      "chainId": 1,
+      "method": "content",
+      "integrity": "keccak256-0xa8e8c355f0f356dbd523551f0cb0af80ff97cf74d62602c0b6c1eb3c92e6f992",
+      "selector": "0x8a4d5a67",
+      "providerResults": {
+        "publicnode": {
+          "chainId": "0x1",
+          "chainError": null,
+          "codeBytes": 0,
+          "codeError": "HTTP 403",
+          "contentError": "HTTP 403",
+          "contentBytes": null,
+          "contentSHA256": null,
+          "contentKeccak256": null,
+          "keccakError": null,
+          "expectedIntegrity": "keccak256-0xa8e8c355f0f356dbd523551f0cb0af80ff97cf74d62602c0b6c1eb3c92e6f992",
+          "integrityMatches": null,
+          "decodeError": null
+        },
+        "drpc": {
+          "chainId": "0x1",
+          "chainError": null,
+          "codeBytes": 3820,
+          "codeError": null,
+          "contentError": null,
+          "contentBytes": 17836,
+          "contentSHA256": "277cec65c2c53ded756728b31df9d1c676bc3ced68b8f44feaac1e24ce32773c",
+          "contentKeccak256": "0xa8e8c355f0f356dbd523551f0cb0af80ff97cf74d62602c0b6c1eb3c92e6f992",
+          "keccakError": null,
+          "expectedIntegrity": "keccak256-0xa8e8c355f0f356dbd523551f0cb0af80ff97cf74d62602c0b6c1eb3c92e6f992",
+          "integrityMatches": true,
+          "decodeError": null
+        }
+      }
+    },
+    {
+      "index": 1,
+      "href": "web3://0xca25bb9bc42923e5455a158000274f0068fa8b5f:1/content",
+      "address": "0xca25bb9bc42923e5455a158000274f0068fa8b5f",
+      "chainId": 1,
+      "method": "content",
+      "integrity": "keccak256-0x509a688f3848a13c30b8f5fe75b6b82e23ce057808d6dbe44c85c019af4f90e4",
+      "selector": "0x8a4d5a67",
+      "providerResults": {
+        "publicnode": {
+          "chainId": "0x1",
+          "chainError": null,
+          "codeBytes": 0,
+          "codeError": "HTTP 403",
+          "contentError": "HTTP 403",
+          "contentBytes": null,
+          "contentSHA256": null,
+          "contentKeccak256": null,
+          "keccakError": null,
+          "expectedIntegrity": "keccak256-0x509a688f3848a13c30b8f5fe75b6b82e23ce057808d6dbe44c85c019af4f90e4",
+          "integrityMatches": null,
+          "decodeError": null
+        },
+        "drpc": {
+          "chainId": "0x1",
+          "chainError": null,
+          "codeBytes": 3820,
+          "codeError": null,
+          "contentError": null,
+          "contentBytes": 72976,
+          "contentSHA256": "66999fb7693e9fbbdcb3e5de3e64d6b16f805252852a8fb01a071f604e481e68",
+          "contentKeccak256": "0x509a688f3848a13c30b8f5fe75b6b82e23ce057808d6dbe44c85c019af4f90e4",
+          "keccakError": null,
+          "expectedIntegrity": "keccak256-0x509a688f3848a13c30b8f5fe75b6b82e23ce057808d6dbe44c85c019af4f90e4",
+          "integrityMatches": true,
+          "decodeError": null
+        }
+      }
+    }
+  ],
+  "interpretation": "No conclusion about ISIN or legal identity is made in this capture."
+}

@@ -1,0 +1,10 @@
+{
+  "provider": "https://eth.drpc.org",
+  "method": "eth_chainId",
+  "params": [],
+  "startedUTC": "2026-12-13T07:56:57.791Z",
+  "finishedUTC": "2026-12-13T07:56:57.822Z",
+  "httpStatus": 200,
+  "responseBytes": 39,
+  "error": null
+}

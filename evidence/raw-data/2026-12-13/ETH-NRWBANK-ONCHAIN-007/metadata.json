@@ -1,0 +1,11 @@
+{
+  "evidenceId": "ETH-NRWBANK-ONCHAIN-007",
+  "captureDateUTC": "2026-12-13T07:56:59.606Z",
+  "providers": {
+    "publicnode": "https://ethereum-rpc.publicnode.com",
+    "drpc": "https://eth.drpc.org"
+  },
+  "block": "0x19359a5",
+  "rawRequestsAndResponsesPreserved": true,
+  "previousEvidenceModified": false
+}

@@ -1,0 +1,13 @@
+{
+  "endpoint": "https://eth.drpc.org",
+  "method": "eth_getCode",
+  "params": [
+    "0x266f10c81500a5412160fDf9959F9c7D93268E94",
+    "0x19359a5"
+  ],
+  "startedUTC": "2026-12-13T07:37:20.641Z",
+  "finishedUTC": "2026-12-13T07:37:20.878Z",
+  "httpStatus": 200,
+  "responseBytes": 40886,
+  "error": null
+}

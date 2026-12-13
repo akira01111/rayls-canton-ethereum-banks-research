@@ -1,0 +1,15 @@
+{
+  "evidenceId": "ETH-NRWBANK-ONCHAIN-005",
+  "status": "PARTIAL_CAPTURE",
+  "existingFiles": [
+    "rpc/function-selector.metadata.json",
+    "rpc/function-selector.request.json",
+    "rpc/function-selector.response.json",
+    "rpc/historical-block.metadata.json",
+    "rpc/historical-block.request.json",
+    "rpc/historical-block.response.json"
+  ],
+  "reason": "dRPC free plan rejected web3_sha3; contract call was not attempted.",
+  "rawFilesPreserved": true,
+  "recoveryDateUTC": "2026-12-13T07:50:33.421Z"
+}

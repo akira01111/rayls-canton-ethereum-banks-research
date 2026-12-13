@@ -1,0 +1,12 @@
+{
+  "endpoint": "https://eth.drpc.org",
+  "method": "eth_getTransactionByHash",
+  "params": [
+    "0xbfaf0e67cdc3eb2015b49e6d31cedc244ab8a72d0976be51bee99ecc5136bcf7"
+  ],
+  "startedUTC": "2026-12-13T07:18:54.018Z",
+  "finishedUTC": "2026-12-13T07:18:54.301Z",
+  "httpStatus": 200,
+  "responseBytes": 2406,
+  "error": null
+}

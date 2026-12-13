@@ -1,0 +1,392 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:icma:xsd:ICMABondDataTaxonomy" xmlns:evmstate="urn:evm:state:1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:icma:xsd:ICMABondDataTaxonomy icma-bond-data-taxonomy.xsd">
+	<!--
+		ERC-8100: XML representation of contract state using evmstate bindings.
+		Specification: https://ercs.ethereum.org/ERCS/erc-8100
+		Authors: Christian Fries and Raphael Prandtl.
+		FixedRateBond template: scalar terms and the coupon schedule are resolved at one block.
+		Only evmstate-bound values are resolved from contract getters.
+		DocumentDate currently uses the agreed issueDate, not an authoring timestamp.
+		DocumentId identifies the chain, contract and represented stateVersion at that block.
+		Review unbound terms before publication, especially names/descriptions.
+		Minimum denomination and integral multiples follow one specified denomination.
+		Amount scale = 2; price/interest percentage scale = 4 (FixedRateBondConventions).
+		ISIN/WKN are empty before assignment; assetToken is the zero address before minting.
+		DocumentStatus is PENDING until successful minting, then ISSUED (including after redemption).
+
+		This version is pre-configured for NRW.BANK (LEI: 52990002O5KK6XOGJ020).
+		Issuer metadata, descriptions and other unbound terms are preset for this
+		issuer and product, together with the accompanying NRW.BANK XSLT stylesheets.
+		More general versions could parameterize the issuer metadata and adapt the
+		wording and product assumptions consistently across the XML template and XSLT.
+	-->
+	<ICMABondDataTaxonomy>
+		<DocumentInformation>
+			<BDTVersion>2.1.0</BDTVersion>
+			<DocumentId evmstate:call="documentId()(string)"/>
+			<DocumentVersion>1.0.0</DocumentVersion>
+			<DocumentDescription>Fixkupon-Anleihe der NRW.BANK</DocumentDescription>
+			<DocumentDate evmstate:call="issueDate()(uint64)" evmstate:format="iso8601-date"/>
+			<DocumentStatus evmstate:call="documentStatus()(string)"/>
+			<DocumentContacts>
+				<Name>NRW.BANK</Name>
+			</DocumentContacts>
+		</DocumentInformation>
+		<IssuanceDataGroup>
+			<IssuanceDescription>Fixkupon-Anleihe der NRW.BANK</IssuanceDescription>
+			<PartyGroup>
+				<!-- Issuer -->
+				<Party>
+					<PartyName>NRW.BANK</PartyName>
+					<LEIIdentifier>52990002O5KK6XOGJ020</LEIIdentifier>
+					<CountryOfIncorporation>DE</CountryOfIncorporation>
+					<Address>
+						<City>Duesseldorf</City>
+						<Country>DE</Country>
+					</Address>
+					<PartyRole>
+						<PartyRoleType>ISSUER</PartyRoleType>
+					</PartyRole>
+					<PartyRating>
+						<Rating>
+							<RatingAgency>MOODYS</RatingAgency>
+							<RatingValue>Aa1</RatingValue>
+							<RatingOutlook>STABLE</RatingOutlook>
+						</Rating>
+					</PartyRating>
+					<PartyRating>
+						<Rating>
+							<RatingAgency>SNPG</RatingAgency>
+							<RatingValue>AA</RatingValue>
+							<RatingOutlook>STABLE</RatingOutlook>
+						</Rating>
+					</PartyRating>
+					<PartyRating>
+						<Rating>
+							<RatingAgency>FITCH</RatingAgency>
+							<RatingValue>AAA</RatingValue>
+							<RatingOutlook>STABLE</RatingOutlook>
+						</Rating>
+					</PartyRating>
+					<PartyRating>
+						<Rating>
+							<RatingAgency>SCOPE</RatingAgency>
+							<RatingValue>AAA</RatingValue>
+							<RatingOutlook>STABLE</RatingOutlook>
+						</Rating>
+					</PartyRating>
+				</Party>
+				<!-- Registrar -->
+				<Party>
+					<PartyName>Cashlink Technologies GmbH</PartyName>
+					<LEIIdentifier>391200SQCZ75EP1QT879</LEIIdentifier>
+					<CountryOfIncorporation>DE</CountryOfIncorporation>
+					<Address>
+						<City>Frankfurt am Main</City>
+						<Country>DE</Country>
+					</Address>
+					<PartyRole>
+						<PartyRoleType>REGISTRAR</PartyRoleType>
+					</PartyRole>
+				</Party>
+				<!-- Settlement Agent -->
+				<Party>
+					<PartyName>Deutsche Bundesbank</PartyName>
+					<LEIIdentifier>529900SEOICVR2VM6Y05</LEIIdentifier>
+					<CountryOfIncorporation>DE</CountryOfIncorporation>
+					<Address>
+						<City>Frankfurt am Main</City>
+						<Country>DE</Country>
+					</Address>
+					<PartyRole>
+						<PartyRoleType>SETTLEMENT_AGENT</PartyRoleType>
+					</PartyRole>
+				</Party>
+				<!-- Collective custodian -->
+				<Party>
+					<PartyName>DZ BANK AG Deutsche Zentral-Genossenschaftsbank</PartyName>
+					<LEIIdentifier>529900HNOAA1KXQJUQ27</LEIIdentifier>
+					<CountryOfIncorporation>DE</CountryOfIncorporation>
+					<Address>
+						<City>Frankfurt am Main</City>
+						<Country>DE</Country>
+					</Address>
+					<PartyRole>
+						<OtherPartyRoleType>Collective Registered Holder</OtherPartyRoleType>
+					</PartyRole>
+				</Party>
+			</PartyGroup>
+			<Issuance>
+				<IssuanceType>STANDALONE</IssuanceType>
+				<IssuanceDescription>Emission einer Fixkupon-Anleihe der NRW.BANK</IssuanceDescription>
+				<PrivatePlacement>
+					<PrivatePlacement>true</PrivatePlacement>
+				</PrivatePlacement>
+				<!-- Technical denomination: one token -->
+				<SpecifiedDenomination>
+					<Value>1</Value>
+					<AmountType>TOKEN</AmountType>
+				</SpecifiedDenomination>
+				<!-- Nominal denomination per token -->
+				<SpecifiedDenomination>
+					<Value evmstate:call="specifiedDenomination()(uint256)" evmstate:format="decimal" evmstate:scale="2"/>
+					<AmountType>NOMINAL</AmountType>
+					<Currency>EUR</Currency>
+				</SpecifiedDenomination>
+				<!-- Minimum denomination or smallest tradable unit -->
+				<!-- This template sets the minimum and increment to one token's nominal value.
+				     All three nominal amounts follow the bond's specified denomination. -->
+				<MinimumDenomination>
+					<Value evmstate:call="specifiedDenomination()(uint256)" evmstate:format="decimal" evmstate:scale="2"/>
+					<AmountType>NOMINAL</AmountType>
+					<Currency>EUR</Currency>
+				</MinimumDenomination>
+				<!-- Permitted increments above the minimum denomination -->
+				<IntegralMultiples>
+					<Value evmstate:call="specifiedDenomination()(uint256)" evmstate:format="decimal" evmstate:scale="2"/>
+					<AmountType>NOMINAL</AmountType>
+					<Currency>EUR</Currency>
+				</IntegralMultiples>
+				<!-- Coupon schedule amounts use one specified denomination as CalculationAmount. -->
+				<CalculationAmount>
+					<Value evmstate:call="specifiedDenomination()(uint256)" evmstate:format="decimal" evmstate:scale="2"/>
+					<AmountType>NOMINAL</AmountType>
+					<Currency>EUR</Currency>
+				</CalculationAmount>
+				<!-- Issue volume -->
+				<InitialAggregateAmount>
+					<Value evmstate:call="initialAggregateAmount()(uint256)" evmstate:format="decimal" evmstate:scale="2"/>
+					<AmountType>NOMINAL</AmountType>
+					<Currency>EUR</Currency>
+				</InitialAggregateAmount>
+				<SpecifiedCurrency>EUR</SpecifiedCurrency>
+				<!-- Pricing, issue and settlement dates -->
+				<!-- Agreed dates from the deployment payload; confirmation has its own confirmedAt timestamp. -->
+				<PricingDate evmstate:call="pricingDate()(uint64)" evmstate:format="iso8601-date"/>
+				<IssueDate evmstate:call="issueDate()(uint64)" evmstate:format="iso8601-date"/>
+				<!-- Optional ExecutionTime omitted: legal issuance time is not the trade confirmation time. -->
+				<SettlementDate evmstate:call="settlementDate()(uint64)" evmstate:format="iso8601-date"/>
+				<!-- Issue price -->
+				<IssuePrice>
+					<Value evmstate:call="issuePrice()(uint256)" evmstate:format="decimal" evmstate:scale="4"/>
+					<PriceType>PERCENT</PriceType>
+				</IssuePrice>
+				<!-- Delivery versus payment -->
+				<Delivery>DVP</Delivery>
+				<!-- Unlisted -->
+				<Listing>
+					<Listed>false</Listed>
+					<ListingVenue>
+						<Market>NOT_LISTED</Market>
+					</ListingVenue>
+				</Listing>
+				<!-- Ethereum: Security Token -->
+				<DLTPlatform>
+					<Type>Ethereum</Type>
+					<Accessibility>PUBLIC</Accessibility>
+					<Role>Tokenisation</Role>
+					<Operator>
+						<Decentralised>true</Decentralised>
+					</Operator>
+					<Name>Ethereum</Name>
+					<SmartContract>
+						<SmartContractName>Security Token Contract</SmartContractName>
+						<SmartContractDescription>Tokenised security managed by Cashlink</SmartContractDescription>
+						<SmartContractType>ERC-20</SmartContractType>
+						<SmartContractAddress evmstate:call="assetToken()(address)"/>
+						<Token>
+							<TokenType>SECURITY</TokenType>
+							<TokenTechnicalReference>ERC-20</TokenTechnicalReference>
+						</Token>
+					</SmartContract>
+				</DLTPlatform>
+				<!-- SBC - DVP Asset Contract -->
+				<!-- This FixedRateBond's tradeId() returns its own contract address as a 0x string. -->
+				<DLTPlatform>
+					<Role>Registration, Clearing and Settlement</Role>
+					<Name>SBC DVP asset contract</Name>
+					<SmartContract>
+						<SmartContractName>Asset Contract</SmartContractName>
+						<SmartContractType>ILockingContract</SmartContractType>
+						<SmartContractAddress evmstate:call="tradeId()(string)"/>
+						<Token>
+							<TokenType>ILockingContract</TokenType>
+							<TokenTechnicalReference>ERC-7573</TokenTechnicalReference>
+						</Token>
+					</SmartContract>
+				</DLTPlatform>
+				<!-- DVP Payment Contract -->
+				<DLTPlatform>
+					<Type>CashLocking</Type>
+					<Role>DVP payment contract</Role>
+					<Name>DVP payment contract</Name>
+					<SmartContract>
+						<SmartContractName>Payment Contract</SmartContractName>
+						<SmartContractType>IDecryptionContract</SmartContractType>
+						<SmartContractAddress evmstate:call="paymentContract()(address)"/>
+						<Token>
+							<TokenType>IDecryptionContract</TokenType>
+							<TokenTechnicalReference>ERC-7573</TokenTechnicalReference>
+						</Token>
+					</SmartContract>
+				</DLTPlatform>
+				<!-- Pontes Contract Seller -->
+				<!-- Current Payment.oracleOf(issuer/buyer) configuration at the rendered block.
+				     The issuer and buyer retain their identities when DvP roles reverse at redemption. -->
+				<DLTPlatform>
+					<Accessibility>PUBLIC</Accessibility>
+					<Role>DVPMethod</Role>
+					<Name>NRWBANKDVP</Name>
+					<SmartContract>
+						<SmartContractName>Pontes Adapter Seller Contract</SmartContractName>
+						<SmartContractType>IDecryptionOracleContract</SmartContractType>
+						<SmartContractAddress evmstate:call="issuerPaymentOracle()(address)"/>
+						<Token>
+							<TokenType>IDecryptionOracleContract</TokenType>
+							<TokenTechnicalReference>ERC-7573</TokenTechnicalReference>
+						</Token>
+					</SmartContract>
+				</DLTPlatform>
+				<!-- Pontes Contract Buyer -->
+				<DLTPlatform>
+					<Accessibility>PUBLIC</Accessibility>
+					<Role>DVPMethod</Role>
+					<Name>DZBANKDVP</Name>
+					<SmartContract>
+						<SmartContractName>Pontes Adapter Buyer Contract</SmartContractName>
+						<SmartContractType>IDecryptionOracleContract</SmartContractType>
+						<SmartContractAddress evmstate:call="buyerPaymentOracle()(address)"/>
+						<Token>
+							<TokenType>IDecryptionOracleContract</TokenType>
+							<TokenTechnicalReference>ERC-7573</TokenTechnicalReference>
+						</Token>
+					</SmartContract>
+				</DLTPlatform>
+				<!-- Non-syndicated distribution -->
+				<MethodOfDistribution>
+					<DistributionMethod>NON-SYNDICATED</DistributionMethod>
+				</MethodOfDistribution>
+				<!-- German law -->
+				<GoverningLaw>
+					<CountryCode>DE</CountryCode>
+				</GoverningLaw>
+				<!-- Withholding tax -->
+				<Tax>
+					<TaxCode>WITHHOLDING</TaxCode>
+				</Tax>
+				<!-- Issuance documentation -->
+				<IssuanceDocumentation>
+					<DocumentDetail>
+						<DocumentName>NRW.BANK Terms and Conditions</DocumentName>
+						<DocumentDate evmstate:call="issueDate()(uint64)" evmstate:format="iso8601-date"/>
+					</DocumentDetail>
+				</IssuanceDocumentation>
+				<!-- Regulation S Category 1 -->
+				<SellingRestrictions>
+					<REGS>
+						<RegSCode>REGS_CAT1</RegSCode>
+						<AdditionalNotes>as stipulated in the relevant documentation</AdditionalNotes>
+					</REGS>
+				</SellingRestrictions>
+				<!-- Target market -->
+				<TargetMarket>
+					<ManufacturerTargetMarketType>EU_MIFIDII_PROF_AND_ECPS</ManufacturerTargetMarketType>
+					<Other>The manufacturer target market (MiFID II product governance) comprises eligible counterparties and professional clients (all distribution channels).</Other>
+				</TargetMarket>
+				<NegativePledge>NOT_APPLICABLE</NegativePledge>
+				<GrossUp>NOT_APPLICABLE</GrossUp>
+				<CrossDefault>NOT_APPLICABLE</CrossDefault>
+				<!-- Redemption at maturity; percentage read from the bond -->
+				<Redemption>
+					<RedemptionType>MATURITY</RedemptionType>
+					<FinalRedemptionPercentage evmstate:call="finalRedemptionPercentage()(uint256)" evmstate:format="decimal" evmstate:scale="4"/>
+					<FinalRedemptionDate evmstate:call="maturityDate()(uint64)" evmstate:format="iso8601-date"/>
+					<RedemptionPaymentBasis>
+						<RedemptionPaymentBasisType>PAR</RedemptionPaymentBasisType>
+					</RedemptionPaymentBasis>
+				</Redemption>
+				<AdditionalIssuanceInformation>Electronic securities (elektronische Wertpapiere) in the form of crypto securities (Kryptowertpapiere) within the meaning of Sections 2(1), 4(3) eWpG, registered in a crypto securities register (Kryptowertpapierregister) within the meaning of Section 16 eWpG&#10;&#10;Registrar: Cashlink Technologies GmbH, Frankfurt am Main or any successor registrar as designated (benannt) by the Issuer towards the Collective Registered Holder from time to time in accordance with the terms and conditions of the Notes.&#10;&#10;Register / Transfer: The Notes will be registered in the form of collective entry (Sammeleintragung) in the name of the Collective Registered Holder in a crypto securities register (Kryptowertpapierregister) maintained by the Registrar in accordance with the German Electronic Securities Act (eWpG). The Collective Registered Holder manages the collective holdings of the Notes for itself (as an investor in the Notes) and the other Beneficiaries (Berechtigte). The rights in the Notes held by the investors as Beneficiaries (Berechtigte) are not recorded in the Register, but in the book-entry records of the Collective Registered Holder. Any transfers of rights in the Notes will only be recorded in such book-entry system and will not affect the entry in the Register.&#10;&#10;The Notes constitute unsecured and unsubordinated obligations of the Issuer and rank pari passu with all other unsecured and unsubordinated obligations of the Issuer.</AdditionalIssuanceInformation>
+			</Issuance>
+			<Product>
+				<SecurityShortName>NRW.BANK</SecurityShortName>
+				<SecurityLongName>NRW.BANK Fixkupon-Anleihe</SecurityLongName>
+				<!-- ISIN and WKN are read from the bond after assignment. -->
+				<SecurityIdentifierList>
+					<SecurityIdentifier>
+						<ISIN evmstate:call="isin()(string)"/>
+						<WKN evmstate:call="wkn()(string)"/>
+						<SeriesIdentifier>001</SeriesIdentifier>
+					</SecurityIdentifier>
+				</SecurityIdentifierList>
+				<!-- Electronic crypto security -->
+				<InitialFormOfNote>
+					<PhysicalFormOfNote>DEMATERIALISED</PhysicalFormOfNote>
+					<LegalTitleFormOfNote>BEARER</LegalTitleFormOfNote>
+				</InitialFormOfNote>
+				<!-- Electronic New Safekeeping Structure -->
+				<SafeKeepingStructure>NEW_SAFEKEEPING_STRUCTURE_ELECTRONIC</SafeKeepingStructure>
+				<!-- Not eligible as ECB collateral -->
+				<CentralBankEligibility>
+					<Eligible>false</Eligible>
+				</CentralBankEligibility>
+				<!-- Ranking and security -->
+				<StatusOfNote>
+					<Seniority>SENIOR</Seniority>
+					<Subordinated>UNSUBORDINATED</Subordinated>
+					<Secured>UNSECURED</Secured>
+				</StatusOfNote>
+				<Maturity>
+					<MaturityType>FIXED</MaturityType>
+					<MaturityDate evmstate:call="maturityDate()(uint64)" evmstate:format="iso8601-date"/>
+				</Maturity>
+				<!-- No instrument rating -->
+				<ExpectedProductRating>
+					<Unrated>true</Unrated>
+				</ExpectedProductRating>
+				<InterestPayment>
+					<InterestType>FIXED</InterestType>
+					<FixedRatePayment>
+						<InterestRate evmstate:call="interestRate()(uint256)" evmstate:format="decimal" evmstate:scale="4"/>
+						<!-- Dates use Following-adjusted paymentDate; amounts use ACT/ACT ICMA and
+						     the CalculationAmount above, including a short first period.
+						     FirstPayment carries only the transaction-specific SHORT classification;
+						     review it if this template is reused with another schedule. The complete
+						     bound schedule remains authoritative for dates and amounts. -->
+						<InterestPayments>
+							<InterestPaymentFrequency evmstate:call="interestPaymentFrequency()(string)"/>
+							<FirstPayment>
+								<BrokenDateProvision>
+									<BrokenDateType>SHORT</BrokenDateType>
+								</BrokenDateProvision>
+							</FirstPayment>
+							<ScheduledPaymentDates evmstate:call="couponSchedule()(tuple(uint64,uint256)[])" evmstate:item-element="ScheduledPayment">
+								<ScheduledPayment>
+									<PaymentDate evmstate:item-field="0" evmstate:format="iso8601-date"/>
+									<Amount>
+										<Value evmstate:item-field="1" evmstate:format="decimal" evmstate:scale="2"/>
+										<AmountType>MONEY</AmountType>
+										<Currency>EUR</Currency>
+									</Amount>
+								</ScheduledPayment>
+							</ScheduledPaymentDates>
+						</InterestPayments>
+						<InterestCommencementDate evmstate:call="interestCommencementDate()(uint64)" evmstate:format="iso8601-date"/>
+						<DayCountFraction evmstate:call="dayCountConvention()(string)"/>
+						<BusinessDayConvention>
+							<BusinessDayAdjustment>FOLLOWING</BusinessDayAdjustment>
+							<InterestCalculationAdjustment>UNADJUSTED</InterestCalculationAdjustment>
+						</BusinessDayConvention>
+					</FixedRatePayment>
+				</InterestPayment>
+				<!-- TARGET2 business day calendar -->
+				<BusinessDayCenter>
+					<SettlementSystemCalendar>
+						<Code>TARGET2</Code>
+						<Name>T2</Name>
+					</SettlementSystemCalendar>
+				</BusinessDayCenter>
+				<DLTBondIndicator>true</DLTBondIndicator>
+			</Product>
+		</IssuanceDataGroup>
+	</ICMABondDataTaxonomy>
+</Document>

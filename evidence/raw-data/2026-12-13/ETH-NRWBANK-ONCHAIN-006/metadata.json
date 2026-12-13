@@ -1,0 +1,19 @@
+{
+  "evidenceId": "ETH-NRWBANK-ONCHAIN-006",
+  "endpoint": "https://eth.drpc.org",
+  "method": "eth_call",
+  "parameters": [
+    {
+      "to": "0x266F10C81500A5412160fDf9959F9c7D93268E94",
+      "data": "0xf44f902c"
+    },
+    "0x19359a5"
+  ],
+  "captureStartedUTC": "2026-12-13T07:50:33.430Z",
+  "captureFinishedUTC": "2026-12-13T07:50:33.708Z",
+  "httpStatus": 200,
+  "responseBytes": 2790,
+  "error": null,
+  "selectorComputedLocally": true,
+  "rawResponsePreserved": true
+}

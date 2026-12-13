@@ -1,0 +1,20 @@
+Branch: research/structured-findings-2026-12-13
+Source SHA-256: 6c0ce2a31476ac4d9373f6afd8b08e225360691c27d1e9541aa290adcce39143
+Original logs analyzed: 20
+Distinct transactions queried: 7
+Decoded event records: 20
+ERC-20 Transfer events in full receipts: 2
+
+=== DECODED STANDARD EVENTS ===
+{"blockNumber":"0x193598e","transactionHash":"0x519cd05f3833039617745c799f9fd64a8d481d9a614e514c5343899a665e8ea9","logIndex":"0x301","emitter":"0xb2a02e947da6c16ec483320b1f0105c0e7bf46e2","topic0":"0x56e98e2b1e9c0f252e3eab9d288774f4683dfc522194c5acc670c35594afd785","event":"TransferIncepted","transferId":"0x266f10c81500a5412160fdf9959f9c7d93268e94000000000000000000000001","transferIdMatches":true,"amount":"1000000000","from":"0x375ed7dbe151fc60a39f64211e8b9afc8ccab1a4","to":"0xa20c13c3cdef196399048a4715bdc8286bb40aba","applicationTransactionBytes":608,"applicationTransactionSHA256":"dd7ca309bb083bc1cdd76f596ee3abd20a942be23fbed3dca5acff43ba60753d","encryptedSuccessKeyBytes":1923,"encryptedFailureKeyBytes":1926}
+{"blockNumber":"0x193598e","transactionHash":"0x519cd05f3833039617745c799f9fd64a8d481d9a614e514c5343899a665e8ea9","logIndex":"0x303","emitter":"0x266f10c81500a5412160fdf9959f9c7d93268e94","topic0":"0x886574b2eee64153fbfb4ca8878ae1db0724a35326423f17ded4dd325a27a0c0","event":"TokenLocked","transferId":"0x266f10c81500a5412160fdf9959f9c7d93268e94000000000000000000000001","transferIdMatches":true}
+{"blockNumber":"0x193599d","transactionHash":"0x5daf584914418027405acba649f70dc1b574f47248f65866e4cd8bd2a70d201b","logIndex":"0x4d1","emitter":"0xb2a02e947da6c16ec483320b1f0105c0e7bf46e2","topic0":"0xc1a52360f3cec4442cfbf1d942bdf7de7c35e8f793a7168d2541ebd5df1d47c3","event":"TransferKeyRequested","transferId":"0x266f10c81500a5412160fdf9959f9c7d93268e94000000000000000000000001","transferIdMatches":true,"sender":"0x375ed7dbe151fc60a39f64211e8b9afc8ccab1a4","encryptedKeyBytes":1923}
+{"blockNumber":"0x19359a5","transactionHash":"0xc2c0d0345c807bf32027d4e898e55a74a8612e6681b92fa211aab9c64bc89fe7","logIndex":"0x22c","emitter":"0xb2a02e947da6c16ec483320b1f0105c0e7bf46e2","topic0":"0xbbb8eee481e941905aa70814a90c555f03e9ea97f6c391aae6b9b482dd5b53d9","event":"TransferKeyReleased","transferId":"0x266f10c81500a5412160fdf9959f9c7d93268e94000000000000000000000001","transferIdMatches":true,"sender":"0x068fd6d6d14713db4538feeddaff5df34b6939fc","success":true,"releasedKeyBytes":64}
+{"blockNumber":"0x19359a5","transactionHash":"0xc2c0d0345c807bf32027d4e898e55a74a8612e6681b92fa211aab9c64bc89fe7","logIndex":"0x22f","emitter":"0x266f10c81500a5412160fdf9959f9c7d93268e94","topic0":"0x726ca29b824ac540272a3ffa4bb935bc6e3ba655786c518b64f67ea6cadb0b8b","event":"TokenClaimed","transferId":"0x266f10c81500a5412160fdf9959f9c7d93268e94000000000000000000000001","transferIdMatches":true,"claimedKeyBytes":64}
+
+=== ERC-20 TRANSFERS ===
+{"transactionHash":"0x519cd05f3833039617745c799f9fd64a8d481d9a614e514c5343899a665e8ea9","tokenContract":"0x5fcc6789d2976f2058d4396f05b5bcca9d3fa289","from":"0x65ebef0652c2a113fc4371116ad397d348019b5d","to":"0x266f10c81500a5412160fdf9959f9c7d93268e94","valueRaw":"100","blockNumber":"0x193598e","logIndex":"0x302"}
+{"transactionHash":"0xc2c0d0345c807bf32027d4e898e55a74a8612e6681b92fa211aab9c64bc89fe7","tokenContract":"0x5fcc6789d2976f2058d4396f05b5bcca9d3fa289","from":"0x266f10c81500a5412160fdf9959f9c7d93268e94","to":"0x907453cfc7d104770d741611f1134617e82bdcd5","valueRaw":"100","blockNumber":"0x19359a5","logIndex":"0x22e"}
+
+Full report: evidence/raw-data/2026-12-13/ETH-NRWBANK-ONCHAIN-003/decoded-event-report.json
+Raw RPC requests and responses preserved separately.

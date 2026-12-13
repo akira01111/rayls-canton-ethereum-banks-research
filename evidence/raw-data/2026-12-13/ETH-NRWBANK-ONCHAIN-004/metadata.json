@@ -1,0 +1,9 @@
+{
+  "evidenceId": "ETH-NRWBANK-ONCHAIN-004",
+  "captureDateUTC": "2026-12-13T07:37:21.065Z",
+  "branch": "research/structured-findings-2026-12-13",
+  "endpoint": "https://eth.drpc.org",
+  "historicalBlock": "0x19359a5",
+  "rawResponsesPreserved": true,
+  "existingEvidenceModified": false
+}

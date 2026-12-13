@@ -1,0 +1,12 @@
+{
+  "evidenceId": "ETH-NRWBANK-ONCHAIN-003",
+  "type": "RPC receipts and transaction bodies plus derived event analysis",
+  "captureDateUTC": "2026-12-13T07:18:57.114Z",
+  "endpoint": "https://eth.drpc.org",
+  "chainId": "0x1",
+  "sourceEvidence": "evidence/raw-data/2026-12-13/ETH-NRWBANK-ONCHAIN-002/response.json",
+  "sourceResponseSHA256": "6c0ce2a31476ac4d9373f6afd8b08e225360691c27d1e9541aa290adcce39143",
+  "transactionCount": 7,
+  "rawKeyMaterialPrinted": false,
+  "rawEvidenceModified": false
+}

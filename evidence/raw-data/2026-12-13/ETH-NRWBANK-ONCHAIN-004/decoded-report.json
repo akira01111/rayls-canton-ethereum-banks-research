@@ -1,0 +1,48 @@
+{
+  "reportType": "Derived analysis; raw RPC bodies are stored separately.",
+  "chainId": "0x1",
+  "sourceEvidence": "evidence/raw-data/2026-12-13/ETH-NRWBANK-ONCHAIN-002/response.json",
+  "assetInception": {
+    "event": "TransferInceptedWithKeyGeneration",
+    "transferId": "17384124092497229176565686095620919837253822439426184346104431759866300727297",
+    "transferIdMatchesExpected": true,
+    "amount": "100",
+    "from": "0xa20c13c3cdef196399048a4715bdc8286bb40aba",
+    "to": "0x375ed7dbe151fc60a39f64211e8b9afc8ccab1a4",
+    "decryptionContract": "0xb2a02e947da6c16ec483320b1f0105c0e7bf46e2",
+    "applicationTransactionBytes": 608,
+    "applicationTransactionSHA256": "dd7ca309bb083bc1cdd76f596ee3abd20a942be23fbed3dca5acff43ba60753d"
+  },
+  "paymentInception": {
+    "event": "TransferIncepted",
+    "transferId": "17384124092497229176565686095620919837253822439426184346104431759866300727297",
+    "amount": "1000000000",
+    "from": "0x375ed7dbe151fc60a39f64211e8b9afc8ccab1a4",
+    "to": "0xa20c13c3cdef196399048a4715bdc8286bb40aba",
+    "applicationTransactionBytes": 608,
+    "applicationTransactionSHA256": "dd7ca309bb083bc1cdd76f596ee3abd20a942be23fbed3dca5acff43ba60753d"
+  },
+  "applicationPayloadsMatch": true,
+  "tokenMetadata": {
+    "tokenContract": "0x5fcc6789d2976f2058d4396f05b5bcca9d3fa289",
+    "block": "0x19359a5",
+    "name": "ID-421f3358-055d-3526-bef0-3ddb4d077b6e",
+    "symbol": "SBT",
+    "decimals": 0,
+    "totalSupplyRaw": "100"
+  },
+  "historicalContractCode": {
+    "token": {
+      "exists": true,
+      "bytes": 116
+    },
+    "sbc": {
+      "exists": true,
+      "bytes": 20424
+    },
+    "decryption": {
+      "exists": true,
+      "bytes": 23719
+    }
+  }
+}

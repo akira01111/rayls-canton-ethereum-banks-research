@@ -1,0 +1,12 @@
+{
+  "provider": "https://ethereum-rpc.publicnode.com",
+  "method": "web3_sha3",
+  "params": [
+    "0x636f6e74656e742829"
+  ],
+  "startedUTC": "2026-12-13T07:56:56.956Z",
+  "finishedUTC": "2026-12-13T07:56:57.250Z",
+  "httpStatus": 200,
+  "responseBytes": 102,
+  "error": null
+}

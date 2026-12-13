@@ -1,0 +1,13 @@
+{
+  "provider": "https://ethereum-rpc.publicnode.com",
+  "method": "eth_getCode",
+  "params": [
+    "0x80822797b392762eb3b05c1d13be7f37e81246b4",
+    "0x19359a5"
+  ],
+  "startedUTC": "2026-12-13T07:56:57.428Z",
+  "finishedUTC": "2026-12-13T07:56:57.610Z",
+  "httpStatus": 403,
+  "responseBytes": 152,
+  "error": "HTTP 403"
+}

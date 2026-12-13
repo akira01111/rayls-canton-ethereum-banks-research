@@ -1,0 +1,10 @@
+{
+  "provider": "https://ethereum-rpc.publicnode.com",
+  "method": "eth_chainId",
+  "params": [],
+  "startedUTC": "2026-12-13T07:56:57.250Z",
+  "finishedUTC": "2026-12-13T07:56:57.427Z",
+  "httpStatus": 200,
+  "responseBytes": 40,
+  "error": null
+}

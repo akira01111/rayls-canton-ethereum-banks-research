@@ -1,0 +1,16 @@
+{
+  "provider": "https://eth.drpc.org",
+  "method": "eth_call",
+  "params": [
+    {
+      "to": "0x80822797b392762eb3b05c1d13be7f37e81246b4",
+      "data": "0x8a4d5a67"
+    },
+    "0x19359a5"
+  ],
+  "startedUTC": "2026-12-13T07:56:58.023Z",
+  "finishedUTC": "2026-12-13T07:56:58.221Z",
+  "httpStatus": 200,
+  "responseBytes": 35878,
+  "error": null
+}

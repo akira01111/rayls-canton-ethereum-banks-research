@@ -1,0 +1,540 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  XSLT transformation author: Christian Fries.
+  Prepared from original legal documentation; authorship of that documentation
+  remains with its respective authors.
+
+  English NRW.BANK crypto-security terms based on the revised terms dated
+  8 October 2026 (accepted tracked changes).
+
+  This version is pre-configured for NRW.BANK (LEI: 52990002O5KK6XOGJ020),
+  matching the NRW.BANK XML template. Its legal wording and input-profile
+  checks are specific to this issuer and product. More general versions could
+  parameterize these assumptions together with the corresponding XML template.
+
+  Input profile: ICMA Bond Data Taxonomy 2.1.0, fixed-rate annual coupon,
+  ACT/ACT ICMA, following/unadjusted, dematerialised bearer crypto security.
+-->
+<xsl:stylesheet version="1.0"
+                xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
+                xmlns:icma="urn:icma:xsd:ICMABondDataTaxonomy"
+                exclude-result-prefixes="icma">
+
+    <xsl:output method="html" encoding="UTF-8" indent="yes"/>
+    <xsl:decimal-format name="english" decimal-separator="." grouping-separator=","/>
+
+    <!-- Early lifecycle snapshots may omit values that are assigned only during issuance. -->
+    <xsl:template name="display-value">
+        <xsl:param name="value"/>
+        <xsl:choose>
+            <xsl:when test="normalize-space($value) = '' or string($value) = 'NaN'">
+                <span class="undetermined" style="color: red;">TO BE DETERMINED</span>
+            </xsl:when>
+            <xsl:otherwise><xsl:value-of select="$value"/></xsl:otherwise>
+        </xsl:choose>
+    </xsl:template>
+
+    <xsl:template name="currency-name">
+        <xsl:param name="code"/>
+        <xsl:choose>
+            <xsl:when test="$code = 'EUR'">Euro</xsl:when>
+            <xsl:when test="$code = 'GBP'">Pound Sterling</xsl:when>
+            <xsl:when test="$code = 'USD'">U.S. dollars</xsl:when>
+            <xsl:otherwise><xsl:call-template name="display-value"><xsl:with-param name="value" select="$code"/></xsl:call-template></xsl:otherwise>
+        </xsl:choose>
+    </xsl:template>
+
+    <xsl:template name="country-name">
+        <xsl:param name="code"/>
+        <xsl:choose>
+            <xsl:when test="$code = 'DE'">Germany</xsl:when>
+            <xsl:otherwise><xsl:call-template name="display-value"><xsl:with-param name="value" select="$code"/></xsl:call-template></xsl:otherwise>
+        </xsl:choose>
+    </xsl:template>
+
+    <xsl:template name="display-city">
+        <xsl:param name="city"/>
+        <xsl:choose>
+            <xsl:when test="$city = 'Duesseldorf'">Düsseldorf</xsl:when>
+            <xsl:otherwise><xsl:call-template name="display-value"><xsl:with-param name="value" select="$city"/></xsl:call-template></xsl:otherwise>
+        </xsl:choose>
+    </xsl:template>
+
+    <xsl:template name="month-name">
+        <xsl:param name="month"/>
+        <xsl:choose>
+            <xsl:when test="number($month) = 1">January</xsl:when>
+            <xsl:when test="number($month) = 2">February</xsl:when>
+            <xsl:when test="number($month) = 3">March</xsl:when>
+            <xsl:when test="number($month) = 4">April</xsl:when>
+            <xsl:when test="number($month) = 5">May</xsl:when>
+            <xsl:when test="number($month) = 6">June</xsl:when>
+            <xsl:when test="number($month) = 7">July</xsl:when>
+            <xsl:when test="number($month) = 8">August</xsl:when>
+            <xsl:when test="number($month) = 9">September</xsl:when>
+            <xsl:when test="number($month) = 10">October</xsl:when>
+            <xsl:when test="number($month) = 11">November</xsl:when>
+            <xsl:when test="number($month) = 12">December</xsl:when>
+            <xsl:otherwise><xsl:call-template name="display-value"><xsl:with-param name="value" select="$month"/></xsl:call-template></xsl:otherwise>
+        </xsl:choose>
+    </xsl:template>
+
+    <xsl:template name="format-date">
+        <xsl:param name="date"/>
+        <xsl:choose>
+            <xsl:when test="string-length(normalize-space($date)) &gt;= 10">
+                <xsl:call-template name="display-value"><xsl:with-param name="value" select="number(substring($date, 9, 2))"/></xsl:call-template>
+                <xsl:text> </xsl:text>
+                <xsl:call-template name="month-name">
+                    <xsl:with-param name="month" select="substring($date, 6, 2)"/>
+                </xsl:call-template>
+                <xsl:text> </xsl:text>
+                <xsl:call-template name="display-value"><xsl:with-param name="value" select="substring($date, 1, 4)"/></xsl:call-template>
+            </xsl:when>
+            <xsl:otherwise><xsl:call-template name="display-value"><xsl:with-param name="value" select="$date"/></xsl:call-template></xsl:otherwise>
+        </xsl:choose>
+    </xsl:template>
+
+    <xsl:template name="format-day-month">
+        <xsl:param name="day"/>
+        <xsl:param name="month"/>
+        <xsl:choose>
+            <xsl:when test="normalize-space($day) = '' or normalize-space($month) = ''">
+                <xsl:call-template name="display-value"><xsl:with-param name="value" select="''"/></xsl:call-template>
+            </xsl:when>
+            <xsl:otherwise>
+                <xsl:call-template name="display-value"><xsl:with-param name="value" select="number($day)"/></xsl:call-template>
+                <xsl:text> </xsl:text>
+                <xsl:call-template name="month-name">
+                    <xsl:with-param name="month" select="$month"/>
+                </xsl:call-template>
+            </xsl:otherwise>
+        </xsl:choose>
+    </xsl:template>
+
+    <xsl:template name="format-amount">
+        <xsl:param name="value"/>
+        <xsl:choose>
+            <xsl:when test="number($value) = number($value)">
+                <xsl:call-template name="display-value"><xsl:with-param name="value" select="format-number(number($value), '#,##0.##', 'english')"/></xsl:call-template>
+            </xsl:when>
+            <xsl:otherwise><xsl:call-template name="display-value"><xsl:with-param name="value" select="$value"/></xsl:call-template></xsl:otherwise>
+        </xsl:choose>
+    </xsl:template>
+
+    <xsl:template name="number-under-one-hundred">
+        <xsl:param name="number"/>
+        <xsl:choose>
+            <xsl:when test="$number = 0">zero</xsl:when>
+            <xsl:when test="$number = 1">one</xsl:when>
+            <xsl:when test="$number = 2">two</xsl:when>
+            <xsl:when test="$number = 3">three</xsl:when>
+            <xsl:when test="$number = 4">four</xsl:when>
+            <xsl:when test="$number = 5">five</xsl:when>
+            <xsl:when test="$number = 6">six</xsl:when>
+            <xsl:when test="$number = 7">seven</xsl:when>
+            <xsl:when test="$number = 8">eight</xsl:when>
+            <xsl:when test="$number = 9">nine</xsl:when>
+            <xsl:when test="$number = 10">ten</xsl:when>
+            <xsl:when test="$number = 11">eleven</xsl:when>
+            <xsl:when test="$number = 12">twelve</xsl:when>
+            <xsl:when test="$number = 13">thirteen</xsl:when>
+            <xsl:when test="$number = 14">fourteen</xsl:when>
+            <xsl:when test="$number = 15">fifteen</xsl:when>
+            <xsl:when test="$number = 16">sixteen</xsl:when>
+            <xsl:when test="$number = 17">seventeen</xsl:when>
+            <xsl:when test="$number = 18">eighteen</xsl:when>
+            <xsl:when test="$number = 19">nineteen</xsl:when>
+            <xsl:otherwise>
+                <xsl:choose>
+                    <xsl:when test="$number &lt; 30">twenty</xsl:when>
+                    <xsl:when test="$number &lt; 40">thirty</xsl:when>
+                    <xsl:when test="$number &lt; 50">forty</xsl:when>
+                    <xsl:when test="$number &lt; 60">fifty</xsl:when>
+                    <xsl:when test="$number &lt; 70">sixty</xsl:when>
+                    <xsl:when test="$number &lt; 80">seventy</xsl:when>
+                    <xsl:when test="$number &lt; 90">eighty</xsl:when>
+                    <xsl:otherwise>ninety</xsl:otherwise>
+                </xsl:choose>
+                <xsl:if test="$number mod 10 != 0">
+                    <xsl:text>-</xsl:text>
+                    <xsl:call-template name="number-under-one-hundred">
+                        <xsl:with-param name="number" select="$number mod 10"/>
+                    </xsl:call-template>
+                </xsl:if>
+            </xsl:otherwise>
+        </xsl:choose>
+    </xsl:template>
+
+    <xsl:template name="number-to-words">
+        <xsl:param name="number"/>
+        <xsl:choose>
+            <xsl:when test="not(number($number) = number($number))">
+                <xsl:call-template name="display-value"><xsl:with-param name="value" select="$number"/></xsl:call-template>
+            </xsl:when>
+            <xsl:when test="$number &gt;= 1000000000000">
+                <xsl:call-template name="number-to-words">
+                    <xsl:with-param name="number" select="floor($number div 1000000000000)"/>
+                </xsl:call-template>
+                <xsl:text> trillion</xsl:text>
+                <xsl:if test="$number mod 1000000000000 != 0">
+                    <xsl:text> </xsl:text>
+                    <xsl:call-template name="number-to-words">
+                        <xsl:with-param name="number" select="$number mod 1000000000000"/>
+                    </xsl:call-template>
+                </xsl:if>
+            </xsl:when>
+            <xsl:when test="$number &gt;= 1000000000">
+                <xsl:call-template name="number-to-words">
+                    <xsl:with-param name="number" select="floor($number div 1000000000)"/>
+                </xsl:call-template>
+                <xsl:text> billion</xsl:text>
+                <xsl:if test="$number mod 1000000000 != 0">
+                    <xsl:text> </xsl:text>
+                    <xsl:call-template name="number-to-words">
+                        <xsl:with-param name="number" select="$number mod 1000000000"/>
+                    </xsl:call-template>
+                </xsl:if>
+            </xsl:when>
+            <xsl:when test="$number &gt;= 1000000">
+                <xsl:call-template name="number-to-words">
+                    <xsl:with-param name="number" select="floor($number div 1000000)"/>
+                </xsl:call-template>
+                <xsl:text> million</xsl:text>
+                <xsl:if test="$number mod 1000000 != 0">
+                    <xsl:text> </xsl:text>
+                    <xsl:call-template name="number-to-words">
+                        <xsl:with-param name="number" select="$number mod 1000000"/>
+                    </xsl:call-template>
+                </xsl:if>
+            </xsl:when>
+            <xsl:when test="$number &gt;= 1000">
+                <xsl:call-template name="number-to-words">
+                    <xsl:with-param name="number" select="floor($number div 1000)"/>
+                </xsl:call-template>
+                <xsl:text> thousand</xsl:text>
+                <xsl:if test="$number mod 1000 != 0">
+                    <xsl:text> </xsl:text>
+                    <xsl:call-template name="number-to-words">
+                        <xsl:with-param name="number" select="$number mod 1000"/>
+                    </xsl:call-template>
+                </xsl:if>
+            </xsl:when>
+            <xsl:when test="$number &gt;= 100">
+                <xsl:call-template name="number-under-one-hundred">
+                    <xsl:with-param name="number" select="floor($number div 100)"/>
+                </xsl:call-template>
+                <xsl:text> hundred</xsl:text>
+                <xsl:if test="$number mod 100 != 0">
+                    <xsl:text> </xsl:text>
+                    <xsl:call-template name="number-under-one-hundred">
+                        <xsl:with-param name="number" select="$number mod 100"/>
+                    </xsl:call-template>
+                </xsl:if>
+            </xsl:when>
+            <xsl:otherwise>
+                <xsl:call-template name="number-under-one-hundred">
+                    <xsl:with-param name="number" select="floor($number)"/>
+                </xsl:call-template>
+            </xsl:otherwise>
+        </xsl:choose>
+    </xsl:template>
+
+    <xsl:template name="legal-title-form">
+        <xsl:param name="value"/>
+        <xsl:choose>
+            <xsl:when test="$value = 'BEARER'">bearer</xsl:when>
+            <xsl:when test="$value = 'REGISTERED'">registered</xsl:when>
+            <xsl:otherwise>
+                <xsl:call-template name="display-value"><xsl:with-param name="value" select="translate($value, 'ABCDEFGHIJKLMNOPQRSTUVWXYZ_', 'abcdefghijklmnopqrstuvwxyz ')"/></xsl:call-template>
+            </xsl:otherwise>
+        </xsl:choose>
+    </xsl:template>
+
+    <xsl:template name="status-word">
+        <xsl:param name="value"/>
+        <xsl:call-template name="display-value"><xsl:with-param name="value" select="translate($value, 'ABCDEFGHIJKLMNOPQRSTUVWXYZ_', 'abcdefghijklmnopqrstuvwxyz ')"/></xsl:call-template>
+    </xsl:template>
+
+    <xsl:template name="business-day-convention">
+        <xsl:param name="value"/>
+        <xsl:choose>
+            <xsl:when test="$value = 'FOLLOWING'">Following</xsl:when>
+            <xsl:when test="$value = 'MODIFIED_FOLLOWING'">Modified Following</xsl:when>
+            <xsl:when test="$value = 'PRECEDING'">Preceding</xsl:when>
+            <xsl:when test="$value = 'MODIFIED_PRECEDING'">Modified Preceding</xsl:when>
+            <xsl:otherwise><xsl:call-template name="display-value"><xsl:with-param name="value" select="$value"/></xsl:call-template></xsl:otherwise>
+        </xsl:choose>
+    </xsl:template>
+
+    <xsl:template match="/">
+        <xsl:variable name="taxonomy" select="/icma:Document/icma:ICMABondDataTaxonomy"/>
+        <xsl:variable name="document" select="$taxonomy/icma:DocumentInformation"/>
+        <xsl:variable name="data" select="$taxonomy/icma:IssuanceDataGroup[1]"/>
+        <xsl:variable name="issuance" select="$data/icma:Issuance"/>
+        <xsl:variable name="product" select="$data/icma:Product"/>
+        <xsl:variable name="issuer" select="$data/icma:PartyGroup/icma:Party[icma:PartyRole/icma:PartyRoleType = 'ISSUER'][1]"/>
+        <xsl:variable name="registrar" select="$data/icma:PartyGroup/icma:Party[icma:PartyRole/icma:PartyRoleType = 'REGISTRAR'][1]"/>
+        <xsl:variable name="settlement-agent" select="$data/icma:PartyGroup/icma:Party[icma:PartyRole/icma:PartyRoleType = 'SETTLEMENT_AGENT'][1]"/>
+        <xsl:variable name="collective-holder" select="$data/icma:PartyGroup/icma:Party[icma:PartyRole/icma:OtherPartyRoleType = 'Collective Registered Holder'][1]"/>
+        <xsl:variable name="aggregate" select="$issuance/icma:InitialAggregateAmount"/>
+        <xsl:variable name="denomination" select="$issuance/icma:SpecifiedDenomination[icma:AmountType = 'NOMINAL'][1]"/>
+        <xsl:variable name="minimum-denomination" select="$issuance/icma:MinimumDenomination[icma:AmountType = 'NOMINAL'][1]"/>
+        <xsl:variable name="integral-multiples" select="$issuance/icma:IntegralMultiples[icma:AmountType = 'NOMINAL'][1]"/>
+        <xsl:variable name="calculation-amount" select="$issuance/icma:CalculationAmount[icma:AmountType = 'NOMINAL'][1]"/>
+        <xsl:variable name="identifier" select="$product/icma:SecurityIdentifierList/icma:SecurityIdentifier[normalize-space(icma:ISIN)][1]"/>
+        <xsl:variable name="fixed-rate" select="$product/icma:InterestPayment/icma:FixedRatePayment"/>
+        <xsl:variable name="payment-dates" select="$fixed-rate/icma:InterestPayments"/>
+        <xsl:variable name="interest-payment-frequency" select="$payment-dates/icma:InterestPaymentFrequency"/>
+        <xsl:variable name="payable-date" select="$payment-dates/icma:PayableDate[1]"/>
+        <xsl:variable name="first-payment" select="$payment-dates/icma:FirstPayment[1]"/>
+        <xsl:variable name="first-scheduled-payment"
+            select="$payment-dates/icma:ScheduledPaymentDates/icma:ScheduledPayment[1]"/>
+        <xsl:variable name="first-payment-date"
+            select="($first-payment/icma:PaymentDate[normalize-space()] |
+                     $first-scheduled-payment/icma:PaymentDate[normalize-space()])[1]"/>
+        <xsl:variable name="first-broken-date-type"
+            select="($first-payment/icma:BrokenDateProvision/icma:BrokenDateType[normalize-space()] |
+                     $first-scheduled-payment/icma:BrokenDateProvision/icma:BrokenDateType[normalize-space()])[1]"/>
+        <xsl:variable name="first-payment-amount"
+            select="($first-payment/icma:Amount[normalize-space(icma:Value) or normalize-space(icma:Currency)] |
+                     $first-scheduled-payment/icma:Amount[normalize-space(icma:Value) or normalize-space(icma:Currency)])[1]"/>
+        <xsl:variable name="settlement-system" select="$product/icma:BusinessDayCenter/icma:SettlementSystemCalendar/icma:Name"/>
+
+        <!-- Reject conflicting supplied values; missing lifecycle data is rendered as a placeholder. -->
+        <xsl:if test="not($taxonomy) or (normalize-space($document/icma:BDTVersion) != '' and not($document/icma:BDTVersion = '2.1.0'))">
+            <xsl:message terminate="yes">This stylesheet requires ICMA BDT 2.1.0.</xsl:message>
+        </xsl:if>
+        <xsl:if test="(normalize-space($issuer/icma:PartyName) != '' and not($issuer/icma:PartyName = 'NRW.BANK'))
+                      or (normalize-space($registrar/icma:PartyName) != '' and not($registrar/icma:PartyName = 'Cashlink Technologies GmbH'))
+                      or (normalize-space($settlement-agent/icma:PartyName) != '' and not($settlement-agent/icma:PartyName = 'Deutsche Bundesbank'))">
+            <xsl:message terminate="yes">The input parties or currency do not match the NRW.BANK crypto-security terms.</xsl:message>
+        </xsl:if>
+        <xsl:if test="(normalize-space($collective-holder/icma:PartyName) != '' and not($collective-holder/icma:PartyName = 'DZ BANK AG Deutsche Zentral-Genossenschaftsbank'))
+                      or (normalize-space($issuance/icma:SpecifiedCurrency) != '' and not($issuance/icma:SpecifiedCurrency = 'EUR'))
+                      or (normalize-space($aggregate/icma:Currency) != '' and not($aggregate/icma:Currency = 'EUR'))">
+            <xsl:message terminate="yes">The input parties or currency do not match the NRW.BANK crypto-security terms.</xsl:message>
+        </xsl:if>
+        <xsl:if test="(normalize-space($denomination/icma:Currency) != '' and not($denomination/icma:Currency = 'EUR'))">
+            <xsl:message terminate="yes">The input parties or currency do not match the NRW.BANK crypto-security terms.</xsl:message>
+        </xsl:if>
+        <xsl:if test="(normalize-space($minimum-denomination/icma:Currency) != '' and not($minimum-denomination/icma:Currency = 'EUR'))
+                      or (normalize-space($integral-multiples/icma:Currency) != '' and not($integral-multiples/icma:Currency = 'EUR'))
+                      or (normalize-space($minimum-denomination/icma:Value) != '' and not($minimum-denomination/icma:Value &gt; 0))">
+            <xsl:message terminate="yes">The transfer amounts or Calculation Amount do not match the NRW.BANK crypto-security terms.</xsl:message>
+        </xsl:if>
+        <xsl:if test="(normalize-space($integral-multiples/icma:Value) != '' and not($integral-multiples/icma:Value &gt; 0))
+                      or (normalize-space($denomination/icma:Value) != '' and not($denomination/icma:Value &gt; 0))
+                      or (normalize-space($calculation-amount/icma:Currency) != '' and normalize-space($denomination/icma:Currency) != '' and not($calculation-amount/icma:Currency = $denomination/icma:Currency))">
+            <xsl:message terminate="yes">The transfer amounts or Calculation Amount do not match the NRW.BANK crypto-security terms.</xsl:message>
+        </xsl:if>
+        <xsl:if test="(normalize-space($calculation-amount/icma:Value) != '' and normalize-space($denomination/icma:Value) != '' and not(number($calculation-amount/icma:Value) = number($denomination/icma:Value)))">
+            <xsl:message terminate="yes">The transfer amounts or Calculation Amount do not match the NRW.BANK crypto-security terms.</xsl:message>
+        </xsl:if>
+        <xsl:if test="(normalize-space($product/icma:InterestPayment/icma:InterestType) != '' and not($product/icma:InterestPayment/icma:InterestType = 'FIXED'))
+                      or (normalize-space($interest-payment-frequency) != '' and not($interest-payment-frequency = 'ANNUALLY' or $interest-payment-frequency = 'ATMATURITY'))
+                      or ($interest-payment-frequency = 'ATMATURITY' and $payment-dates/icma:ScheduledPaymentDates/icma:ScheduledPayment and count($payment-dates/icma:ScheduledPaymentDates/icma:ScheduledPayment) != 1)">
+            <xsl:message terminate="yes">The input does not match the fixed-rate NRW.BANK crypto-security product profile used by these terms.</xsl:message>
+        </xsl:if>
+        <xsl:if test="(normalize-space($fixed-rate/icma:DayCountFraction) != '' and not($fixed-rate/icma:DayCountFraction = 'ICMA_ACT/ACT'))
+                      or (normalize-space($fixed-rate/icma:BusinessDayConvention/icma:BusinessDayAdjustment) != '' and not($fixed-rate/icma:BusinessDayConvention/icma:BusinessDayAdjustment = 'FOLLOWING'))
+                      or (normalize-space($fixed-rate/icma:BusinessDayConvention/icma:InterestCalculationAdjustment) != '' and not($fixed-rate/icma:BusinessDayConvention/icma:InterestCalculationAdjustment = 'UNADJUSTED'))">
+            <xsl:message terminate="yes">The input does not match the fixed-rate NRW.BANK crypto-security product profile used by these terms.</xsl:message>
+        </xsl:if>
+        <xsl:if test="(normalize-space($product/icma:InitialFormOfNote/icma:PhysicalFormOfNote) != '' and not($product/icma:InitialFormOfNote/icma:PhysicalFormOfNote = 'DEMATERIALISED'))
+                      or (normalize-space($product/icma:InitialFormOfNote/icma:LegalTitleFormOfNote) != '' and not($product/icma:InitialFormOfNote/icma:LegalTitleFormOfNote = 'BEARER'))
+                      or (normalize-space($product/icma:StatusOfNote/icma:Secured) != '' and not($product/icma:StatusOfNote/icma:Secured = 'UNSECURED'))">
+            <xsl:message terminate="yes">The input does not match the fixed-rate NRW.BANK crypto-security product profile used by these terms.</xsl:message>
+        </xsl:if>
+        <xsl:if test="(normalize-space($product/icma:StatusOfNote/icma:Subordinated) != '' and not($product/icma:StatusOfNote/icma:Subordinated = 'UNSUBORDINATED'))
+                      or (normalize-space($product/icma:DLTBondIndicator) != '' and not($product/icma:DLTBondIndicator = 'true'))
+                      or (normalize-space($issuance/icma:Delivery) != '' and not($issuance/icma:Delivery = 'DVP'))">
+            <xsl:message terminate="yes">The input does not match the fixed-rate NRW.BANK crypto-security product profile used by these terms.</xsl:message>
+        </xsl:if>
+        <xsl:if test="(normalize-space($issuance/icma:GoverningLaw/icma:CountryCode) != '' and not($issuance/icma:GoverningLaw/icma:CountryCode = 'DE'))
+                      or (normalize-space($issuance/icma:GrossUp) != '' and not($issuance/icma:GrossUp = 'NOT_APPLICABLE'))
+                      or (normalize-space($issuance/icma:Redemption[icma:RedemptionType = 'MATURITY']/icma:FinalRedemptionPercentage) != '' and not($issuance/icma:Redemption[icma:RedemptionType = 'MATURITY']/icma:FinalRedemptionPercentage = 100))">
+            <xsl:message terminate="yes">The input does not match the fixed-rate NRW.BANK crypto-security product profile used by these terms.</xsl:message>
+        </xsl:if>
+        <xsl:if test="(normalize-space($issuance/icma:Redemption[icma:RedemptionType = 'MATURITY']/icma:RedemptionPaymentBasis/icma:RedemptionPaymentBasisType) != '' and not($issuance/icma:Redemption[icma:RedemptionType = 'MATURITY']/icma:RedemptionPaymentBasis/icma:RedemptionPaymentBasisType = 'PAR'))">
+            <xsl:message terminate="yes">The input does not match the fixed-rate NRW.BANK crypto-security product profile used by these terms.</xsl:message>
+        </xsl:if>
+
+        <html lang="en">
+            <head>
+                <meta charset="UTF-8"/>
+                <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+                <title>Terms and Conditions of the Notes</title>
+                <style type="text/css">
+                    @page { size: A4; margin: 25mm 25mm 20mm 25mm; }
+                    html { background: #fff; color: #000; }
+                    body {
+                        box-sizing: border-box;
+                        max-width: 160mm;
+                        margin: 25mm auto 20mm;
+                        font-family: "Frutiger 45 Light", Corbel, Arial, sans-serif;
+                        font-size: 11pt;
+                        line-height: 1.25;
+                    }
+                    .document-title { margin: 0 0 12pt; font-weight: bold; }
+                    table.terms { width: 100%; border-collapse: collapse; table-layout: fixed; }
+                    .terms th, .terms td { padding: 0 2mm 5pt; border: 0; text-align: left; vertical-align: top; font-weight: normal; }
+                    .terms p { margin: 0 0 5pt; }
+                    .terms p:last-child { margin-bottom: 0; }
+                    .clause-heading th { padding-top: 14pt; font-weight: bold; page-break-after: avoid; }
+                    .clause-heading:first-child th { padding-top: 0; }
+                    .clause-number, .clause-title { display: block; }
+                    .address { margin-left: 0; }
+                    .footnotes { margin-top: 18pt; font-size: 10pt; }
+                    .footnotes hr { border: 0; border-top: 1px solid #000; width: 25%; margin: 0 0 6pt; }
+                    .footnotes ol { margin: 0; padding-left: 18pt; }
+                    a { color: inherit; text-decoration: none; }
+                    @media print {
+                        body { max-width: none; margin: 0; }
+                        tr { page-break-inside: avoid; }
+                    }
+                </style>
+            </head>
+            <body>
+                <!-- Inspect actual placeholders, including values produced by formatting templates. -->
+                <xsl:variable name="rendered-body">
+                <p class="document-title">Terms and Conditions of the Notes</p>
+                <table class="terms">
+                    <tbody>
+                        <tr class="clause-heading">
+                            <th>
+                                <span class="clause-number">§ 1</span>
+                                <span class="clause-title">CURRENCY, DENOMINATION, FORM, TRANSFER,<br/>CERTAIN DEFINITIONS</span>
+                            </th>
+                        </tr>
+                        <tr><td>(1) <em>Currency</em>, <em>Denomination</em>. This Tranche of notes (the <strong>Notes</strong>) is being issued by <xsl:call-template name="display-value"><xsl:with-param name="value" select="$issuer/icma:PartyName"/></xsl:call-template> (the <strong>Issuer</strong>) in <xsl:call-template name="currency-name"><xsl:with-param name="code" select="$issuance/icma:SpecifiedCurrency"/></xsl:call-template> in the aggregate nominal amount (<strong>Aggregate Nominal Amount</strong> or <strong>Initial Aggregate Amount</strong>) of <xsl:call-template name="display-value"><xsl:with-param name="value" select="$aggregate/icma:Currency"/></xsl:call-template><xsl:text> </xsl:text><xsl:call-template name="format-amount"><xsl:with-param name="value" select="$aggregate/icma:Value"/></xsl:call-template> (in words: <xsl:call-template name="currency-name"><xsl:with-param name="code" select="$aggregate/icma:Currency"/></xsl:call-template><xsl:text> </xsl:text><xsl:call-template name="number-to-words"><xsl:with-param name="number" select="number($aggregate/icma:Value)"/></xsl:call-template>) in the denomination of <xsl:call-template name="display-value"><xsl:with-param name="value" select="$denomination/icma:Currency"/></xsl:call-template> <xsl:call-template name="format-amount"><xsl:with-param name="value" select="$denomination/icma:Value"/></xsl:call-template> (the <strong>Specified Denomination</strong> or <strong>Calculation Amount</strong>).</td></tr>
+                        <tr><td>
+                            <p>(2) <em>Form</em>. (a) The Notes are being issued in <xsl:call-template name="legal-title-form"><xsl:with-param name="value" select="$product/icma:InitialFormOfNote/icma:LegalTitleFormOfNote"/></xsl:call-template> form (<em>Inhaberschuldverschreibungen</em>) and are electronic securities (<em>elektronische Wertpapiere</em>) in the form of crypto securities (<em>Kryptowertpapiere</em>) within the meaning of sections 2 para. 1, 4 para. 3 eWpG (as defined below) (<strong>Crypto Securities</strong>) registered in a crypto securities register (<em>Kryptowertpapierregister</em>) within the meaning of section 16 eWpG (the <strong>Register</strong>) maintained by the Registrar (as defined below) under ISIN <strong><xsl:call-template name="display-value"><xsl:with-param name="value" select="$identifier/icma:ISIN"/></xsl:call-template></strong>.</p>
+                            <p>(b) The Notes will be registered in the form of collective entry (<em>Sammeleintragung</em>) in the Register in the name of <xsl:call-template name="display-value"><xsl:with-param name="value" select="$collective-holder/icma:PartyName"/></xsl:call-template>, <xsl:call-template name="display-value"><xsl:with-param name="value" select="$collective-holder/icma:Address/icma:City"/></xsl:call-template>, Platz der Republik, 60325 <xsl:call-template name="display-value"><xsl:with-param name="value" select="$collective-holder/icma:Address/icma:City"/></xsl:call-template>, <xsl:call-template name="country-name"><xsl:with-param name="code" select="$collective-holder/icma:Address/icma:Country"/></xsl:call-template>, as Collective Registered Holder (as defined below).</p>
+                            <p>The Notes are transferable only in a minimum amount of <xsl:call-template name="display-value"><xsl:with-param name="value" select="$minimum-denomination/icma:Currency"/></xsl:call-template><xsl:text> </xsl:text><xsl:call-template name="format-amount"><xsl:with-param name="value" select="$minimum-denomination/icma:Value"/></xsl:call-template> and integral multiples of <xsl:call-template name="display-value"><xsl:with-param name="value" select="$integral-multiples/icma:Currency"/></xsl:call-template><xsl:text> </xsl:text><xsl:call-template name="format-amount"><xsl:with-param name="value" select="$integral-multiples/icma:Value"/></xsl:call-template> in excess thereof.</p>
+                            <p>Any claim of the Beneficiaries to require a change of the form of entry in the Register from collective entry (<em>Sammeleintragung</em>) to individual entry (<em>Einzeleintragung</em>) is expressly excluded. The Beneficiaries have no claim to require the exchange of the registration of the Notes in the Register for a global note certificate (<em>Sammelurkunde</em>). Definitive notes or interest coupons will not be issued.</p>
+                        </td></tr>
+                        <tr><td>(3) <em>Certain Definitions.</em></td></tr>
+                        <tr><td><strong>Beneficiary</strong> means any holder of a (proportionate) (co-)ownership or other beneficial interest or right in the Notes which can be transferred based on applicable law, being the Beneficiary (<em>Berechtigter</em>) within the meaning of section 3 para. 2 eWpG.</td></tr>
+                        <tr><td><strong>Business Day</strong> means any day (other than a Saturday or a Sunday) on which the real-time gross settlement system operated by the Eurosystem or any successor system is open (such day, a <strong><xsl:call-template name="display-value"><xsl:with-param name="value" select="$settlement-system"/></xsl:call-template> Business Day</strong>) and commercial banks and foreign exchange markets are open for general business and settle payments in <xsl:call-template name="display-value"><xsl:with-param name="value" select="$settlement-agent/icma:Address/icma:City"/></xsl:call-template>, <xsl:call-template name="country-name"><xsl:with-param name="code" select="$settlement-agent/icma:Address/icma:Country"/></xsl:call-template>.</td></tr>
+                        <tr><td><strong>Collective Registered Holder</strong> means any Registered Holder registered in the Register in collective entry (<em>Sammeleintragung</em>).</td></tr>
+                        <tr><td><strong>DLT</strong> means Distributed Ledger Technology.</td></tr>
+                        <tr><td><strong>eWpG</strong> means the German Electronic Securities Act (<em>Gesetz über elektronische Wertpapiere</em>), as amended.</td></tr>
+                        <tr><td><strong>ECB PONTES Pilot Solution</strong> means the Eurosystem DLT-based Payment Solution provided by the European Central Bank (<strong>ECB</strong>) and the national central banks of the Eurosystem connecting market DLT-platforms (as the SBC-Technology) with the <xsl:call-template name="display-value"><xsl:with-param name="value" select="$settlement-system"/></xsl:call-template> System to settle wholesale transactions in central bank money on a delivery vs. payment basis.</td></tr>
+                        <tr><td><strong>Registered Holder</strong> means any person registered in the Register as a holder (<em>Inhaber</em>) within the meaning of section 3 para. 1 eWpG from time to time.</td></tr>
+                        <tr><td><strong>Registrar</strong> means any registrar for the Notes (<em>registerführende Stelle</em>) within the meaning of section 4 para. 10 eWpG designated by the Issuer to the Registered Holder from time to time. The Registrar initially designated by the Issuer pursuant to section 16 para. 2 eWpG is <xsl:call-template name="display-value"><xsl:with-param name="value" select="$registrar/icma:PartyName"/></xsl:call-template>, with its initial specified office referred to in § 6 (1).</td></tr>
+                        <tr><td><strong>SBC-Technology</strong> or <strong>Smart Bond Contract</strong> (<strong>SBC</strong>) is a (platform-agnostic) functional protocol, which enables direct digital interaction between the acting parties on a DLT-based infrastructure. It can store and process data and take over and orchestrate interactions in a rule-based manner. The SBC-Technology focuses on the execution of deterministic functionality throughout the entire lifecycle of a security via precisely defined process states.</td></tr>
+
+                        <tr class="clause-heading"><th><span class="clause-number">§ 2</span><span class="clause-title">STATUS</span></th></tr>
+                        <tr><td>The Notes constitute direct, unconditional, <xsl:call-template name="status-word"><xsl:with-param name="value" select="$product/icma:StatusOfNote/icma:Secured"/></xsl:call-template> and <xsl:call-template name="status-word"><xsl:with-param name="value" select="$product/icma:StatusOfNote/icma:Subordinated"/></xsl:call-template> obligations of the Issuer ranking <em>pari passu</em> among themselves and <em>pari passu</em> with all other <xsl:call-template name="status-word"><xsl:with-param name="value" select="$product/icma:StatusOfNote/icma:Secured"/></xsl:call-template> and <xsl:call-template name="status-word"><xsl:with-param name="value" select="$product/icma:StatusOfNote/icma:Subordinated"/></xsl:call-template> present and future obligations of the Issuer unless such other obligations take priority by mandatory provisions of law.</td></tr>
+
+                        <tr class="clause-heading"><th><span class="clause-number">§ 3</span><span class="clause-title">INTEREST</span></th></tr>
+                        <tr><td>(1) <em>Rate of Interest and Interest Payment Dates</em>. The Notes shall bear interest on their outstanding Aggregate Nominal Amount at the rate of <strong><xsl:call-template name="display-value"><xsl:with-param name="value" select="$fixed-rate/icma:InterestRate"/></xsl:call-template></strong> per cent. <em>per annum</em> (the <strong>Interest Rate</strong>) from, and including, <strong><xsl:call-template name="format-date"><xsl:with-param name="date" select="$fixed-rate/icma:InterestCommencementDate"/></xsl:call-template></strong> (the <strong>Interest Commencement Date</strong>) to, but excluding, the Maturity Date (as defined in § 5 (1)). <xsl:choose><xsl:when test="$interest-payment-frequency = 'ATMATURITY'">Interest shall be payable in arrear in one instalment on <strong><xsl:call-template name="format-date"><xsl:with-param name="date" select="$first-payment-date"/></xsl:call-template></strong> (the <strong>Interest Payment Date</strong>) and will amount to <xsl:call-template name="display-value"><xsl:with-param name="value" select="$first-payment-amount/icma:Currency"/></xsl:call-template><xsl:text> </xsl:text><xsl:call-template name="format-amount"><xsl:with-param name="value" select="$first-payment-amount/icma:Value"/></xsl:call-template> per Specified Denomination. The Interest Payment Date is subject to adjustment in accordance with the provisions set out in § 4 (5).</xsl:when><xsl:otherwise>Interest shall be payable in arrear on <strong><xsl:choose><xsl:when test="$payable-date"><xsl:call-template name="format-day-month"><xsl:with-param name="day" select="$payable-date/icma:Day"/><xsl:with-param name="month" select="$payable-date/icma:Month"/></xsl:call-template></xsl:when><xsl:otherwise><xsl:call-template name="format-day-month"><xsl:with-param name="day" select="substring($first-payment-date, 9, 2)"/><xsl:with-param name="month" select="substring($first-payment-date, 6, 2)"/></xsl:call-template></xsl:otherwise></xsl:choose></strong> in each year (each such date, an <strong>Interest Payment Date</strong>). The first payment of interest shall be made on <strong><xsl:call-template name="format-date"><xsl:with-param name="date" select="$first-payment-date"/></xsl:call-template> (First Interest Payment Date)</strong> and will amount to <xsl:call-template name="display-value"><xsl:with-param name="value" select="$first-payment-amount/icma:Currency"/></xsl:call-template><xsl:text> </xsl:text><xsl:call-template name="format-amount"><xsl:with-param name="value" select="$first-payment-amount/icma:Value"/></xsl:call-template> per Specified Denomination. Interest Payment Dates are subject to adjustment in accordance with the provisions set out in § 4 (5).</xsl:otherwise></xsl:choose></td></tr>
+                        <tr><td>(2) <em>Default Interest</em>. If the Issuer fails to redeem the Notes when due, interest shall accrue on the outstanding principal amount of the Notes from, and including, the due date for redemption to, but excluding, the date of actual redemption of the Notes at the default rate of interest established by law<a href="#fn1" class="footnote-ref" id="fnref1"><sup>1</sup></a> (<strong>Statutory Default Interest Rate</strong>). This does not affect any additional rights that might be available to the Beneficiaries.</td></tr>
+                        <tr><td>(3) <em>Calculation of Amount of Interest</em>. If the amount of interest payable under the Notes (the <strong>Amount of Interest</strong>) is required to be calculated for a period of less or more than a full year, such Amount of Interest shall be calculated by applying the Interest Rate to the Specified Denomination, multiplying such product by the applicable Day Count Fraction (as defined below), and rounding the resulting figure to the nearest Euro cent, half of such Euro cent being rounded upwards or otherwise in accordance with the applicable market convention.</td></tr>
+                        <tr><td>(4) <em>Day Count Fraction</em>. <strong>Day Count Fraction</strong> means, in respect of the calculation of an Amount of Interest on any Note for any period of time (the <strong>Calculation Period</strong>), the number of days in such Calculation Period divided by the product of (1) the number of days in the relevant Determination Period (as defined below) and (2) the number of Interest Payment Dates that would occur in one calendar year if interest were payable in respect of the whole of such year.</td></tr>
+                        <tr><td><strong>Determination Period</strong> means the period from, and including, an Interest Payment Date to, but excluding, the next Interest Payment Date.<xsl:if test="$first-broken-date-type = 'SHORT'"><xsl:text> For the purposes of determining the relevant Reference Period only, </xsl:text><xsl:choose><xsl:when test="$payable-date"><xsl:call-template name="format-day-month"><xsl:with-param name="day" select="$payable-date/icma:Day"/><xsl:with-param name="month" select="$payable-date/icma:Month"/></xsl:call-template></xsl:when><xsl:otherwise><xsl:call-template name="format-day-month"><xsl:with-param name="day" select="substring($first-payment-date, 9, 2)"/><xsl:with-param name="month" select="substring($first-payment-date, 6, 2)"/></xsl:call-template></xsl:otherwise></xsl:choose><xsl:text> </xsl:text><xsl:call-template name="display-value"><xsl:with-param name="value" select="number(substring($first-payment-date, 1, 4)) - 1"/></xsl:call-template><xsl:text> shall be deemed to be an Interest Payment Date.</xsl:text></xsl:if></td></tr>
+
+                        <tr class="clause-heading"><th><span class="clause-number">§ 4</span><span class="clause-title">PAYMENTS</span></th></tr>
+                        <tr><td>(1) <em>Payment of Principal and Interest.</em> Payment of principal and interest on the Notes shall be made, subject to paragraph (2) below, to the Collective Registered Holder or to its order for credit to the accounts of the relevant accountholders of the Collective Registered Holder outside the United States (as defined below).</td></tr>
+                        <tr><td>(2) <em>Manner of Payment</em>. Subject to applicable fiscal and other laws and regulations, payments of amounts due in respect of the Notes to the Collective Registered Holder shall be made in <xsl:call-template name="currency-name"><xsl:with-param name="code" select="$issuance/icma:SpecifiedCurrency"/></xsl:call-template> by using the ECB Pontes Pilot Solution (or any successor system) executed by the SBC Technology.</td></tr>
+                        <tr><td>(3) <em>United States</em>. For purposes of these terms and conditions of the Notes, <strong>United States</strong> means the United States of America (including the States thereof and the District of Columbia) and its possessions (including Puerto Rico, U.S. Virgin Islands, Guam, American Samoa, Wake Island and Northern Mariana Islands).</td></tr>
+                        <tr><td>
+                            <p>(4) Method of Payment; <em>Discharge</em>.</p>
+                            <p>(a) Subject to paragraph (b) below, the Issuer shall pay any amounts due on the Notes to the Collective Registered Holder using the ECB Pontes Pilot Solution (or any functional successor solution designated by the ECB), and shall be discharged by irrevocable payment to the dedicated cash account created and maintained by <xsl:call-template name="display-value"><xsl:with-param name="value" select="$settlement-agent/icma:PartyName"/></xsl:call-template> for the purposes of the ECB Pontes Pilot Solution.</p>
+                        </td></tr>
+                        <tr><td>(b) If a Payment Disruption Event has occurred as a result of which the Issuer cannot effect payments in the manner specified in paragraph (a) above by 1.00 p.m. (Frankfurt time) on the date scheduled for payment, the Issuer shall pay any amounts due on the Notes to, or to the order of, the Collective Registered Holder using <xsl:call-template name="display-value"><xsl:with-param name="value" select="$settlement-system"/></xsl:call-template>, and shall be discharged upon such payment.</td></tr>
+                        <tr><td>"<strong>Payment Disruption Event</strong>" means: (i) the ECB Pontes Pilot Solution has not been set up for use by market participants by the time payments are required to be made on the Notes; or (ii) any event beyond the control of the Issuer that disrupts or impairs the ability of market participants to effect payments using ECB Pontes Pilot Solution, including, without limitation (x) a cessation of the ECB Pontes Pilot Solution without a functional successor solution being designated by the ECB, or (y) a material disruption to the payment, operational or communications systems required to operate in order for payments on the Notes to be made using the ECB Pontes Pilot Solution (or such functional successor solution designated by the ECB).</td></tr>
+                        <tr><td>(5) <em>Payment Business Day</em>. If the due date for any payment in respect of the Notes would otherwise fall on a day which is not a Payment Business Day (as defined below), the due date for such payment shall be postponed to the next day which is a Payment Business Day (<xsl:call-template name="business-day-convention"><xsl:with-param name="value" select="$fixed-rate/icma:BusinessDayConvention/icma:BusinessDayAdjustment"/></xsl:call-template> Business Day Convention).</td></tr>
+                        <tr><td><strong>Payment Business Day</strong> means a day which is a <xsl:call-template name="display-value"><xsl:with-param name="value" select="$settlement-system"/></xsl:call-template> Business Day and, following a Notes Certification or a Central Registration or a Register Exchange (each as defined below) pursuant to which the Clearing System becomes the Collective Registered Holder, a day on which the Clearing System is open.</td></tr>
+                        <tr><td>If the due date for a payment of interest is postponed (as described above), the Amount of Interest shall <xsl:choose><xsl:when test="normalize-space($fixed-rate/icma:BusinessDayConvention/icma:InterestCalculationAdjustment) = ''"><xsl:call-template name="display-value"><xsl:with-param name="value" select="''"/></xsl:call-template><xsl:text> </xsl:text></xsl:when><xsl:otherwise><xsl:if test="$fixed-rate/icma:BusinessDayConvention/icma:InterestCalculationAdjustment = 'UNADJUSTED'">not </xsl:if></xsl:otherwise></xsl:choose>be adjusted accordingly.</td></tr>
+                        <tr><td>If the due date for the redemption of the principal amount of the Notes is adjusted, the Beneficiary shall not be entitled to further interest or other payments in respect of such adjustment.</td></tr>
+                        <tr><td>(6) <em>Deposit of Principal and Interest</em>. The Issuer may deposit with the Local Court (<em>Amtsgericht</em>) in <xsl:call-template name="display-city"><xsl:with-param name="city" select="$issuer/icma:Address/icma:City"/></xsl:call-template> principal or interest not claimed by Beneficiaries within twelve months after the relevant due date, even though such Beneficiaries may not be in default of acceptance of payment. If and to the extent that the deposit is effected and the right of withdrawal is waived, the respective claims of such Beneficiaries against the Issuer shall cease.</td></tr>
+
+                        <tr class="clause-heading"><th><span class="clause-number">§ 5</span><span class="clause-title">REDEMPTION</span></th></tr>
+                        <tr><td>(1) <em>Redemption at Maturity.</em> Unless previously redeemed in whole or in part and/or deleted from the Register or partially deleted by changing the contents of the Register, and subject to adjustment in accordance with the provisions set out in § 4 (5), the Notes shall be redeemed at their Final Redemption Amount on <xsl:call-template name="format-date"><xsl:with-param name="date" select="$product/icma:Maturity/icma:MaturityDate"/></xsl:call-template> (the <strong>Maturity Date</strong>). The <strong>Final Redemption Amount</strong> in respect of the Notes shall be the Aggregate Nominal Amount.</td></tr>
+                        <tr><td></td></tr>
+                        <tr><td>
+                            <p>(2) <em>Procedure</em>. For as long as the Notes qualify as electronic securities (<em>elektronische Wertpapiere</em>) within the meaning of the eWpG, the Issuer will only be obligated to redeem the Notes on the Maturity Date subject to receiving evidence that the Collective Registered Holder, acting on behalf of the Beneficiaries, has issued an irrevocable instruction to the Registrar pursuant to section 18 para. 1 sentence 1 no. 1 eWpG to delete the Notes and the filed (<em>niedergelegten</em>) terms and conditions of the Notes (<em>Löschung</em>) in accordance with section 4 para. 9 eWpG, effective upon proof of payment (<em>bei Zahlungsnachweis</em>) of the outstanding Aggregate Nominal Amount together with accrued interest by or on behalf of the Issuer to the Collective Registered Holder for the account of the Beneficiaries. The Collective Registered Holder is authorized (<em>ermächtigt</em>) to issue any instructions required to collect payment on behalf of the Beneficiaries.</p>
+                            <p>The Issuer shall provide the Registrar with its consent pursuant to section 18 para. 2 eWpG to such deletion of the Notes and the filed terms and conditions of the Notes upon proof of payment. The Issuer waives its right pursuant to section 29 para. 1 eWpG to only perform its payment obligations under the Notes if the Collective Registered Holder instructs the Registrar to transfer all of the Notes (<em>Umtragung</em>) to the Issuer.</p>
+                        </td></tr>
+
+                        <tr class="clause-heading"><th><span class="clause-number">§ 6</span><span class="clause-title">REGISTRAR</span></th></tr>
+                        <tr><td>(1) <em>Appointment; Specified Office</em>. The initial Registrar and its initial specified office are:</td></tr>
+                        <tr><td class="address"><p><xsl:call-template name="display-value"><xsl:with-param name="value" select="$registrar/icma:PartyName"/></xsl:call-template></p><p>Wiesenhüttenplatz 25</p><p>60329 <xsl:call-template name="display-value"><xsl:with-param name="value" select="$registrar/icma:Address/icma:City"/></xsl:call-template></p><p>Federal Republic of <xsl:call-template name="country-name"><xsl:with-param name="code" select="$registrar/icma:Address/icma:Country"/></xsl:call-template></p></td></tr>
+                        <tr><td>The Registrar reserves the right to change its specified office to some other specified office in the same country at any time.</td></tr>
+                        <tr><td>(2) <em>Variation or Termination of Appointment</em>. The Issuer reserves the right at any time to vary or terminate the appointment of the Registrar and to appoint another Registrar (<strong>Registrar Exchange</strong>). The Issuer shall maintain a Registrar in respect of the Notes for as long as the Notes qualify as electronic securities (<em>elektronische Wertpapiere</em>) within the meaning of the eWpG. The Issuer will give notice to the Beneficiaries of any variation, termination, appointment or any other change as soon as possible upon the effectiveness of such change. Any Registrar Exchange may occur concurrently with a Register Exchange subject to and in accordance with § 12.</td></tr>
+
+                        <tr class="clause-heading"><th><span class="clause-number">§ 7</span><span class="clause-title">TAXATION</span></th></tr>
+                        <tr><td>(1) <em>German Taxation</em>. All amounts payable in respect of the Notes shall be made with withholding or deduction at source for or on account of any present or future taxes, duties, assessments or governmental charges of whatever nature imposed, levied, collected, withheld or assessed by way of withholding or deduction at source in, by or within the Federal Republic of Germany or any political subdivision or any authority thereof or therein including bodies incorporated under public law (<em>öffentlich-rechtliche Körperschaften</em>) (e.g. certain churches or religious communities) having power to tax if such withholding or deduction is required by law (no "<em>gross-up</em>").</td></tr>
+                        <tr><td>(2) <em>FATCA</em>. The Issuer is authorised to withhold or deduct from amounts payable under the Notes to a Beneficiary or beneficial owner of Notes funds for the payment of any tax that it is required to withhold or deduct pursuant to (a) sections 1471 to 1474 of the U.S. Internal Revenue Code of 1986 or any associated regulations or other official guidance (the <strong>U.S. Provisions</strong>); (b) any treaty, law, regulation or other official guidance enacted in any other country, which facilitates the implementation of the U.S. Provisions (the <strong>Foreign Provisions</strong>); (c) any intergovernmental agreement between the United States and any other country, which facilitates the implementation of the U.S. Provisions (the <strong>Intergovernmental Agreement</strong>); or (d) any agreement regarding the implementation of the U.S. Provisions, the Foreign Provisions and any Intergovernmental Agreement entered into by the Issuer, a paying agent or an intermediary with the U.S. Internal Revenue Service, the U.S. government or any governmental or taxation authority in any other country (together with the U.S. Provisions, Foreign Provisions and Intergovernmental Agreement, <strong>FATCA</strong>). The Issuer will not be required to make any payment of additional amounts for or on account of any withholding tax deducted by the Issuer, a paying agent or an intermediary in compliance with FATCA.</td></tr>
+
+                        <tr class="clause-heading"><th><span class="clause-number">§ 8</span><span class="clause-title">PRESENTATION PERIOD</span></th></tr>
+                        <tr><td>The presentation period provided in section 801 para. 1 sentence 1 German Civil Code (<em>Bürgerliches Gesetzbuch;</em><xsl:text> </xsl:text><strong>BGB</strong>) is reduced to ten years for the Notes. The presentation within the meaning of section 801 BGB is effected by an express request for performance and the provision of a credible proof (<em>Glaubhaftmachung</em>) of the Beneficiary's entitlement in accordance with section 29 para. 2 eWpG. The presentation of a deposit certificate for the exercise of rights (<em>Depotbescheinigung zur Rechtsausübung</em>) issued to the Beneficiary in accordance with section 6 para. 2 of the German Safe Custody Act (<em>Depotgesetz</em>) shall suffice as credible proof of entitlement.</td></tr>
+
+                        <tr class="clause-heading"><th><span class="clause-number">§ 9</span><span class="clause-title">ACCELERATION</span></th></tr>
+                        <tr><td>(1) <em>Events of Default</em>. Each Beneficiary shall be entitled to declare its Notes due in accordance with paragraph (2) and demand immediate redemption thereof at the Final Redemption Amount, together with accrued interest (if any) to the date of repayment, in the event that:</td></tr>
+                        <tr><td>(a) the Issuer fails to pay principal or interest within 30 days from the relevant due date, or</td></tr>
+                        <tr><td>(b) the Issuer fails duly to perform any other obligation arising from the Notes which failure is not capable of remedy or, if such failure is capable of remedy, such failure continues for more than 60 days after the Issuer has received notice thereof from a Beneficiary, or</td></tr>
+                        <tr><td>(c) the Issuer announces its inability to meet its financial obligations or ceases its payments, or</td></tr>
+                        <tr><td>(d) a court opens insolvency proceedings against the Issuer which are not dismissed or stayed within 60 days after the commencement thereof, or the Issuer or a supervisory or other authority which has jurisdiction over the Issuer institutes or applies for such proceedings or the Issuer offers or makes an arrangement for the benefit of its creditors generally, or</td></tr>
+                        <tr><td>(e) the Issuer is dissolved or liquidated, unless such dissolution or liquidation is made in connection with a merger, consolidation or other combination with any other entity, provided that such other entity assumes all obligations of the Issuer arising under the Notes and further provided that with respect to the Issuer the guarantor liability (<em>Gewährträgerhaftung</em>) and institutional liability (<em>Anstaltslast</em>) of the owner of the Issuer for the obligations of the Issuer arising under the Notes will not change as a result of such merger, consolidation or other combination, or</td></tr>
+                        <tr><td>(f) the Issuer ceases or threatens to cease to carry on its business.</td></tr>
+                        <tr><td>The right to declare Notes due shall terminate if the situation giving rise to it has been cured before the right is exercised.</td></tr>
+                        <tr><td>(2) <em>Notice</em>. Any notice declaring Notes due in accordance with paragraph (1) shall be made in accordance with § 13 (2).</td></tr>
+
+                        <tr class="clause-heading"><th><span class="clause-number">§ 10</span><span class="clause-title">SUBSTITUTION</span></th></tr>
+                        <tr><td>(1) <em>Substitution</em>. The Issuer may, without the consent of the Beneficiaries, if no payment of principal of or interest on any of the Notes is in default, at any time substitute for the Issuer any company (in which the Issuer holds, directly, or indirectly, the majority of the voting capital provided that, in its reasonable judgement, the Issuer (i) may establish and continue to operate such a company and (ii) can expect to receive all necessary approvals to such end; otherwise such company may be a company which is unrelated to the Issuer) as principal debtor in respect of all obligations arising from or in connection with the Notes (the <strong>Substitute Debtor</strong>) provided that:</td></tr>
+                        <tr><td>(a) the Substitute Debtor assumes all obligations of the Issuer in respect of the Notes;</td></tr>
+                        <tr><td>(b) the Issuer and the Substitute Debtor have obtained all necessary authorisations and may transfer to the Collective Registered Holder in the currency required hereunder and without being obligated to deduct or withhold any taxes or other duties of whatever nature levied by the country in which the Substitute Debtor or the Issuer has its domicile or tax residence, all amounts required for the fulfilment of the payment obligations arising under the Notes;</td></tr>
+                        <tr><td>(c) the Substitute Debtor has agreed to indemnify and hold harmless each Beneficiary against any tax, duty, assessment or governmental charge imposed on such Beneficiary in respect of such substitution;</td></tr>
+                        <tr><td>(d) the Issuer irrevocably and unconditionally guarantees in favour of each Beneficiary the payment of all sums payable by the Substitute Debtor in respect of the Notes on terms which ensure that each Beneficiary will be put in an economic position that is at least as favourable as that which would have existed if the substitution had not taken place; and</td></tr>
+                        <tr><td>(e) there shall have been delivered to the Collective Registered Holder an opinion or opinions of lawyers of recognised standing to the effect that subparagraphs (a), (b), (c) and (d) above have been satisfied.</td></tr>
+                        <tr><td>A substitution pursuant to the preceding provisions may not be made if, as a result of such substitution, the Notes should no longer enjoy the support of the institutional liability (<em>Anstaltslast</em>) and guarantor liability (<em>Gewährträgerhaftung</em>) of the owner of the Issuer by virtue of the fact that the guarantee to be provided pursuant to subparagraph (d) should not enjoy such support, except if the guarantee of the Issuer to be provided pursuant to subparagraph (d) would not benefit from the institutional liability (<em>Anstaltslast</em>) and guarantor liability (<em>Gewährträgerhaftung</em>) of the owner of the Issuer as a consequence of an existing or impending change to the legal framework of these regimes or if the obligations arising under such guarantee were then supported or secured, as the case may be, (i) by obligations of the State of North Rhine-Westphalia equivalent to institutional liability (<em>Anstaltslast</em>) and guarantor liability (<em>Gewährträgerhaftung</em>), or (ii) by an unconditional and irrevocable guarantee of the State of North Rhine-Westphalia, or (iii) by collateral in the form of debt obligations of the Federal Republic of Germany.</td></tr>
+                        <tr><td>(2) <em>Notice</em>. Any such substitution shall be notified to the Beneficiaries by publication in the media set out in § 13.</td></tr>
+                        <tr><td>(3) <em>Change of References</em>. In the event of any such substitution, any reference in these terms and conditions of the Notes to the Issuer shall from then on be deemed to refer to the Substitute Debtor and any reference to the country in which the Issuer is domiciled or resident for taxation purposes shall from then on be deemed to refer to the country of domicile or residence for taxation purposes of the Substitute Debtor. Furthermore, in the event of such substitution the following shall apply:</td></tr>
+                        <tr><td>(a) in § 7 (1) an alternative reference to the Federal Republic of Germany shall be deemed to have been included in addition to the reference according to the preceding sentence to the country of domicile or residence for taxation purposes of the Substitute Debtor;</td></tr>
+                        <tr><td>(b) in § 9 (1) (c) to (f) an alternative reference to the Issuer in its capacity as guarantor shall be deemed to have been included in addition to the reference according to the preceding sentence to the Substitute Debtor; and</td></tr>
+                        <tr><td>(c) in § 9 (1) a further event of default shall be deemed to have been included; such event of default shall exist in the case that the Guarantee pursuant to paragraph (1) (d) is or becomes invalid for any reasons.</td></tr>
+                        <tr><td>(4) <em>Instruction by the Collective Registered Holder</em>. The Beneficiaries are in agreement with the issue of an instruction by the Collective Registered Holder to the Registrar pursuant to section 18 para. 1 sentence 1 no. 1 eWpG that is necessary in the case of a substitution of the Issuer to amend the content of the Central Register regarding the issuer of the Notes.</td></tr>
+
+                        <tr class="clause-heading"><th><span class="clause-number">§ 11</span><span class="clause-title">FURTHER ISSUES OF NOTES AND PURCHASES</span></th></tr>
+                        <tr><td>(1) <em>Further Issues of Notes</em>. The Issuer may from time to time, without the consent of the Beneficiaries, issue further Notes having the same terms as the Notes in all respects (if so applicable, except for the issue date, interest commencement date, first interest payment date and/or issue price) so as to form a single series with the Notes. The Beneficiaries are in agreement with the issue of an instruction by the Collective Registered Holder to the Registrar pursuant to section 18 para. 1 sentence 1 no. 1 eWpG to amend the content of the Register regarding the Aggregate Nominal Amount of the Notes in the case of further issues of Notes.</td></tr>
+                        <tr><td>(2) <em>Purchases</em>. The Issuer may at any time purchase Notes in the open market or otherwise at any price. Notes purchased by the Issuer may, at the option of the Issuer, be held, resold or deleted from the Register by the Registrar or partially deleted by changing the contents of the Register. The Beneficiaries are in agreement with the issue of an instruction by the Collective Registered Holder to the Registrar pursuant to section 18 para. 1 sentence 1 no. 1 eWpG to amend the content of the Register in the case of a partial deletion or a deletion of the Notes.</td></tr>
+
+                        <tr class="clause-heading"><th><span class="clause-number">§ 12</span><span class="clause-title">CERTIFICATION OF NOTES, REGISTER EXCHANGE</span></th></tr>
+                        <tr><td>(1) <em>Certification of Notes</em>. (a) At any time, the Issuer is entitled to exchange the Notes in accordance with section 6 para. 2 sentence 1 no. 2 eWpG, without the consent of the Beneficiaries, for identical (<em>inhaltsgleiche</em>) securities represented by a global note certificate (<em>Sammelurkunde</em>) (<strong>Notes Certification</strong>).</td></tr>
+                        <tr><td>(b) Following a Notes Certification, the Issuer is entitled at any time to exchange the securities then represented by a global note certificate (<em>Sammelurkunde</em>) in accordance with section 6 para. 3 eWpG, without the consent of the Beneficiaries, for identical (<em>inhaltsgleiche</em>) securities represented by a central register security (<em>Zentralregisterwertpapier</em>) (<strong>Central Registration</strong>).</td></tr>
+                        <tr><td>(2) <em>Register Exchange</em>. As long as the Notes are registered in an electronic securities register (<em>elektronisches Wertpapierregister</em>), the Issuer is entitled to exchange the Register with another electronic securities register (<em>elektronisches Wertpapierregister</em>) (i) upon receipt of a final and binding order of the Competent Authority pursuant to section 21 para. 2 sentence 2 eWpG or (ii) upon consent of the Collective Registered Holder or the Competent Authority in accordance with section 22 eWpG (in each case a <strong>Register Exchange</strong>). Any Register Exchange may also incorporate a Registrar Exchange.</td></tr>
+                        <tr><td><strong>Competent Authority</strong> means the German Federal Financial Supervisory Authority (<em>Bundesanstalt für Finanzdienstleistungsaufsicht</em>) in its capacity as competent authority pursuant to section 11 eWpG, or any successor authority in such capacity.</td></tr>
+                        <tr><td>(3) <em>Notification</em>. In the case of a Notes Certification, a Central Registration or a Register Exchange, the Issuer shall promptly (<em>unverzüglich</em>) inform the Collective Registered Holder and the Beneficiaries thereof in accordance with § 13.</td></tr>
+                        <tr><td>Any such notice shall specify: (i) the respective provisions of the Terms and Conditions applicable to such Notes Certification, the Central Registration or, as applicable, Register Exchange; (ii) the relevant Register, the initial Registrar, the successor and Collective Registered Holder (as applicable); (iii) the expected date on which the Notes Certification, the Central Registration or, as applicable, the Register Exchange is scheduled to be effected; (iv) the record date to determine the entitlements (<em>Rechtspositionen</em>) of the Collective Registered Holder and/or the Beneficiaries to be transferred (if applicable); (v) the procedures with which Beneficiaries must comply in order to continue to hold their Notes, if applicable; (vi) any transfer restrictions which Beneficiaries need to comply with in order to effect such Notes Certification, Central Registration or, as applicable, Register Exchange, and the date from which such restrictions apply (if applicable); and (vii) any technical changes to these terms and conditions of the Notes which are required in order to effect such Notes Certification, Central Registration or Register Exchange, as the case may be.</td></tr>
+                        <tr><td>(4) <em>Exclusion of Individual Certification</em>. In all cases, the Beneficiaries are not entitled to request delivery of a global note certificate (<em>Sammelurkunde</em>) or definitive notes or interest coupons hereunder.</td></tr>
+
+                        <tr class="clause-heading"><th><span class="clause-number">§ 13</span><span class="clause-title">NOTICES</span></th></tr>
+                        <tr><td>(1) <em>Notification to Collective Registered Holder</em>. The Issuer shall deliver all notices concerning the Notes to the Collective Registered Holder for communication by the Collective Registered Holder to the Beneficiaries (if applicable), including through the Collective Registered Holder's direct or indirect securities sub-custodians (<em>Zwischenverwahrer</em>). Any such notice shall be deemed to have been given to the Beneficiaries on the seventh day after the day on which the said notice was given to the Collective Registered Holder.</td></tr>
+                        <tr><td>(2) <em>Form of Notice</em>. Notices to be given by any Registered Holder or Beneficiary shall be made by means of a declaration in text format (<em>Textform</em>) or in written form in the German or English language to be sent to the Issuer together with evidence of the Registered Holder's entitlement or, as applicable, the Beneficiary's entitlement in accordance with § 14 (4).</td></tr>
+
+                        <tr class="clause-heading"><th><span class="clause-number">§ 14</span><span class="clause-title">APPLICABLE LAW, PLACE OF<br/>PERFORMANCE, PLACE OF<br/>JURISDICTION AND ENFORCEMENT</span></th></tr>
+                        <tr><td>(1) <em>Applicable Law</em>. The Notes, as to form and content, and all rights and obligations of the Beneficiaries and the Issuer, shall be governed by, and shall be construed exclusively in accordance with, German law.</td></tr>
+                        <tr><td>(2) <em>Place of Performance</em>. Place of performance shall be <xsl:call-template name="display-city"><xsl:with-param name="city" select="$issuer/icma:Address/icma:City"/></xsl:call-template>.</td></tr>
+                        <tr><td>(3) <em>Place of Jurisdiction</em>. The courts in <xsl:call-template name="display-city"><xsl:with-param name="city" select="$issuer/icma:Address/icma:City"/></xsl:call-template> shall have non-exclusive jurisdiction for any action or other legal proceedings (<strong>Proceedings</strong>) arising out of or in connection with the Notes. The jurisdiction of the courts in <xsl:call-template name="display-city"><xsl:with-param name="city" select="$issuer/icma:Address/icma:City"/></xsl:call-template> shall be exclusive if Proceedings are brought by merchants (<em>Kaufleute</em>), legal entities under public law (<em>juristische Personen des öffentlichen Rechts</em>), special assets under public law (<em>öffentlich-rechtliche Sondervermögen</em>) and persons not subject to the general jurisdiction of the courts of the Federal Republic of Germany (<em>Personen ohne allgemeinen Gerichtsstand in der Bundesrepublik Deutschland</em>).</td></tr>
+                        <tr><td>(4) <em>Enforcement</em>. Any Beneficiary may in any Proceedings against the Issuer, or to which such Beneficiary and the Issuer are parties, protect and enforce in its own name its rights arising under such Notes by (i) presenting a deposit certificate for the exercise of rights (<em>Depotbescheinigung zur Rechtsausübung</em>) pursuant to section 6 para. 2 of the German Safe Custody Act (<em>Depotgesetz</em>) or (ii) any other means of proof permitted in legal proceedings in the country of enforcement.</td></tr>
+                    </tbody>
+                </table>
+
+                <section class="footnotes" id="footnotes">
+                    <hr/>
+                    <ol>
+                        <li id="fn1">The default rate of interest established by law is five percentage points above the basic rate of interest published by <xsl:call-template name="display-value"><xsl:with-param name="value" select="$settlement-agent/icma:PartyName"/></xsl:call-template> from time to time, sections 288 para. 1, 247 para. 1 German Civil Code. <a href="#fnref1" aria-label="Back to reference">↩</a></li>
+                    </ol>
+                </section>
+                </xsl:variable>
+                <xsl:if test="contains(string($rendered-body), 'TO BE DETERMINED')">
+                    <div class="preview-warning" role="note" style="color: red; font-weight: bold; border: 2px solid red; padding: 10px; margin-bottom: 16px;">PREVIEW: CONTAINS FIELDS TO BE DETERMINED</div>
+                </xsl:if>
+                <xsl:copy-of select="$rendered-body"/>
+            </body>
+        </html>
+    </xsl:template>
+</xsl:stylesheet>

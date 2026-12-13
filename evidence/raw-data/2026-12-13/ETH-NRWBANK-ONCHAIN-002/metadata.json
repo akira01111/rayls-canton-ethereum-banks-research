@@ -1,0 +1,29 @@
+{
+  "evidenceId": "ETH-NRWBANK-ONCHAIN-002",
+  "captureStartedUTC": "2026-12-13T06:36:33.152Z",
+  "captureFinishedUTC": "2026-12-13T06:36:33.687Z",
+  "endpoint": "https://eth.drpc.org",
+  "method": "eth_getLogs",
+  "parameters": [
+    {
+      "address": [
+        "0x266f10c81500a5412160fDf9959F9c7D93268E94",
+        "0xb2a02e947da6c16ec483320b1f0105c0e7bf46e2"
+      ],
+      "fromBlock": "0x1935982",
+      "toBlock": "0x19359e5"
+    }
+  ],
+  "blockRange": {
+    "fromBlock": "0x1935982",
+    "toBlock": "0x19359e5",
+    "blocksRequested": 100
+  },
+  "httpStatus": 200,
+  "responseBytes": 58524,
+  "logCount": 20,
+  "error": null,
+  "exitCode": 0,
+  "rawResponsePreserved": true,
+  "interpretation": "Not included in raw capture."
+}

@@ -1,0 +1,22 @@
+{
+  "evidenceId": "ETH-NRWBANK-ONCHAIN-006",
+  "contract": "0x266F10C81500A5412160fDf9959F9c7D93268E94",
+  "block": "0x19359a5",
+  "function": "stateXmlTemplate()",
+  "selector": "0xf44f902c",
+  "templateRetrieved": true,
+  "templateBytes": 1290,
+  "containsISIN": false,
+  "externalReferences": [
+    "web3://0x80822797b392762eb3b05c1d13be7f37e81246b4:1/content",
+    "web3://0xca25bb9bc42923e5455a158000274f0068fa8b5f:1/content"
+  ],
+  "functionBindings": [
+    "productRegistry()(address)",
+    "productFactory()(address)",
+    "productProvider()(address)",
+    "productDefinitionId()(bytes32)",
+    "productDefinitionVersion()(uint256)"
+  ],
+  "selectorBindings": []
+}
