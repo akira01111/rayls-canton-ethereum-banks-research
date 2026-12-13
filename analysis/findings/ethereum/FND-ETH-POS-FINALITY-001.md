@@ -7,15 +7,15 @@
 
 ## 1. Research question
 
-What does Ethereum Proof-of-Stake protocol finality establish, and what does it not establish for a bank settlement obligation?
+What does the available evidence establish about the stated cross-platform infrastructure or protocol behavior?
 
 ## 2. Claim under examination
 
-Ethereum Proof-of-Stake finality uses checkpoint pairs supported by votes representing at least two-thirds of staked ETH. The official documentation says reverting finalized history would require at least one-third of staked ETH to be slashed.
+Ethereum PoS finality uses checkpoint pairs supported by votes representing at least two-thirds of staked ETH. The docs say reverting finalized history would require at least one-third of staked ETH to be slashed.
 
 ## 3. Scope
 
-Ethereum Mainnet Proof-of-Stake consensus finality. Legal settlement arrangements and external cash legs are outside this finding.
+Ethereum Mainnet Proof-of-Stake consensus finality.
 
 ## 4. Evidence
 
@@ -24,33 +24,33 @@ Ethereum Mainnet Proof-of-Stake consensus finality. Legal settlement arrangement
 
 ## 5. Observation
 
-The Ethereum consensus documentation describes checkpoint-based finality. A checkpoint pair becomes justified/finalized with votes representing at least two-thirds of the stake. The documentation explains that reverting finalized history would incur slashing of at least one-third of the staked ETH.
+The original master finding does not contain a separate Direct support field. The observation is limited to content described in the cited source(s) and evidence record; no additional observation has been inferred during restructuring.
 
 ## 6. Finding
 
-Ethereum PoS finalized checkpoints have protocol-level, crypto-economic finality. This is more specific than describing every Ethereum confirmation as merely probabilistic.
+Ethereum PoS finality uses checkpoint pairs supported by votes representing at least two-thirds of staked ETH. The docs say reverting finalized history would require at least one-third of staked ETH to be slashed.
 
 **Classification:** VERIFIED FACT (scoped to official documentation)
 
 ## 7. Interpretation
 
-A banking assessment must distinguish block inclusion, finalized checkpoint status, finality of an external cash leg, and legal discharge of the underlying obligation.
+Calling Ethereum finality simply “probabilistic” is incomplete; distinguish ordinary block inclusion from finalized checkpoint status.
 
 ## 8. Limitations
 
-Protocol finality does not by itself establish legal settlement finality, insolvency treatment, asset redemption, or finality of an external payment rail.
+Protocol finality is not legal discharge of a bank obligation, external cash-leg finality, asset redemption or insolvency treatment.
 
 ## 9. Confidence
 
-High for the documented consensus rule; no independent validator or settlement-system test is included.
+High for the documented consensus rule.
 
 ## 10. Reproduction / verification
 
-Re-open SRC-ETH-011 and inspect its “Finality” section. Check the checkpoint supermajority and slashing descriptions. This is a documentation review, not an independent consensus test.
+Curated review of official documentation only; not a raw page archive, source-code audit, deployment audit, regulator-access test, or independent transaction test. Re-open the listed sources and verify exact sections, version, date, and context.
 
 ## 11. Banking implication
 
-Do not compare protocol finality directly with legal settlement finality without examining the asset, cash leg, rulebook and legal arrangement.
+State whether analysis discusses inclusion, protocol finality or legally final settlement.
 
 ## 12. Related records
 
@@ -61,4 +61,4 @@ Do not compare protocol finality directly with legal settlement finality without
 
 ---
 
-*Documentation-level finding only. It does not establish legal settlement finality for any bank obligation.*
+*This per-finding record reorganizes the existing adjudication without changing its classification, confidence, scope, or evidentiary limits. It is not a new independent verification.*

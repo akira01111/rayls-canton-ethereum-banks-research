@@ -27,7 +27,7 @@
 | [FND-CAN-W3-PRIVACY-001](findings/canton/FND-CAN-W3-PRIVACY-001.md) — Canton documents sub-transaction privacy with synchronizer-visible routing metadata | VERIFIED FACT (scoped to official documentation) | W3-PRIMARY-DOCS-001 |
 | [FND-CAN-W3-AUDIT-001](findings/canton/FND-CAN-W3-AUDIT-001.md) — Canton supports application-configured observer and selective audit patterns | VERIFIED FACT (scoped to official documentation) | W3-PRIMARY-DOCS-001 |
 
-## Ethereum / issuer-described public-chain activity — 5 findings
+## Ethereum Mainnet — 5 findings
 
 | Finding | Classification | Evidence IDs |
 |---|---|---|
@@ -54,7 +54,7 @@ Detailed Rayls separation:
 
 | Finding | Classification | Evidence IDs |
 |---|---|---|
-| [FND-CROSS-ECB-PONTES-001](findings/cross-platform/FND-CROSS-ECB-PONTES-001.md) — ECB describes Pontes as central-bank-money settlement for tokenized assets | OFFICIAL CLAIM | CROSS-ECB-PONTES-001, CROSS-ECB-PONTES-ROADMAP-001 |
+| [FND-CROSS-ECB-PONTES-001](findings/cross-platform/FND-CROSS-ECB-PONTES-001.md) — ECB describes Pontes as central-bank-money settlement for tokenized assets | OFFICIAL CLAIM | CROSS-ECB-PONTES-001 |
 | [FND-CROSS-DTCC-TOKENIZATION-001](findings/cross-platform/FND-CROSS-DTCC-TOKENIZATION-001.md) — DTCC describes DTC-issued tokens as representing the rights of underlying securities | OFFICIAL CLAIM | CROSS-DTCC-TOKENIZATION-001 |
 
 ## Finding-record standard
@@ -67,9 +67,9 @@ Each note includes the research question, claim, scope, evidence IDs, source IDs
 
 **Workflow 1:** Evidence supports Canton-linked repo and commercial-bank cash examples, plus an official JPMD launch announcement on Ethereum. It does not establish a like-for-like independently verified interbank settlement comparison. Legal finality, insolvency treatment, liquidity backstops, default waterfalls and matched interbank records remain unresolved. Ethereum PoS checkpoint finality is clarified in FND-ETH-POS-FINALITY-001; this does not establish legal settlement finality.
 
-**Workflow 2:** Evidence spans repo, collateral acceptance, tokenized bond issuance and central-bank cash settlement across different lifecycle stages. This is not a like-for-like comparison of every lifecycle control. SG's release identifies Canton Network but does not independently establish Mainnet execution. DZ BANK describes a public Ethereum asset leg, but the transaction has not been independently traced. Pontes provides the central-bank-money cash rail; the ECB's Dec 2026 presentation says finality in Eurosystem DLT is a planned mid-2027 enhancement. SG collateral acceptance is not repo completion; CIP-0115 stablecoin milestone approval is separate.
+**Workflow 2:** Evidence spans repo, collateral acceptance, tokenized bond issuance and central-bank cash settlement across different lifecycle stages. This is not a like-for-like comparison of every lifecycle control. SG collateral acceptance is not repo completion. CIP-0115 stablecoin milestone approval is separate from collateral and repo milestones.
 
-**Workflow 3:** Official-document findings cover Canton sub-transaction privacy/audit patterns, Ethereum Mainnet transaction transparency, and the distinct Rayls Enygma Sovereign / Enygma Public visibility and auditor models. This is documentation-level adjudication, not production deployment or transaction-level verification. The Rayls auditor role difference remains open. Pontes' current finality arrangement and its planned Eurosystem DLT enhancement must not be conflated.
+**Workflow 3:** Official-document findings cover Canton sub-transaction privacy/audit patterns, Ethereum Mainnet transaction transparency, and the distinct Rayls Enygma Sovereign / Enygma Public visibility and auditor models. This is documentation-level adjudication, not production deployment or transaction-level verification. The Rayls auditor role difference remains open.
 
 ## Not yet adjudicated
 

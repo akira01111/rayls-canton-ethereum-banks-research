@@ -1,64 +1,64 @@
-# FND-ETH-NRWBANK-001 — NRW.BANK announced an eWpG bond transaction on public Ethereum with Pontes cash settlement
+# FND-ETH-NRWBANK-001 — NRW.BANK announced an eWpG bond on Ethereum with Pontes cash settlement
 
-**Platform:** Ethereum (issuer-described public blockchain; exact chain identity not independently inspected)  
+**Platform:** Ethereum Mainnet  
 **Research area:** Workflow 2 — Tokenized assets and collateral lifecycle  
 **Classification:** OFFICIAL CLAIM  
 **Adjudicated:** 2026-12-12.
 
 ## 1. Research question
 
-What asset-ledger and cash-settlement arrangement did NRW.BANK and DZ BANK announce for their tokenized bond transaction?
+What does the available evidence establish about this platform's role in tokenized assets and collateral workflows?
 
 ## 2. Claim under examination
 
-DZ BANK and NRW.BANK announced on 17 Nov 2026 that DZ BANK invested in an NRW.BANK tokenized security under the German eWpG on the public Ethereum blockchain. Payment was made in central bank money through ECB Pontes using DvP.
+NRW.BANK and DZ BANK announced on 17 Nov 2026 that DZ BANK invested in a tokenized NRW.BANK security under the German eWpG on public Ethereum. Payment was made in central bank money through Pontes using DvP.
 
 ## 3. Scope
 
-Issuer-reported public Ethereum asset ledger and Pontes cash-settlement rail. This finding does not independently identify the Ethereum chain ID or transaction contract.
+Ethereum Mainnet asset ledger; Pontes as external central-bank-money cash settlement infrastructure.
 
 ## 4. Evidence
 
 - **Evidence IDs:** ETH-NRWBANK-PONTES-001
-- **Source IDs:** SRC-ETH-010, SRC-CROSS-001, SRC-CROSS-003
+- **Source IDs:** SRC-ETH-010
 
 ## 5. Observation
 
-DZ BANK's official announcement describes the asset as issued on the Ethereum blockchain and characterizes Ethereum as a market-neutral public blockchain. It says payment was made in central bank money through Pontes and describes the exchange as delivery-versus-payment. No transaction hash or chain ID is recorded in the current evidence capture.
+Official announcement and transaction report identify Ethereum for the bond and Pontes for the central-bank-money payment leg.
 
 ## 6. Finding
 
-The banks officially reported a tokenized eWpG bond transaction using public Ethereum for the asset leg and Pontes for central-bank-money payment. The source supports the issuer's description; it is not an independent Mainnet transaction trace.
+NRW.BANK and DZ BANK announced on 17 Nov 2026 that DZ BANK invested in a tokenized NRW.BANK security under the German eWpG on public Ethereum. Payment was made in central bank money through Pontes using DvP.
 
 **Classification:** OFFICIAL CLAIM
 
 ## 7. Interpretation
 
-This is an example of a public Ethereum asset-ledger leg combined with an external central-bank-money cash rail. Pontes is not an Ethereum-native feature.
+Tokenized bond issuance/purchase with external central-bank-money settlement; not Ethereum-native central-bank money.
 
 ## 8. Limitations
 
-No transaction hash, contract address, chain ID, block, Pontes settlement record or executed legal agreement was independently inspected. The source does not provide a reproducible chain identifier in the reviewed evidence. Treat it as an issuer-reported public Ethereum transaction rather than an independently verified Ethereum Mainnet record.
+No tx hash, contract address, Pontes settlement record or legal agreement independently inspected.
 
 ## 9. Confidence
 
-Medium for the announced structure; low for independent chain-identity and settlement-record verification.
+Medium for announced structure; low for independent settlement-record verification.
 
 ## 10. Reproduction / verification
 
-Re-open SRC-ETH-010 and inspect the 17 Nov 2026 announcement and linked transaction report. To verify Mainnet identity independently, obtain a transaction hash or contract address and inspect the corresponding chain ID and block on a trusted explorer or RPC endpoint.
+Re-open the listed source IDs and inspect the preserved capture identified by the evidence IDs. Confirm artifact path and SHA-256 in the Evidence Register and Raw Evidence Import Status. The 11 Workflow 1–2 raw capture directories were validated in the supplied transfer archive but are not present in this Git branch. The classification remains limited to the evidence originally inspected.
 
 ## 11. Banking implication
 
-Compare the asset ledger and cash settlement rail separately. Do not attribute central-bank-money settlement to Ethereum itself.
+Compare the asset ledger and cash settlement rail separately; Pontes is not an Ethereum feature.
 
 ## 12. Related records
 
 - **Evidence:** ETH-NRWBANK-PONTES-001
-- **Sources:** SRC-ETH-010, SRC-CROSS-001, SRC-CROSS-003
-- **Open questions:** Q-ETH-NRW-001, Q-CROSS-PONTES-001, Q-W2-001
+- **Sources:** SRC-ETH-010
+- **Open questions:** Q-W2-001
 - **Master index:** [FINDINGS_LOG.md](../../FINDINGS_LOG.md)
 
 ---
 
-*Official announcement only. It is not an independent transaction trace or legal-finality assessment.*
+*This per-finding record reorganizes the existing adjudication without changing its classification, confidence, scope, or evidentiary limits. It is not a new independent verification.*

@@ -1,6 +1,6 @@
 # Evidence Reconciliation — Workflows 1 and 2
 
-**Checkpoint:** 12 December 2026  
+**Checkpoint:** 13 December 2026  
 **Purpose:** Link historic capture records to adjudicated findings without rewriting generated intake history or overstating verification.
 
 ## Summary
@@ -9,7 +9,7 @@
 - Two legacy RPC snapshots and two capture-helper smoke tests were captured on 9 December 2026. These are indexed separately and do not support the adjudicated bank-workflow findings.
 - Three SG-specific evidence records were recorded on 12 December 2026.
 - One additional Tokenomics Outcomes notice excerpt was reviewed during this repair on 12 December 2026.
-- The Evidence Register now indexes 17 records in total: 13 research-related records (including the Workflow 3 documentation-review note) plus two legacy RPC snapshots and two tooling smoke tests. The original crosswalk below covers the 12 Workflow 1–2 records; Workflow 3 is recorded separately below.
+- The Evidence Register now indexes 18 records in total: 14 research-related records (including the Workflow 3 documentation-review note and the ECB Pontes roadmap note) plus two legacy RPC snapshots and two tooling smoke tests. The original crosswalk below covers the 12 Workflow 1–2 records; Workflow 3 is recorded separately below.
 - The four 9 Dec auxiliary evidence sets (two legacy RPC snapshots and two tooling smoke tests) have been imported into this branch. Their metadata parsed, all stdout/stderr SHA-256 values matched, and all four stderr files were empty.
 - The submitted Codespaces archive also contains eight Workflow 1–2 source captures and three SG evidence artifacts. Their hashes were recalculated from the extracted archive and matched their metadata/register values, but those eleven raw evidence sets are not included in this commit.
 - A hash match verifies artifact integrity only, not the truth of the underlying institutional claim.

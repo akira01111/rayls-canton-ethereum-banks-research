@@ -7,15 +7,15 @@
 
 ## 1. Research question
 
-Which transaction views can Canton participants see, and what metadata can synchronizers observe?
+Who can observe confidential institutional transfers, and under what access conditions?
 
 ## 2. Claim under examination
 
-Canton transactions are decomposed into stakeholder-specific views. Transaction content is selectively shared with entitled participant nodes, while synchronizers do not learn the encrypted transaction contents. Synchronizers can still observe specified routing and ordering metadata.
+Canton transactions are decomposed into views delivered to participant nodes entitled to see them under the stakeholder/party model. The AppDev comparison lists synchronizer-visible routing/ordering metadata including message sizes, timestamps, confirmation results, validator IDs and party IDs.
 
 ## 3. Scope
 
-Canton Network protocol and application privacy documentation. No production bank deployment is included.
+Canton Network protocol/application privacy design.
 
 ## 4. Evidence
 
@@ -24,41 +24,41 @@ Canton Network protocol and application privacy documentation. No production ban
 
 ## 5. Observation
 
-The Canton privacy guide describes transactions being decomposed into views delivered only to participant nodes entitled to see them under the stakeholder/party model. It says messages between participant nodes are end-to-end encrypted and selectively shared; synchronizers route and order messages without learning their contents. The AppDev privacy comparison separately lists synchronizer-visible routing/ordering metadata: message sizes, timestamps, confirmation results, validator IDs and party IDs.
+The original master finding does not contain a separate Direct support field. The observation is limited to content described in the cited source(s) and evidence record; no additional observation has been inferred during restructuring.
 
 ## 6. Finding
 
-Canton documents sub-transaction privacy for transaction content, but it does not hide all network metadata from synchronizers.
+Canton transactions are decomposed into views delivered to participant nodes entitled to see them under the stakeholder/party model. The AppDev comparison lists synchronizer-visible routing/ordering metadata including message sizes, timestamps, confirmation results, validator IDs and party IDs.
 
 **Classification:** VERIFIED FACT (scoped to official documentation)
 
 ## 7. Interpretation
 
-Canton's privacy model is selective disclosure of transaction views, not complete invisibility of network activity. A bank's confidentiality assessment should identify both the data content and metadata visible to each actor.
+Canton offers stakeholder-scoped content privacy, not invisibility of all network metadata.
 
 ## 8. Limitations
 
-No production Daml templates, participant topology, synchronizer deployment, bank application or operator configuration was inspected. The note verifies the documentation statements, not the behavior of a specific deployment.
+No bank deployment, Daml templates, topology or operator configuration was inspected.
 
 ## 9. Confidence
 
-High for the contents of the cited official documentation; no independent production assessment.
+High for documentation contents; not an independent production assessment.
 
 ## 10. Reproduction / verification
 
-Re-open SRC-CAN-012 and SRC-CAN-013. Compare the privacy-model discussion of encrypted selective sharing with the AppDev table of synchronizer-visible metadata. Preserve the distinction between content and metadata.
+Curated review of official documentation only; not a raw page archive, source-code audit, deployment audit, regulator-access test, or independent transaction test. Re-open the listed sources and verify exact sections, version, date, and context.
 
 ## 11. Banking implication
 
-Do not describe Canton as hiding all transaction metadata. Map visibility by actor and field, including synchronizers.
+Compare confidentiality by actor and field, not only “private/public”.
 
 ## 12. Related records
 
 - **Evidence:** W3-PRIMARY-DOCS-001
 - **Sources:** SRC-CAN-012, SRC-CAN-013
-- **Open questions:** Q-W3-001
+- **Open questions:** Q-W3-001; Q-RAY-001; Q-RAY-002 where relevant
 - **Master index:** [FINDINGS_LOG.md](../../FINDINGS_LOG.md)
 
 ---
 
-*Documentation-level finding only. It is not a production deployment or transaction test.*
+*This per-finding record reorganizes the existing adjudication without changing its classification, confidence, scope, or evidentiary limits. It is not a new independent verification.*

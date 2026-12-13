@@ -26,15 +26,15 @@ Rayls is examined through distinct components: Rayls Sovereign, Rayls Private Ne
 
 | Register | Current count / status |
 |---|---|
-| Source Register | **38 source IDs** |
+| Source Register | **37 source IDs** |
 | Adjudicated Findings | **19 findings**, with one detailed file per finding |
-| Evidence Register | **18 records**: 14 research-related, 2 historical RPC snapshots, 2 tooling smoke tests |
+| Evidence Register | **17 records**: 13 research-related, 2 historical RPC snapshots, 2 tooling smoke tests |
 | Workflow 1 | Partially adjudicated at source/document level |
 | Workflow 2 | Partially adjudicated at source/document level |
 | Workflow 3 | First-pass documentation adjudication; production and independent checks remain open |
 | Independent banking-workflow transaction observation | Not yet established |
 
-The 11 raw Workflow 1–2 capture directories were recovered and hash-checked in the supplied transfer archive. **Their raw bytes are not included in this branch update.** The ETH-JPMD HTML capture is additionally withheld pending review of client-side key-like configuration fields; see the raw-evidence status note. See [raw evidence import status](evidence/RAW_EVIDENCE_IMPORT_STATUS.md). A hash match proves byte integrity, not the truth of an institutional claim.
+The 11 raw Workflow 1–2 capture directories were recovered and hash-checked in the supplied transfer archive. **Their raw bytes are not included in this branch update.** See [raw evidence import status](evidence/RAW_EVIDENCE_IMPORT_STATUS.md). A hash match proves byte integrity, not the truth of an institutional claim.
 
 ## Evidence and research method
 
@@ -58,7 +58,6 @@ The 11 raw Workflow 1–2 capture directories were recovered and hash-checked in
 8. [Comparison Matrix](analysis/COMPARISON_MATRIX.md)
 9. [Open Questions](analysis/OPEN_QUESTIONS.md)
 10. [Verification Status](analysis/VERIFICATION_STATUS.md)
-11. [Content Review — 13 Dec 2026](research/reviews/RESEARCH_REVIEW_2026-12-13.md)
 
 ## Repository map
 

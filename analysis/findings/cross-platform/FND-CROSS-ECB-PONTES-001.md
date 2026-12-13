@@ -1,64 +1,64 @@
 # FND-CROSS-ECB-PONTES-001 — ECB describes Pontes as central-bank-money settlement for tokenized assets
 
-**Platform:** Cross-platform — Eurosystem settlement infrastructure  
+**Platform:** Cross-platform  
 **Research area:** Workflow 2 — Tokenized assets and collateral lifecycle  
 **Classification:** OFFICIAL CLAIM  
 **Adjudicated:** 2026-12-12.
 
 ## 1. Research question
 
-What settlement function does Pontes provide at initial launch, and which finality capability is planned for a later phase?
+What does the available evidence establish about this platform's role in tokenized assets and collateral workflows?
 
 ## 2. Claim under examination
 
-The ECB's 21 Sep 2026 announcement says the Eurosystem launched Pontes to enable wholesale transactions in tokenized assets to settle in central bank money. A later ECB presentation dated 8 Dec 2026 distinguishes initial Pontes functionality from a planned enhancement for settlement finality in the Eurosystem DLT.
+The ECB's 21 Sep 2026 announcement says the Eurosystem launched Pontes to enable wholesale transactions in tokenized assets to settle in central bank money.
 
 ## 3. Scope
 
-Eurosystem settlement infrastructure used alongside external DLT asset ledgers. The finding distinguishes central-bank-money cash settlement from finality within the Eurosystem DLT.
+Eurosystem settlement infrastructure used alongside external DLT asset ledgers.
 
 ## 4. Evidence
 
-- **Evidence IDs:** CROSS-ECB-PONTES-001, CROSS-ECB-PONTES-ROADMAP-001
-- **Source IDs:** SRC-CROSS-001, SRC-CROSS-003
+- **Evidence IDs:** CROSS-ECB-PONTES-001
+- **Source IDs:** SRC-CROSS-001
 
 ## 5. Observation
 
-The ECB's 21 Sep press release describes Pontes as enabling wholesale tokenized-asset transactions to settle in central bank money. Its 8 Dec 2026 presentation says Pontes initially launched on 21 Sep 2026 to bring central bank money to tokenized markets. The presentation shows that, at the initial stage, settlement finality remains in T2 RTGS. It places settlement finality with tokenized central bank money in the Eurosystem DLT in the “Initial Enhancements” phase planned for mid-2027.
+ECB description of Pontes and stated purpose.
 
 ## 6. Finding
 
-Pontes' initial launch provides a route for settlement of tokenized-asset transactions in central bank money. The ECB's Dec 2026 presentation says finality in the Eurosystem DLT is a planned mid-2027 enhancement, not a capability that should be described as already live at initial launch.
+The ECB's 21 Sep 2026 announcement says the Eurosystem launched Pontes to enable wholesale transactions in tokenized assets to settle in central bank money.
 
-**Classification:** OFFICIAL CLAIM (scoped to ECB launch and roadmap statements)
+**Classification:** OFFICIAL CLAIM
 
 ## 7. Interpretation
 
-Pontes should be analyzed as a separate cash-settlement rail connected to a DLT asset ledger. The settlement asset, the current finality arrangement in T2 RTGS, and the future finality arrangement in Eurosystem DLT are distinct layers.
+Pontes provides a central-bank-money settlement route; it is not an Ethereum feature.
 
 ## 8. Limitations
 
-No individual Pontes settlement record, transaction-specific legal agreement, integration contract or operating rulebook was independently inspected. The 8 Dec presentation is an official roadmap statement; it is not proof that the mid-2027 enhancement has been delivered. Its PDF text was reviewed, but a page screenshot could not be obtained in the research tool.
+No individual Pontes settlement record or detailed operating agreement independently inspected.
 
 ## 9. Confidence
 
-High for the contents of the two ECB statements; no independent verification of any individual settlement or later implementation.
+High for announcement; low for transaction-level inference.
 
 ## 10. Reproduction / verification
 
-Re-open SRC-CROSS-001 and SRC-CROSS-003. In the ECB presentation “Pontes in motion” dated 8 Dec 2026, compare the initial-launch timeline and the “First enhancements (mid-2027)” description of settlement finality in the Eurosystem DLT. Keep the presentation's future-tense roadmap wording.
+Re-open the listed source IDs and inspect the preserved capture identified by the evidence IDs. Confirm artifact path and SHA-256 in the Evidence Register and Raw Evidence Import Status. The 11 Workflow 1–2 raw capture directories were validated in the supplied transfer archive but are not present in this Git branch. The classification remains limited to the evidence originally inspected.
 
 ## 11. Banking implication
 
-When comparing tokenized asset systems, identify where the asset leg runs, where the cash leg settles, and which system currently provides legal/protocol finality. Do not attribute Pontes cash-money settlement or its future DLT-finality roadmap to Ethereum itself.
+Settlement asset and infrastructure are distinct from the asset ledger.
 
 ## 12. Related records
 
-- **Evidence:** CROSS-ECB-PONTES-001, CROSS-ECB-PONTES-ROADMAP-001
-- **Sources:** SRC-CROSS-001, SRC-CROSS-003
-- **Open questions:** Q-CROSS-PONTES-001, Q-W2-001
+- **Evidence:** CROSS-ECB-PONTES-001
+- **Sources:** SRC-CROSS-001
+- **Open questions:** Q-W2-001
 - **Master index:** [FINDINGS_LOG.md](../../FINDINGS_LOG.md)
 
 ---
 
-*This is a source-document finding, not independent verification of a Pontes transaction or delivery of a future enhancement.*
+*This per-finding record reorganizes the existing adjudication without changing its classification, confidence, scope, or evidentiary limits. It is not a new independent verification.*
