@@ -1,0 +1,26 @@
+{
+  "evidence_id": "ETH-NRWBANK-PONTES-001",
+  "project": "ethereum",
+  "title": "NRW.BANK and DZ BANK — Ethereum bond and Pontes settlement",
+  "claim_to_review": "Preserve the official NRW.BANK announcement of a bond issued on public Ethereum, purchased by DZ BANK, with payment through Pontes in central bank money and DvP using the DZ BANK Smart Bond Contract.",
+  "review_status": "PENDING REVIEW",
+  "capture_mode": "imported-file",
+  "command_argv": [
+    "import-file",
+    "/tmp/w2-source-audit/NRW_BANK_ETHEREUM.html"
+  ],
+  "source_urls": [
+    "https://www.nrwbank.de/de/info-und-service/presseinformationen/2026/261117_PI_EZB-Pontes.html"
+  ],
+  "started_at_utc": "2026-12-11T12:34:32Z",
+  "ended_at_utc": "2026-12-11T12:34:32Z",
+  "duration_seconds": 0,
+  "exit_code": 0,
+  "working_directory": "/workspaces/rayls-canton-ethereum-banks-research",
+  "stdout_file": "/workspaces/rayls-canton-ethereum-banks-research/evidence/raw-data/2026-12-11/ETH-NRWBANK-PONTES-001/stdout.txt",
+  "stderr_file": "/workspaces/rayls-canton-ethereum-banks-research/evidence/raw-data/2026-12-11/ETH-NRWBANK-PONTES-001/stderr.txt",
+  "stdout_sha256": "4adb6c9c2582aa278ee371658221327d14085b82020ca03746c27508cc035c99",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_bytes": 197430,
+  "stderr_bytes": 0
+}

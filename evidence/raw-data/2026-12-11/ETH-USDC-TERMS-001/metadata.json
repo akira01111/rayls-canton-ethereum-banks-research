@@ -1,0 +1,26 @@
+{
+  "evidence_id": "ETH-USDC-TERMS-001",
+  "project": "ethereum",
+  "title": "Circle USDC Terms — redemption rights",
+  "claim_to_review": "Preserve Circle USDC Terms updated October 15, 2026, distinguishing direct redemption rights of User Type A and User Type B.",
+  "review_status": "PENDING REVIEW",
+  "capture_mode": "imported-file",
+  "command_argv": [
+    "import-file",
+    "/tmp/set-w1-source-audit/CIRCLE_USDC_TERMS.html"
+  ],
+  "source_urls": [
+    "https://www.circle.com/legal/usdc-terms"
+  ],
+  "started_at_utc": "2026-12-11T12:19:58Z",
+  "ended_at_utc": "2026-12-11T12:19:58Z",
+  "duration_seconds": 0,
+  "exit_code": 0,
+  "working_directory": "/workspaces/rayls-canton-ethereum-banks-research",
+  "stdout_file": "/workspaces/rayls-canton-ethereum-banks-research/evidence/raw-data/2026-12-11/ETH-USDC-TERMS-001/stdout.txt",
+  "stderr_file": "/workspaces/rayls-canton-ethereum-banks-research/evidence/raw-data/2026-12-11/ETH-USDC-TERMS-001/stderr.txt",
+  "stdout_sha256": "8d4b0e9c26913728974c47098a29521d303f0966d72fa60e03a0883bdc12caab",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_bytes": 346769,
+  "stderr_bytes": 0
+}

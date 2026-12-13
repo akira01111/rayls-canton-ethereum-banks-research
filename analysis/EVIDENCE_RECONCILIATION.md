@@ -11,7 +11,7 @@
 - One additional Tokenomics Outcomes notice excerpt was reviewed during this repair on 12 December 2026.
 - The Evidence Register now indexes 18 records in total: 14 research-related records (including the Workflow 3 documentation-review note and the ECB Pontes roadmap note) plus two legacy RPC snapshots and two tooling smoke tests. The original crosswalk below covers the 12 Workflow 1–2 records; Workflow 3 is recorded separately below.
 - The four 9 Dec auxiliary evidence sets (two legacy RPC snapshots and two tooling smoke tests) have been imported into this branch. Their metadata parsed, all stdout/stderr SHA-256 values matched, and all four stderr files were empty.
-- The submitted Codespaces archive also contains eight Workflow 1–2 source captures and three SG evidence artifacts. Their hashes were recalculated from the extracted archive and matched their metadata/register values, but those eleven raw evidence sets are not included in this commit.
+- The reviewed 27-file import payload contains 10 complete Workflow 1–2 evidence directories and a partial ETH-JPMD-001 directory (metadata and empty stderr only). All original archive hashes were recalculated and matched; ETH-JPMD stdout remains held pending sensitivity classification.
 - A hash match verifies artifact integrity only, not the truth of the underlying institutional claim.
 
 ## Evidence-to-finding crosswalk
@@ -52,7 +52,7 @@ The 2 November SG press release reports a USD 10m collateral-acceptance transact
 
 ## Open reconciliation tasks
 
-- Import the eight Workflow 1–2 raw capture directories and three SG evidence artifacts from the reviewed Codespaces archive in a separately reviewed change; hashes were verified in the extracted transfer package but the files are not part of this commit.
+- Obtain source-owner or competent security-review classification for the two client-side key-like fields in ETH-JPMD-001/stdout.txt. Keep the original stdout out of Git until publication is confirmed safe.
 - The exact CantonNews URL has now been recovered and recorded in SRC-CAN-010. Preserve its secondary-source status.
 - Obtain a direct, durable copy of the 9 December Tokenomics outcome page or preserve its full message and metadata; the current record is an indexed-excerpt observation.
 - Determine whether July and November SG collateral disclosures refer to the same transaction; otherwise retain UNKNOWN.

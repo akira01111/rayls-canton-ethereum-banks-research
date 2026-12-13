@@ -1,0 +1,6 @@
+Source PDF preserved: evidence/raw-data/2026-12-11/CAN-DISH-ICMA-001/source.pdf
+Inspected locator: Annex IV, page 58
+SHA-256:
+657211ddcafd50e9032ac5272bdbdb1ceed465713f1975230ca64b6209e74909  evidence/raw-data/2026-12-11/CAN-DISH-ICMA-001/source.pdf
+File size:
+1783796

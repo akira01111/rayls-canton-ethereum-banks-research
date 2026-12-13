@@ -56,7 +56,7 @@ No finding classification was upgraded as a result of this review.
 
 ## Remaining blockers — not PR-ready yet
 
-1. The 11 Workflow 1–2 raw evidence directories remain in the transfer archive, not committed in this branch.
+1. A 27-file import payload has been prepared: 10 complete Workflow 1–2 directories are cleared by the focused pattern screen; ETH-JPMD stdout remains withheld pending sensitivity classification.
 2. ETH-JPMD stdout requires a sensitivity decision before any import.
 3. No independent on-chain banking-workflow transaction was established by this review.
 4. Q-CAN-SG-001 through Q-CAN-SG-003 remain open.

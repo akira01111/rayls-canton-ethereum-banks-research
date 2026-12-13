@@ -1,0 +1,26 @@
+{
+  "evidence_id": "CAN-DISH-PR-001",
+  "project": "canton",
+  "title": "Canton official announcement — DiSH Cash repo",
+  "claim_to_review": "Capture the official Canton announcement of completed repo transactions using DiSH Cash.",
+  "review_status": "PENDING REVIEW",
+  "capture_mode": "imported-file",
+  "command_argv": [
+    "import-file",
+    "/tmp/set-w1-source-audit/CANTON_DISH.html"
+  ],
+  "source_urls": [
+    "https://www.canton.network/canton-network-press-releases/cantons-industry-working-group-advances-cross-border-collateral-mobility-on-canton"
+  ],
+  "started_at_utc": "2026-12-11T12:14:10Z",
+  "ended_at_utc": "2026-12-11T12:14:10Z",
+  "duration_seconds": 0,
+  "exit_code": 0,
+  "working_directory": "/workspaces/rayls-canton-ethereum-banks-research",
+  "stdout_file": "/workspaces/rayls-canton-ethereum-banks-research/evidence/raw-data/2026-12-11/CAN-DISH-PR-001/stdout.txt",
+  "stderr_file": "/workspaces/rayls-canton-ethereum-banks-research/evidence/raw-data/2026-12-11/CAN-DISH-PR-001/stderr.txt",
+  "stdout_sha256": "8271f404a913ff4c3061c0c43ef84a03e4264aab6c9b98fa62e78241597c838e",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_bytes": 156564,
+  "stderr_bytes": 0
+}

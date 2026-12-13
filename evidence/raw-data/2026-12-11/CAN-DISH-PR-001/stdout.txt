@@ -1,0 +1,1537 @@
+<!DOCTYPE html><!-- Last Published: Thu Dec 10 2026 05:28:50 GMT+0000 (Coordinated Universal Time) --><html data-wf-domain="www.canton.network" data-wf-page="6aeb5571ce66654f47bb5bc3" data-wf-site="6ac62bfc6cb60783c84b1578" lang="en" data-wf-collection="6aeb5570ce66654f47bb5af5" data-wf-item-slug="cantons-industry-working-group-advances-cross-border-collateral-mobility-on-canton"><head><meta charset="utf-8"/><link href="https://cdn.prod.website-files.com" rel="preconnect" crossorigin="anonymous"/><title>Canton’s Industry Working Group Advances Cross-Border Collateral Mobility on Canton</title><meta content="Digital Asset, in collaboration with a consortium of leading financial institutions, today announced the completion of a fourth set of transactions on Canton." name="description"/><meta content="Canton’s Industry Working Group Advances Cross-Border Collateral Mobility on Canton" property="og:title"/><meta content="Digital Asset, in collaboration with a consortium of leading financial institutions, today announced the completion of a fourth set of transactions on Canton." property="og:description"/><meta content="https://cdn.prod.website-files.com/6ac8e3bb2a5ff3698b57b44e/6b100b9062ad6b892ca07a50_6aff1f372b834d8988929eb9_OG-Image-Global%2520(1).jpeg" property="og:image"/><meta content="Canton’s Industry Working Group Advances Cross-Border Collateral Mobility on Canton" name="twitter:title"/><meta content="Digital Asset, in collaboration with a consortium of leading financial institutions, today announced the completion of a fourth set of transactions on Canton." name="twitter:description"/><meta content="https://cdn.prod.website-files.com/6ac8e3bb2a5ff3698b57b44e/6b100b9062ad6b892ca07a50_6aff1f372b834d8988929eb9_OG-Image-Global%2520(1).jpeg" name="twitter:image"/><meta property="og:type" content="website"/><meta content="summary_large_image" name="twitter:card"/><meta content="width=device-width, initial-scale=1" name="viewport"/><link href="https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578/css/canton-network-new.shared.e3e88423a.min.css" rel="stylesheet" type="text/css" integrity="sha384-4+iEI6kYtWQkPKngg9CabJ8vvV4nFtGVwIRW2jZjwLCs8961gu7u1tq4Xyr1bjna" crossorigin="anonymous"/><link href="https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578/css/canton-network-new.6aeb5571ce66654f47bb5bc3.8b6177ea4.opt.min.css" rel="stylesheet" type="text/css" integrity="sha384-i2F36kcZQkp9ah441xkHJV3wFnIMb0Wm5O9XCc0miqTrXFcwRUchGsWBTQ6HysVJ" crossorigin="anonymous"/><script type="text/javascript">!function(o,c){var n=c.documentElement,t=" w-mod-";n.className+=t+"js",("ontouchstart"in o||o.DocumentTouch&&c instanceof DocumentTouch)&&(n.className+=t+"touch")}(window,document);</script><link href="https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578/6ac658caff437c4a4a97e293_Canton-Favicon.png" rel="icon" type="image/png" sizes="32x32" media="(prefers-color-scheme: light)"/><link href="https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578/6ac658caff437c4a4a97e293_Canton-Favicon.png" rel="icon" type="image/png" sizes="32x32" media="(prefers-color-scheme: dark)"/><link href="https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578/6ac658cb655c1d91850d4674_Canton-Favicon.png" rel="icon" type="image/png" sizes="48x48"/><link href="https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578/6ac658cac69daca2f0c96f82_Canton-Favicon.png" rel="apple-touch-icon" sizes="180x180"/><link href="https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578/6ac658cac6c0a789b5d38127_Canton-Favicon.png" rel="icon" type="image/png" sizes="192x192"/><link href="https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578/6ac658ca04fa132ed33b1531_Canton-Favicon.png" rel="icon" type="image/png" sizes="512x512"/><link href="https://www.canton.network/canton-network-press-releases/cantons-industry-working-group-advances-cross-border-collateral-mobility-on-canton" rel="canonical"/><!-- Osano -->
+<script src="https://cmp.osano.com/16A4BWTQ2aBjp3tNZ/ebe87c3b-495f-4dc6-9cd4-9b309b9b6864/osano.js"></script>
+
+<!-- Google Tag Manager-->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NKW98VKN"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+
+<!-- ===== Site scripts (moved here from the Global Styles component, which now holds only CSS) ===== -->
+<!-- Canton FX: shared helpers + the site's shared reveal timing (in the site head, so it exists before anything on the page uses it).
+     soft ease, word splitting, grey → colour word sweep, eyebrow opening, and fx.reveal(): every one-shot reveal starts on the
+     same line, uses the same durations and goes through one queue, so reveals play one after another instead of all at once. -->
+<script>
+window.cantonFx = window.cantonFx || (() => {
+  let ease, pending = [], nextAt = 0;
+  const SWEEP = ["color", "backgroundImage", "backgroundSize", "backgroundPosition", "webkitBackgroundClip", "backgroundClip", "padding", "margin"];
+
+  // ---- Shared reveal timing: every one-shot reveal on the site reads these ----
+  const START = "top 80%";               // a reveal starts when its trigger's top passes this point of the screen
+  const T     = { s: 0.7, m: 1.2, l: 1.4 }; // durations: s = buttons, m = text, eyebrows, images, fades, l = lines + dividers
+  const GAP   = 0.15;                    // reveals that start close together play this many seconds apart (step by step)
+
+  // plays the reveals that started in the same frame top to bottom, each GAP after the one before
+  const flush = () => {
+    pending.sort((a, b) => a.top - b.top).forEach(({ run }) => {
+      const now = gsap.ticker.time, at = Math.max(now, nextAt);
+      nextAt = at + GAP;
+      if (at > now) gsap.delayedCall(at - now, run); else run();
+    });
+    pending = [];
+  };
+
+  const fx = {
+    START, T, GAP,
+    CASCADE: 0.08, // offset between the parts inside one reveal (eyebrow → title → paragraph → buttons)
+    // GSAP + ScrollTrigger + CustomEase present and motion allowed (also registers the plugins)
+    ready() {
+      if (!window.gsap || !window.ScrollTrigger || !window.CustomEase || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return false;
+      gsap.registerPlugin(ScrollTrigger, CustomEase);
+      return true;
+    },
+    // the site's soft curve (hero intro + every reveal)
+    ease: () => ease || (ease = CustomEase.create("cantonSoft", "0.45, 0, 0.2, 1")),
+    // one-shot reveal: plays `anim` (a paused timeline or tween) once, when `trigger` passes START, through the queue.
+    // Never replays on scrolling back up. Page opened lower down: anything already above the screen is shown finished.
+    reveal(trigger, anim) {
+      ScrollTrigger.create({
+        trigger, start: START, once: true,
+        onEnter: () => {
+          const r = trigger.getBoundingClientRect();
+          if (r.bottom < 0) return anim.progress(1);
+          if (!pending.length) requestAnimationFrame(flush);
+          pending.push({ top: r.top, run: () => anim.play() });
+        },
+      });
+    },
+    // wraps every word in an inline-block span (keeps existing spans like the lime one, and the spaces); returns the spans
+    splitWords(el) {
+      const out = [];
+      const walk = (node) => [...node.childNodes].forEach((n) => {
+        if (n.nodeType === 1 && n.tagName !== "BR") return walk(n);
+        if (n.nodeType !== 3) return;
+        const frag = document.createDocumentFragment();
+        n.textContent.split(/(\s+)/).forEach((part) => {
+          if (!part) return;
+          if (/^\s+$/.test(part)) return frag.appendChild(document.createTextNode(part));
+          const s = document.createElement("span");
+          s.style.display = "inline-block";
+          s.textContent = part;
+          out.push(frag.appendChild(s));
+        });
+        n.replaceWith(frag);
+      });
+      walk(el);
+      return out;
+    },
+    // word sweep start: the word's own colour waits on the left of a gradient, grey shows (animate with sweepTo)
+    sweepStart(word) {
+      const color = getComputedStyle(word).color;
+      Object.assign(word.style, {
+        color: "transparent",
+        backgroundImage: `linear-gradient(90deg, ${color} 46%, var(--light-greys--light-grey-alpha-40) 54%)`,
+        backgroundSize: "220% 100%", backgroundPosition: "100% 0%",
+        webkitBackgroundClip: "text", backgroundClip: "text",
+        padding: "0.15em 0.1em", margin: "-0.15em -0.1em", // room for glyph overhang, no layout change
+      });
+    },
+    sweepTo: (duration) => ({ backgroundPosition: "0% 0%", duration, ease: "power1.inOut" }),
+    sweepClear: (word) => SWEEP.forEach((p) => (word.style[p] = "")),
+    // eyebrow text clipped to 0 width: align "center" opens from the middle, "flex-start" from the left.
+    // returns the full-width function to animate width to (measured when the reveal starts, fonts loaded by then)
+    eyebrow(el, align) {
+      gsap.set(el, { display: "flex", justifyContent: align, whiteSpace: "nowrap", overflow: "hidden", flexShrink: 0, width: 0 });
+      return () => { el.style.width = ""; const w = el.offsetWidth; el.style.width = "0px"; return w; };
+    },
+  };
+  return fx;
+})();
+</script>
+
+<!-- Page transitions (every page; Home keeps its own hero intro). About 2s from the click to the end:
+     1. Leaving: a click on a link to another page of the site fades the page content out while the nav's 1px grey line
+        wipes away left to right; then the browser navigates (the nav itself never moves).
+     2. Arriving (every page but Home): after a short empty moment the first section fades in and rises (text box + image /
+        video together, no scale, no blur), every eyebrow in it opens left to right (one after another: e.g. Table of
+        contents, Share article, Featured, Subscribe), the heading turns from grey to its own colours word by word, the
+        paragraph and buttons un-blur. Article text in a rich text block (Privacy Policy, Insights, Case Studies) is never
+        part of it: only the page title / eyebrows around it, the article just rises in with the section.
+     3. The nav line draws back in left to right after a short pause, finishing with the intro.
+     The browser's own View Transition (Chrome, Edge, Safari 18.2+) swaps the pages with the nav held in place; other browsers
+     load normally and still get 1-3. Same-site links are prefetched on hover / touch so the empty moment stays short. -->
+<style>
+  @media (prefers-reduced-motion: no-preference) {
+    @view-transition { navigation: auto; }
+  }
+  /* the nav is captured separately = stays in place. Only DURING a swap (html.canton-vt): a view-transition-name switches off
+     backdrop-filter inside the element, so a permanent one would stop the nav CTA's (Secondary) glass blur */
+  html.canton-vt .navbar { view-transition-name: canton-nav; }
+  /* the old page has already faded itself out (1.), the new one fades itself in (2.): the swap is instant */
+  ::view-transition-old(root), ::view-transition-new(root) { animation: none; }
+
+  /* arriving: start state before the first paint (html.pg-intro / pg-line, set below; the intro script takes over).
+     Nothing inside a rich text block (.w-richtext) gets a start state: article headings + paragraphs stay as they are */
+  html.pg-intro .main-wrapper > :first-child { opacity: 0; transform: translateY(24px); }
+  html.pg-intro .main-wrapper > :first-child .text-eyebrow-centered { width: 0; overflow: hidden; white-space: nowrap; }
+  html.pg-intro .main-wrapper > :first-child :is(h1, h2):not(.w-richtext *),
+  html.pg-intro .main-wrapper > :first-child :is(h1, h2):not(.w-richtext *) * { color: var(--light-greys--light-grey-alpha-40) !important; }
+  html.pg-intro .main-wrapper > :first-child :is(p, .button-group):not(.w-richtext *) { filter: blur(0.25rem); }
+  html.pg-line .nav-dropdown_ribbon_bg { clip-path: inset(0% 100% 0% 0%); }
+
+  /* Nav background: transparent by default (top of the page + while collapsed); the nav script adds .is-solid
+     when the Dark background should show (scrolled down with the nav expanded, or a menu open) */
+  .navbar { transition: background-color 0.6s cubic-bezier(0.75, 0, 0.25, 1); }
+  .navbar:not(.is-solid) { background-color: transparent; }
+  @media (prefers-reduced-motion: reduce) { .navbar { transition: none; } }
+</style>
+<script type="speculationrules">
+{ "prefetch": [{ "where": { "and": [{ "href_matches": "/*" }, { "not": { "selector_matches": "[target=_blank], [download]" } }] }, "eagerness": "moderate" }] }
+</script>
+<script>
+(function () {
+  var root = document.documentElement, done;
+  var motion = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // arriving: hide the first section + the nav line before the first paint (not on Home: its own hero intro)
+  if (motion && location.pathname !== "/") {
+    root.classList.add("pg-intro", "pg-line");
+    setTimeout(function () { root.classList.remove("pg-intro", "pg-line"); }, 5000); // safety net if the intro never runs
+  }
+  // the nav's view-transition-name is only on while a swap runs (see the CSS above)
+  var navVT = function (on) { root.classList.toggle("canton-vt", on); };
+  window.addEventListener("pageswap", function (e) { if (e.viewTransition) navVT(true); });
+  window.addEventListener("pageshow", function (e) { if (e.persisted) navVT(false); });
+  // resolves when the new page is on screen: page intros wait for it
+  window.cantonPageReady = new Promise(function (r) { done = r; });
+  if (!("onpagereveal" in window)) { done(); return; }
+  window.addEventListener("pagereveal", function (e) {
+    var vt = e.viewTransition;
+    done();
+    if (!vt) return;
+    navVT(true);
+    vt.finished.then(function () { navVT(false); }, function () { navVT(false); }); // swap over: the nav CTA blurs again
+  }, { once: true });
+})();
+</script>
+<script>
+window.Webflow = window.Webflow || [];
+window.Webflow.push(async () => {
+  const root = document.documentElement, fx = window.cantonFx;
+  const done = () => root.classList.remove("pg-intro", "pg-line");
+
+  // title highlight (Main Hero "Highlight" prop = data-highlight on the h1): those words get wrapped in <em> = lime. Always.
+  document.querySelectorAll("[data-highlight]").forEach((h) => {
+    const hl = (h.getAttribute("data-highlight") || "").trim();
+    if (!hl || h.querySelector("em")) return;
+    const text = h.textContent, at = text.indexOf(hl);
+    if (at < 0) return;
+    const em = document.createElement("em");
+    em.textContent = hl;
+    h.textContent = "";
+    h.append(text.slice(0, at), em, text.slice(at + hl.length));
+  });
+  if (!fx || !fx.ready()) return done();
+  const ease = fx.ease();
+
+  // ---- Settings you can tweak ----
+  const T_OUT     = 0.4;    // 1. old page fades out + nav line wipes away
+  const T_RISE    = 0.8;    // 2. first section fades in + rises...
+  const RISE_Y    = 24;     //    ...from this many px below
+  const REST_AT   = 0.4;    // 2. eyebrow / heading / paragraph start this far into the rise (share of T_RISE)
+  // eyebrow, heading colours and paragraph / button un-blur: 15% slower than first built (x1.15)
+  const T_REST    = 1.265;  // 2. eyebrows open; the heading's words all finish within this too
+  const T_WORD    = 0.575;  //    one heading word: grey -> its colour
+  const WORD_STEP = 0.092;  //    the next word starts this much later (squeezed for long headings)
+  const T_BLUR    = 1.035;  //    paragraph + buttons un-blur
+  const CASCADE   = 0.0575; //    eyebrow -> heading -> paragraph / buttons; also the step between one eyebrow and the next
+  const LINE_WAIT = 0.15;   // 3. short pause before the nav line draws back in (it ends with the intro)
+  const BLUR      = "0.25rem";
+  const LINE_FULL = "inset(0% 0% 0% 0%)", LINE_GONE = "inset(0% 0% 0% 100%)", LINE_START = "inset(0% 100% 0% 0%)";
+  const navLines = () => [...document.querySelectorAll(".nav-dropdown_ribbon_bg")];
+  const pageContent = () => [...document.querySelectorAll(".main-wrapper, .footer")];
+
+  // ---- 1. Leaving: content fades out, the nav line wipes away left to right, then the browser navigates ----
+  let leaving = false;
+  document.addEventListener("click", (e) => {
+    if (leaving || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const a = e.target.closest("a[href]");
+    if (!a || (a.target && a.target !== "_self") || a.hasAttribute("download")) return;
+    const url = new URL(a.href, location.href);
+    if (url.origin !== location.origin || !/^https?:$/.test(url.protocol)) return;
+    // same page (#anchors, and ?…_page= / filter links that only change the query: Finsweet's list pagination handles
+    // those on the page; fading out + reloading here sent the visitor back to the top)
+    if (url.pathname === location.pathname) return;
+    e.preventDefault();
+    leaving = true;
+    gsap.timeline({ onComplete: () => location.assign(url.href) })
+      .to(pageContent(), { opacity: 0, duration: T_OUT, ease: "power2.in" }, 0)
+      .fromTo(navLines(), { clipPath: LINE_FULL }, { clipPath: LINE_GONE, duration: T_OUT, ease }, 0);
+  });
+  // back / forward cache brings the faded page back: show it again
+  window.addEventListener("pageshow", (e) => {
+    if (!e.persisted) return;
+    leaving = false;
+    gsap.set([...pageContent(), ...navLines()], { clearProps: "opacity,clipPath" });
+  });
+
+  // ---- 2 + 3. Arriving (not Home, not with reduced motion: no pg-intro) ----
+  if (!root.classList.contains("pg-intro")) return done();
+  const hero = document.querySelector(".main-wrapper > *");
+  if (!hero) return done();
+  const outsideRT = (el) => !el.closest(".w-richtext"); // article text (rich text) is never animated
+  // every eyebrow of the first section that shows at this screen size (e.g. Table of contents + Share article on articles,
+  // Featured + Subscribe on Insights / News), in page order
+  const eyebrows = [...hero.querySelectorAll(".text-eyebrow-centered")].filter((el) => outsideRT(el) && el.getClientRects().length);
+  const title   = [...hero.querySelectorAll("h1")].find(outsideRT) || [...hero.querySelectorAll("h2")].find(outsideRT);
+  const para    = [...hero.querySelectorAll("p")].find((p) => outsideRT(p) && (!title || !title.contains(p)));
+  const buttons = [...hero.querySelectorAll(".button-group, [class*='hero_button']")].find(outsideRT);
+  const blurred = [para, buttons].filter(Boolean);
+  const lines   = navLines();
+
+  // same start state as the CSS, now inline, so the classes can go
+  gsap.set(hero, { opacity: 0, y: RISE_Y });
+  gsap.set(blurred, { filter: `blur(${BLUR})` });
+  gsap.set(lines, { clipPath: LINE_START });
+  const eyebrowWs = eyebrows.map((el) => fx.eyebrow(el, "flex-start"));
+  const words = title ? fx.splitWords(title) : [];
+  done(); // headings get their real colours back (no paint in between)...
+  const colors = words.map((w) => getComputedStyle(w).color); // ...each word's own colour (white, or lime in the highlight)...
+  const grey = getComputedStyle(root).getPropertyValue("--light-greys--light-grey-alpha-40").trim() || "rgba(255, 255, 252, 0.4)";
+  gsap.set(words, { color: grey }); // ...then the words show grey again
+
+  // A script that rebuilds part of the section after this point (e.g. Finsweet's table of contents re-creating its list on
+  // pages whose article has headings) swaps an eyebrow for a copy that is still at width 0: those copies get opened too.
+  // Checked when the eyebrows start, when the intro ends, and once more 1.5s later.
+  const started = new Set(eyebrows);
+  const openCopies = () => [...hero.querySelectorAll(".text-eyebrow-centered")]
+    .filter((el) => !started.has(el) && el.style.width === "0px")
+    .forEach((el, i) => {
+      started.add(el);
+      gsap.to(el, { width: fx.eyebrow(el, "flex-start"), duration: T_REST, ease, delay: CASCADE * i,
+        onComplete: () => gsap.set(el, { clearProps: "width" }) });
+    });
+
+  // wait until the new page is on screen (never longer than 3s)
+  await Promise.race([window.cantonPageReady || Promise.resolve(), new Promise((r) => setTimeout(r, 3000))]);
+
+  const at = (n) => "rest+=" + CASCADE * n;
+  const step = words.length > 1 ? Math.min(WORD_STEP, Math.max(0, T_REST - T_WORD) / (words.length - 1)) : 0;
+  const tl = gsap.timeline({ defaults: { duration: T_REST, ease }, onComplete: finish })
+    .to(hero, { opacity: 1, y: 0, duration: T_RISE }, 0)
+    .addLabel("rest", T_RISE * REST_AT);
+  eyebrows.forEach((el, i) => tl.to(el, { width: eyebrowWs[i] }, at(i)));
+  tl.call(openCopies, null, "rest");
+  if (words.length) tl.to(words, { color: (i) => colors[i], duration: T_WORD, ease: "power1.inOut", stagger: step }, at(1));
+  if (blurred.length) tl.to(blurred, { filter: "blur(0rem)", duration: T_BLUR }, at(2));
+  if (lines.length) tl.to(lines, { clipPath: LINE_FULL, duration: Math.max(0.3, tl.duration() - LINE_WAIT) }, LINE_WAIT);
+
+  function finish() {
+    gsap.set(words, { clearProps: "color" });
+    gsap.set([hero, ...blurred], { clearProps: "opacity,transform,filter" });
+    gsap.set(eyebrows, { clearProps: "width" });
+    gsap.set(lines, { clearProps: "clipPath" });
+    openCopies();
+    setTimeout(openCopies, 1500);
+  }
+});
+</script>
+<!-- Site-wide scroll animations, all in one place (runs once per page, for whatever is on the page).
+     One-shot reveals (play through once, through the shared queue): line spacers, Centered + Stretch headlines, infrastructure
+     stats, CTA eyebrow, image + lozenge scale-in, and a small slide-up + fade for blocks that have no reveal of their own.
+     Scroll-linked (locked to the scroll, Lenis does the smoothing): letter-by-letter scroll text, CTA title, footer image.
+     The old per-component / per-page reveal embeds check the "...Ready" flags below and stand down. -->
+<script>
+window.Webflow = window.Webflow || [];
+window.Webflow.push(() => {
+  const fx = window.cantonFx;
+  if (window.cantonRevealsReady || !fx.ready()) return; // runs once per page
+  Object.assign(window, { cantonRevealsReady: true, scaleRevealReady: true, lineSpacerReady: true, centeredRevealReady: true, stretchRevealReady: true, infraRevealReady: true, ctaRevealReady: true });
+
+  // ---- Settings you can tweak ----
+  const FADE       = ".case-studies_wrapper, .insights_wrapper, [data-reveal]"; // blocks that get the slide-up + fade (data-reveal="off" opts out)
+  const FADE_Y     = "1.5rem"; // ...rising from this far below
+  const SCALE_FROM = 0.4;      // image + lozenge scale-in starting size
+  const NO_SCALE   = ".home-infrastructure_img_wrapper"; // never scale in: these (and anything inside them) always show at full size
+  const ease = fx.ease(), T = fx.T, C = fx.CASCADE;
+  const all = (sel, root = document) => [...root.querySelectorAll(sel)];
+  const clear = (els, props) => gsap.set(els.filter(Boolean), { clearProps: props });
+
+  // ---- Line spacers: top line grows from the centre, the stem grows down ----
+  all(".line-spacer").forEach((spacer) => {
+    const top = spacer.querySelector(".line-spacer-top"), stem = spacer.querySelector(".line-spacer-middle");
+    if (!top && !stem) return;
+    if (top) gsap.set(top, { scaleX: 0.22, transformOrigin: "50% 0%" });
+    if (stem) gsap.set(stem, { height: "35%" });
+    const tl = gsap.timeline({ paused: true, defaults: { ease, duration: T.l }, onComplete: () => clear([stem], "height") });
+    if (top) tl.to(top, { scaleX: 1 }, 0);
+    if (stem) tl.to(stem, { height: "100%" }, 0);
+    fx.reveal(spacer, tl);
+  });
+
+  // ---- Headlines (Centered + Stretch): eyebrow opens, divider grows, title sweeps to colour word by word, then the paragraph
+  //      sweeps to colour as ONE block (a single wipe across the whole text, not word by word), buttons rise ----
+  const headline = (block, o) => {
+    const eyebrow = block.querySelector(".text-eyebrow-centered");
+    const title = block.querySelector(o.title), para = block.querySelector(o.para);
+    const divider = o.divider && block.querySelector(o.divider);
+    const buttons = all(o.buttons, block);
+    const titleW = title ? fx.splitWords(title) : [];
+    const eyebrowW = eyebrow && fx.eyebrow(eyebrow, o.align);
+    titleW.forEach(fx.sweepStart);
+    if (para) fx.sweepStart(para); // the whole paragraph, not its words
+    gsap.set(buttons, { y: "1rem", autoAlpha: 0 });
+    if (divider) gsap.set(divider, { scaleX: 0, transformOrigin: "0% 50%" });
+    const tl = gsap.timeline({ paused: true, defaults: { ease }, onComplete: () => {
+      [...titleW, para].filter(Boolean).forEach(fx.sweepClear);
+      clear([eyebrow], "width");
+      clear([divider, ...buttons], "transform,opacity,visibility");
+    } });
+    if (eyebrow) tl.to(eyebrow, { width: eyebrowW, duration: T.m }, 0);
+    if (divider) tl.to(divider, { scaleX: 1, duration: T.l }, 0);
+    if (titleW.length) tl.to(titleW, fx.sweepTo(T.m), C);
+    if (para) tl.to(para, fx.sweepTo(T.m), C * 2);
+    if (buttons.length) tl.to(buttons, { y: 0, autoAlpha: 1, duration: T.s }, C * 3);
+    fx.reveal(o.trigger || block, tl);
+  };
+  // a Centered Headline starts with the line spacer right above it, so the line leads into the headline
+  const spacerAbove = (block) => all(".line-spacer", block.closest("section, [class*='section']") || document.body)
+    .filter((s) => s.compareDocumentPosition(block) & Node.DOCUMENT_POSITION_FOLLOWING).pop();
+  all(".centered-headline").forEach((block) => headline(block, {
+    align: "center", title: "h1, h2, h3, h4, h5, h6", para: ".centered-paragraph_wrapper p", buttons: ".button-group > *", trigger: spacerAbove(block),
+  }));
+  all(".stretch-headline").forEach((block) => headline(block, {
+    align: "flex-start", divider: ".stretch-headline_divider", title: ".stretch-headline_title :is(h1, h2, h3, h4)",
+    para: ".stretch-headline_content p", buttons: ".stretch-headline_content .button-group > *",
+  }));
+
+  // ---- Infrastructure stats: eyebrow opens, stat rows uncover 70% → 100%, each number rises from behind a curtain ----
+  all(".home-infrastructure_section").forEach((section) => {
+    const tl = gsap.timeline({ paused: true, defaults: { ease } });
+    all(".home-infrastructure_content_top .text-eyebrow-centered", section).forEach((eyebrow) => {
+      const w = fx.eyebrow(eyebrow, "flex-start");
+      tl.to(eyebrow, { width: w, duration: T.m, onComplete: () => clear([eyebrow], "width") }, 0);
+    });
+    const props = all(".home-infrastructure_prop", section);
+    const firsts = props.map((p) => p.querySelector(".home-infrastructure_text > :first-child")).filter(Boolean);
+    if (props.length) {
+      gsap.set(props, { clipPath: "inset(0% 30% 0% 0%)" });
+      gsap.set(firsts, { yPercent: 100, clipPath: "inset(0% 0% 100% 0%)" });
+      tl.to(props, { clipPath: "inset(0% 0% 0% 0%)", duration: T.m }, C)
+        .to(firsts, { yPercent: 0, clipPath: "inset(0% 0% 0% 0%)", duration: T.m }, C)
+        .add(() => clear([...props, ...firsts], "transform,clipPath"));
+    }
+    fx.reveal(section.querySelector(".home-infrastructure_bot") || section, tl);
+  });
+
+  // ---- CTA content: the eyebrow opens left to right ----
+  all(".cta-section_content").forEach((content) => {
+    const eyebrow = content.querySelector(".text-eyebrow-centered");
+    if (!eyebrow) return;
+    const w = fx.eyebrow(eyebrow, "flex-start");
+    fx.reveal(content, gsap.to(eyebrow, { width: w, duration: T.m, ease, paused: true, onComplete: () => clear([eyebrow], "width") }));
+  });
+
+  // ---- Image + lozenge frame scale-in: every image next to a lozenge-frame (not case-study cards), plus [data-scale-reveal].
+  //      If an ancestor has data-reveal-trigger, it starts with that element (right after the section's other reveals).
+  //      Anything matching NO_SCALE (or inside it) is left out ----
+  const wrappers = new Set(all("[data-scale-reveal]:not([data-scale-reveal='off'])"));
+  all(".lozenge-frame:not(.card)").forEach((frame) => {
+    const wrap = frame.parentElement;
+    if (wrap && wrap.querySelector(":scope > img") && wrap.getAttribute("data-scale-reveal") !== "off") wrappers.add(wrap);
+  });
+  wrappers.forEach((wrap) => {
+    if (wrap.closest(NO_SCALE)) return;
+    gsap.set(wrap, { scale: SCALE_FROM });
+    fx.reveal(wrap.closest("[data-reveal-trigger]") || wrap,
+      gsap.to(wrap, { scale: 1, duration: T.m, ease: "power3.out", paused: true, onComplete: () => clear([wrap], "transform") })); // power3.out: arrives quickly, settles softly
+  });
+
+  // ---- Slide-up + fade for blocks with no reveal of their own ----
+  all(FADE).forEach((el) => {
+    if (el.getAttribute("data-reveal") === "off") return;
+    gsap.set(el, { y: FADE_Y, autoAlpha: 0 });
+    fx.reveal(el, gsap.to(el, { y: 0, autoAlpha: 1, duration: T.m, ease, paused: true, onComplete: () => clear([el], "transform,opacity,visibility") }));
+  });
+
+  // ---- Scroll text: letters light up from Light Grey Alpha 8 to Light, tied to scroll depth (.home-infrastructure_title, [data-scroll-text]) ----
+  const rootStyle  = getComputedStyle(document.documentElement);
+  const COLOR_FROM = rootStyle.getPropertyValue("--light-greys--light-grey-alpha-8").trim() || "rgba(255, 255, 252, 0.08)";
+  const COLOR_TO   = rootStyle.getPropertyValue("--primary--light").trim() || "#fffffc";
+  all(".home-infrastructure_title, [data-scroll-text]").forEach((title) => {
+    if (title.dataset.scrollTextReady) return;
+    title.dataset.scrollTextReady = "true";
+    title.setAttribute("aria-label", title.innerText.replace(/\s+/g, " ").trim()); // screen readers read the sentence, not the letters
+    const letters = [];
+    const walker = document.createTreeWalker(title, NodeFilter.SHOW_TEXT), nodes = [];
+    while (walker.nextNode()) if (walker.currentNode.nodeValue.trim()) nodes.push(walker.currentNode);
+    nodes.forEach((node) => {
+      const frag = document.createDocumentFragment();
+      node.nodeValue.split(/(\s+)/).forEach((part) => {
+        if (!part) return;
+        if (/^\s+$/.test(part)) return frag.appendChild(document.createTextNode(" "));
+        const word = document.createElement("span"); // words kept together so lines never break mid-word
+        word.setAttribute("aria-hidden", "true");
+        word.style.display = "inline-block"; word.style.whiteSpace = "nowrap";
+        [...part].forEach((ch) => { const l = document.createElement("span"); l.textContent = ch; word.appendChild(l); letters.push(l); });
+        frag.appendChild(word);
+      });
+      node.parentNode.replaceChild(frag, node);
+    });
+    gsap.timeline({ scrollTrigger: { trigger: title, start: "top 85%", end: "bottom 45%", scrub: true } })
+      .fromTo(title.querySelectorAll("img, svg"), { opacity: 0.08 }, { opacity: 1, duration: 0.2, ease: "none" }, 0)
+      .fromTo(letters, { color: COLOR_FROM }, { color: COLOR_TO, duration: 0.3, ease: "none", stagger: 0.05 }, 0);
+  });
+
+  // ---- CTA title: the three centred lines slide into a staggered layout, words sweep to colour, divider grows from the middle ----
+  const SHIFT = { ".cta-text_top": 0, ".cta-text_middle": -0.115, ".cta-text_bottom": 0.11 }; // end offset per line, share of the title width (- left, + right)
+  const CTA_MOBILE = window.matchMedia("(max-width: 767px)");
+  all(".cta-section_title").forEach((title) => {
+    const lines = Object.keys(SHIFT).map((sel) => ({ el: title.querySelector(sel), share: SHIFT[sel] })).filter((l) => l.el && l.share);
+    const divider = title.querySelector(".cta-section_divider");
+    const words = fx.splitWords(title);
+    words.forEach(fx.sweepStart);
+    // data-cta-edge="mobile" on the title (Developers page): at 767px and below, the line that moves left ends exactly at the title's left edge
+    const edge = title.getAttribute("data-cta-edge") === "mobile";
+    const xFor = (l) => () => {
+      const room = Math.max(0, (title.clientWidth - l.el.offsetWidth) / 2); // gap between the centred line and the title's edge
+      if (edge && CTA_MOBILE.matches && l.share < 0) return -room;
+      return gsap.utils.clamp(-room, room, l.share * title.clientWidth);
+    };
+    const tl = gsap.timeline({ defaults: { ease }, scrollTrigger: { trigger: title, start: "top 70%", end: "top 15%", scrub: true, invalidateOnRefresh: true } });
+    lines.forEach((l) => tl.fromTo(l.el, { x: 0 }, { x: xFor(l), duration: 1 }, 0));
+    tl.to(words, fx.sweepTo(0.6), 0.05);
+    if (divider) tl.fromTo(divider, { scaleX: 0, transformOrigin: "50% 50%" }, { scaleX: 1, duration: 1 }, 0);
+  });
+
+  // ---- Footer: while the curtain slides up, the image underneath settles from slightly zoomed in ----
+  all(".footer").forEach((footer) => {
+    const ribbon = footer.querySelector(".footer-ribbon"), bot = footer.querySelector(".footer-bot");
+    const img = bot && bot.querySelector(".footer-image");
+    if (!ribbon || !img) return;
+    gsap.set(bot, { overflow: "hidden" });
+    gsap.fromTo(img, { scale: 1.08, transformOrigin: "50% 100%" }, {
+      scale: 1, ease: "none",
+      scrollTrigger: { trigger: ribbon, start: "bottom bottom", end: () => "+=" + bot.offsetHeight, scrub: true, invalidateOnRefresh: true },
+    });
+  });
+});
+</script>
+<!-- ===== end of site scripts (moved from Global Styles) ===== -->
+
+<!-- Side lines (from 1904px = Max Width + Site Margin on each side): once the content stops widening, every content section
+     draws its own 1px Light Grey Alpha 8 line on each side, one Site Margin outside the container (8px in from the window
+     edges at 1920px). Pure CSS on each section, so the lines move with it (sticky, pinned, overlapping) and never change the
+     page's size or scroll length.
+     - Which sections: the direct children of .main-wrapper and .home-cover, plus the footer's top half.
+     - No lines (full-width backgrounds): the heroes, image-background sections, the footer's ribbon + video, and the
+       .home-cover wrapper itself (its own children draw them).
+     - Over or under: lines sit over a section's content by default; in UNDER sections (logo marquee, Home 3D C) the
+       section's content passes over them.
+     - Never behind the navbar while it is shown: the line colour is fixed to the window and see-through across the navbar's
+       height (--sl-top). When the nav collapses on scroll (only the Canton circle left) the lines run to the top of the window;
+       when it expands again they stop under it, easing along with the nav. -->
+<style>
+  /* --sl-top: how far down the lines start (the shown navbar's height, 0 while it is collapsed); registered so it can ease */
+  @property --sl-top { syntax: "<length>"; inherits: true; initial-value: 0px; }
+  html { transition: --sl-top 0.6s cubic-bezier(0.75, 0, 0.25, 1); }
+  @media (min-width: 119rem) { /* 119rem = Max Width 116rem + Site Margin 1.5rem on each side (1904px) */
+    .main-wrapper > :not(.home-cover, .scroll-hero_section, .main-hero_section, .contact-hero_section, .section-image-bg),
+    .home-cover > *,
+    .footer-top { position: relative; }
+
+    :is(.main-wrapper > :not(.home-cover, .scroll-hero_section, .main-hero_section, .contact-hero_section, .section-image-bg), .home-cover > *, .footer-top)::before,
+    :is(.main-wrapper > :not(.home-cover, .scroll-hero_section, .main-hero_section, .contact-hero_section, .section-image-bg), .home-cover > *, .footer-top)::after {
+      content: ""; display: block; position: absolute; top: 0; bottom: 0; width: 1px; z-index: 1; pointer-events: none;
+      background: linear-gradient(to bottom, transparent var(--sl-top, 0px), var(--light-greys--light-grey-alpha-8, rgba(255, 255, 252, 0.08)) var(--sl-top, 0px)) fixed;
+    }
+    :is(.main-wrapper > :not(.home-cover, .scroll-hero_section, .main-hero_section, .contact-hero_section, .section-image-bg), .home-cover > *, .footer-top)::before {
+      left: calc(50% - var(--global--max-width) / 2 - var(--global--site-margin));
+    }
+    :is(.main-wrapper > :not(.home-cover, .scroll-hero_section, .main-hero_section, .contact-hero_section, .section-image-bg), .home-cover > *, .footer-top)::after {
+      right: calc(50% - var(--global--max-width) / 2 - var(--global--site-margin));
+    }
+
+    /* UNDER: the section's own content passes over its lines (logo marquee; Home: the 3D C) */
+    :is(.main-wrapper, .home-cover) > :is(.marquee_section, .w-embed:has(> .c3d-track)) { isolation: isolate; }
+    :is(.main-wrapper, .home-cover) > :is(.marquee_section, .w-embed:has(> .c3d-track))::before,
+    :is(.main-wrapper, .home-cover) > :is(.marquee_section, .w-embed:has(> .c3d-track))::after { z-index: -1; }
+    /* Home: the C's track starts under the hero (pulled up 22vh - 50px); its lines start where the hero ends */
+    .main-wrapper > .w-embed:has(> .c3d-track)::before,
+    .main-wrapper > .w-embed:has(> .c3d-track)::after { top: calc(22vh - 50px); }
+  }
+</style>
+<script>
+  // where the lines start: under the navbar while it is shown, at the very top while it is collapsed. The nav script marks
+  // the collapsed bar with pointer-events: none (only the Canton circle stays clickable), so that is what is watched here.
+  (function () {
+    var root = document.documentElement;
+    function setTop() {
+      var nav = document.querySelector(".navbar");
+      var shown = nav && nav.style.pointerEvents !== "none";
+      root.style.setProperty("--sl-top", (shown ? nav.offsetHeight : 0) + "px");
+    }
+    function start() {
+      setTop();
+      var nav = document.querySelector(".navbar");
+      if (nav) new MutationObserver(setTop).observe(nav, { attributes: true, attributeFilter: ["style"] });
+    }
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
+    window.addEventListener("resize", setTop);
+  })();
+</script>
+<!-- Finsweet Attributes (v2 loads only the solutions named on this tag: table of contents + social share) -->
+<script async type="module"
+src="https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/attributes.js"
+fs-toc
+fs-socialshare
+></script>
+
+<!-- Tables in the rich text (built on Templates > Components): bullet / numbered lists inside a cell use the cell's text colour, sit tight, smaller indent -->
+<style>
+  .insight-table :is(ul, ol) { margin: 0.5em 0; }
+  .insight-table :is(ul, ol):last-child { margin-bottom: 0; }
+  .insight-table :is(ul, ol, li) { color: inherit; }
+  .insight-table ul > li { padding-left: 0.875rem; }
+  .insight-table ol > li { padding-left: 1.5rem; }
+</style>
+
+<!-- Figures back to back in the rich text read as ONE group: the faint line only above the first and below the last,
+     the outer spacing of a single figure, and the images 1.5rem apart inside. A single figure is unchanged
+     (its lines + spacing are the article-rt class > All Figures style in the Designer). -->
+<style>
+  .article-rt figure:has(+ figure) { border-bottom: none; margin-bottom: 0; padding-bottom: 0.75rem; }
+  .article-rt figure:has(+ figure) > div { padding-bottom: 0; }
+  .article-rt figure + figure { border-top: none; padding-top: 0; }
+</style>
+<script src="https://marketo.use1-marketplace-1p-apps-prod-red.if.webflow.services/static/v1.5.1/munchkin-init.js" type="text/javascript" async="" defer="" data-munchkin-id="835-LYB-953"></script></head><body><div class="page-wrapper"><div class="global-styles w-embed"><!-- Global Styles: site-wide CSS only. The site's shared scripts (Canton FX helpers + scroll reveals) live in
+     Site Settings > Custom Code > Head code, so they load on every page by themselves. -->
+<style>
+
+  /* Make text look crisper and more legible in all browsers */
+  body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Resets */
+  button { all: unset; }
+  h1, h2, h3, h4, h5, h6 {margin: unset; }
+
+  /* Focus state style for keyboard navigation for the focusable elements */
+  *[tabindex]:focus-visible,
+  input[type="file"]:focus-visible {
+    outline: 0.125rem solid currentColor;
+    outline-offset: 0.125rem;
+  }
+
+  /* Get rid of top margin on first element in any rich text element */
+  .w-richtext > :not(div):first-child, .w-richtext > div:first-child > :first-child { margin-top: 0 !important; }
+  /* Get rid of bottom margin on last element in any rich text element */
+  .w-richtext > :last-child, .w-richtext ol li:last-child, .w-richtext ul li:last-child { margin-bottom: 0 !important; }
+
+  /* Prevent all click and hover interaction with an element */
+  .pointer-events-off { pointer-events: none; }
+  /* Enables all click and hover interaction with an element */
+  .pointer-events-on { pointer-events: auto; }
+
+  /* Apply "..." after 3 / 2 lines of text */
+  .text-style-3lines { display: -webkit-box; overflow: hidden; -webkit-line-clamp: 3; -webkit-box-orient: vertical; }
+  .text-style-2lines { display: -webkit-box; overflow: hidden; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+  .text-style-nowrap { white-space: nowrap; }
+
+  /* Adds inline flex display */
+  .display-inlineflex { display: inline-flex; }
+
+  /* These classes are never overwritten */
+  .hide { display: none !important; }
+  @media screen and (max-width: 991px) { .hide-tablet { display: none !important; } }
+  @media screen and (max-width: 767px) { .hide-mobile-landscape { display: none !important; } }
+  @media screen and (max-width: 479px) { .hide-mobile { display: none !important; } }
+
+  .margin-0 { margin: 0rem !important; }
+  .padding-0 { padding: 0rem !important; }
+  .spacing-clean { padding: 0rem !important; margin: 0rem !important; }
+
+  .article-rt figure:has(figcaption) { border-bottom: none; }
+
+  /* Custom code embeds inside rich text */
+  .w-richtext .w-embed {
+    padding-bottom: 1.5rem;
+  }
+
+  /* Video / media embeds inside rich text (figures) */
+  .w-richtext figure.w-richtext-figure-type-video {
+    padding-bottom: 1.5rem;
+  }
+
+  /* Native video with a custom play button (.video-wrap > video[controls] + span.video-play; size, glass colour and blur
+     of the button are on the video-play class in the Designer). Before the first play: only the centred button, the
+     browser's controls are invisible; a click on the video plays it (the browser's own click-to-play). From the first
+     play on: the button is gone for good and the browser's normal controls do the rest (pause, scrub, volume...).
+     .is-started is set by the VideoPlayState site script (Site Settings > Custom Code). */
+  .video-wrap > video { display: block; width: 100%; }
+  .video-play { transition: opacity 0.3s ease, visibility 0.3s ease, background-color 0.3s ease; }
+  /* the lime triangle, exactly as in the design: 10 x 10 at 16 / 15 of the 40px circle (scales with the button) */
+  .video-play::before {
+    content: ""; position: absolute; left: 40%; top: 37.5%; width: 25%; height: 25%;
+    background-color: var(--primary--canton-yellow, #F1FE90);
+    clip-path: polygon(0 0, 100% 50%, 0 100%);
+  }
+  /* hover anywhere on the video: only the glass gets lighter (Light Grey Alpha 8 -> 40), nothing moves */
+  .video-wrap:hover .video-play { background-color: var(--light-greys--light-grey-alpha-40, rgba(255, 255, 252, 0.4)); }
+  .video-wrap.is-started .video-play { opacity: 0; visibility: hidden; }
+  /* invisible, not removed: Chrome only plays on click while its controls are there (Firefox: controls always show) */
+  .video-wrap:not(.is-started) > video::-webkit-media-controls { opacity: 0; }
+</style>
+</div><div data-animation="default" data-collapse="medium" data-duration="400" data-easing="ease" data-easing2="ease" role="banner" class="navbar w-nav"><div class="container-navbar"><div class="navbar-wrapper"><div class="navbar-left"><button type="button" aria-label="Back to menu" class="nav-back"><div class="w-embed"><span style="display:inline-flex;align-items:center;gap:0.375rem"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M10 6H2.5M5.5 3L2.5 6l3 3" stroke="currentColor" stroke-width="1"/></svg>Back</span></div></button><a href="/" class="nav-index w-nav-brand"><img loading="eager" src="https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578/6b06c86d03a0837be83c2de4_Circle.png" alt="" class="nav-canton-circle"/><img loading="lazy" src="https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578/6ac6710772000dcedc7a3f64_Canton%20Typemark.svg" alt="The word &#x27;Canton&#x27; in large, bold, white sans-serif letters." class="nav-canton-typemark"/></a><nav role="navigation" class="nav-menu w-nav-menu"><div class="nav-menu_stage"><ul role="list" class="nav-list"><li class="nav-list_item"><a href="/why-canton" class="nav-link w-inline-block"><div class="nav-dropdown_trigger"><div>Why Canton</div><div class="nav-dropdown_arrow w-embed"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M7.15223 9.375H5.74204L8.58535 6.55479H1.5V5.45098H8.58535L5.74204 2.625H7.15223L10.5 6L7.15223 9.375Z" fill="currentColor"/>
+</svg>
+</div></div></a></li><li class="nav-dropdown"><div id="nav-trigger-use-cases" role="button" tabindex="0" aria-expanded="false" aria-controls="nav-menu-use-cases" class="nav-dropdown_trigger"><div>Use Cases</div><div class="nav-dropdown_arrow w-embed"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M9.375 5.40784L6 8.75L2.625 5.40784V4L6 7.34216L7.6875 5.67108L9.375 4V5.40784Z" fill="currentColor"/>
+</svg></div><div class="nav-dropdown_count_mbl"><div>[</div><div>6</div><div>]</div></div></div><div id="nav-menu-use-cases" aria-labelledby="nav-trigger-use-cases" class="nav-dropdown_menu"><div class="w-embed"><style>
+/* ===== Nav styles that Webflow classes can't express ===== */
+@media (max-width: 991px) {
+  /* open hamburger panel = whole screen (beats Webflow's own positioning of the open menu) */
+  .nav-menu[data-nav-menu-open],
+  .nav-menu:has(.dev-expand) {
+    position: fixed !important; top: 0 !important; right: 0; bottom: 0; left: 0;
+    display: block !important; height: 100dvh; padding-top: 4rem; overflow: hidden;
+  }
+  /* hamburger -> X: Webflow adds w--open to the button while the menu is open; the lines (Trigger variables) turn into the X */
+  .nav-menu-button.w--open { --_trigger---on: 0; --_trigger---off: 1; }
+  /* lime scrollbar inside the mega menu */
+  .nav-dropdown_menu { scrollbar-width: thin; scrollbar-color: var(--primary--canton-yellow, #f0ff8f) transparent; }
+  .nav-dropdown_menu::-webkit-scrollbar { width: 4px; }
+  .nav-dropdown_menu::-webkit-scrollbar-track { background: transparent; }
+  .nav-dropdown_menu::-webkit-scrollbar-thumb { background: var(--primary--canton-yellow, #f0ff8f); border-radius: 4px; }
+}
+
+/* ===== dev-expand: add this combo to nav-dropdown_menu to see/edit the open menu in the Designer.
+   The script removes it on the live site automatically. ===== */
+@media (min-width: 992px) {
+  .nav-dropdown_menu.dev-expand .nav-dropdown_inner { height: 30rem !important; }
+  .nav-dropdown_menu.dev-expand .nav-dropdown_ribbon { height: auto !important; padding-top: 0.75rem !important; padding-bottom: 0.75rem !important; }
+  .nav-dropdown_menu.dev-expand .nav-dropdown_ribbon_bg { left: 0 !important; right: 0 !important; max-width: none !important; }
+  .nav-dropdown_menu.dev-expand .nav-dropdown_ribbon_bg_fill { transform: none !important; }
+  .nav-dropdown_menu.dev-expand .nav-dropdown_ribbon_content { transform: none !important; }
+}
+@media (max-width: 991px) {
+  /* tablet/mobile: the full-screen panel opens (rule above) with this submenu slid into view */
+  .nav-dropdown_menu.dev-expand { transform: none !important; visibility: visible !important; pointer-events: auto !important; }
+  .nav-menu:has(.dev-expand) .nav-menu_ribbon_fill { transform: none !important; }
+}
+</style></div><div class="nav-dropdown_inner"><div class="container-global nav-menu"><div class="nav-dropdown_grid"><div class="nav-dropdown_left"><div class="nav-dropdown_title"><div class="heading-style-h3 text-color-light">Use Cases</div><div class="nav-dropdown_count_wrapper"><div class="heading-style-h3-wide">[</div><div class="heading-style-h3-wide"><span class="nav-dropdown_count">6</span></div><div class="heading-style-h3-wide">]</div></div></div><ul role="list" class="nav-dropdown_link_grid"><li class="nav-dropdown_link_item"><a data-feature-image="https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578/6b12cd3d4267386e84453870_Tokenized%20Assets.avif" href="/tokenized-assets" class="list-item_link w-inline-block"><div class="list-item_link_line"><div class="nav-dropdown_link_fill"></div></div><div class="list-item_link_content"><div class="list-item_link_title"><div class="text-style-cta">Tokenized Assets</div><div class="list-item_arrow_wrap"><div class="text-link_arrow_absolute w-embed"><svg width="12" height="20" viewBox="0 0 12 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M7.15223 14.375H5.74204L8.58535 11.5548H1.5V10.451H8.58535L5.74204 7.625H7.15223L10.5 11L7.15223 14.375Z" fill="currentColor"/></svg></div><div class="text-link_arrow w-embed"><svg width="12" height="20" viewBox="0 0 12 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M7.15223 14.375H5.74204L8.58535 11.5548H1.5V10.451H8.58535L5.74204 7.625H7.15223L10.5 11L7.15223 14.375Z" fill="currentColor"/></svg></div></div></div><div class="nav-dropdown_link_subtitle">Launch real financial assets onchain and put them to work immediately.</div></div><div class="list-item_link_icon"><img src="https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578/6af374ba97574dcd28e9f70b_Container.svg" loading="lazy" alt="Yellow circular target symbol with a smaller inner circle and four lines radiating outward to the outer circle." class="list-item_link_svg"/></div></a></li><li class="nav-dropdown_link_item"><a data-feature-image="https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578/6b12cd3c2c3e47a81d7a29e7_Digital%20Market%20Infrastructure.avif" href="/digital-market-infrastructure" class="list-item_link w-inline-block"><div class="list-item_link_line"><div class="nav-dropdown_link_fill"></div></div><div class="list-item_link_content"><div class="list-item_link_title"><div class="text-style-cta">Digital Market Infrastructure</div><div class="list-item_arrow_wrap"><div class="text-link_arrow_absolute w-embed"><svg width="12" height="20" viewBox="0 0 12 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M7.15223 14.375H5.74204L8.58535 11.5548H1.5V10.451H8.58535L5.74204 7.625H7.15223L10.5 11L7.15223 14.375Z" fill="currentColor"/></svg></div><div class="text-link_arrow w-embed"><svg width="12" height="20" viewBox="0 0 12 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M7.15223 14.375H5.74204L8.58535 11.5548H1.5V10.451H8.58535L5.74204 7.625H7.15223L10.5 11L7.15223 14.375Z" fill="currentColor"/></svg></div></div></div><div class="nav-dropdown_link_subtitle">Build the infrastructure that makes financial markets flow.</div></div><div class="list-item_link_icon"><img src="https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578/6af374ba2b6067b13a13d88c_Container-3.svg" loading="lazy" alt="Four yellow circles connected by three yellow lines forming a square-like shape." class="list-item_link_svg"/></div></a></li><li class="nav-dropdown_link_item"><a data-feature-image="https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578/6b12cd3d9a5e7ac3f8c15bce_Post-Trade%20and%20Financing.avif" href="/post-trade-and-financing" class="list-item_link w-inline-block"><div class="list-item_link_line"><div class="nav-dropdown_link_fill"></div></div><div class="list-item_link_content"><div class="list-item_link_title"><div class="text-style-cta">Post-Trade and Financing</div><div class="list-item_arrow_wrap"><div class="text-link_arrow_absolute w-embed"><svg width="12" height="20" viewBox="0 0 12 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M7.15223 14.375H5.74204L8.58535 11.5548H1.5V10.451H8.58535L5.74204 7.625H7.15223L10.5 11L7.15223 14.375Z" fill="currentColor"/></svg></div><div class="text-link_arrow w-embed"><svg width="12" height="20" viewBox="0 0 12 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M7.15223 14.375H5.74204L8.58535 11.5548H1.5V10.451H8.58535L5.74204 7.625H7.15223L10.5 11L7.15223 14.375Z" fill="currentColor"/></svg></div></div></div><div class="nav-dropdown_link_subtitle">Mobilize collateral and put balance sheets to work when opportunity moves.</div></div><div class="list-item_link_icon"><img src="https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578/6af374ba1ab1b7ff42f622fd_Container-1.svg" loading="lazy" alt="Simple lock icon with a rounded shackle and rectangular body, outlined in light yellow." class="list-item_link_svg"/></div></a></li><li class="nav-dropdown_link_item"><a data-feature-image="https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578/6b12cd3dc945bac462510934_Onchain%20Payments%20with%20Privacy.avif" href="/onchain-payments-with-privacy" class="list-item_link w-inline-block"><div class="list-item_link_line"><div class="nav-dropdown_link_fill"></div></div><div class="list-item_link_content"><div class="list-item_link_title"><div class="text-style-cta">Onchain Payments with Privacy</div><div class="list-item_arrow_wrap"><div class="text-link_arrow_absolute w-embed"><svg width="12" height="20" viewBox="0 0 12 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M7.15223 14.375H5.74204L8.58535 11.5548H1.5V10.451H8.58535L5.74204 7.625H7.15223L10.5 11L7.15223 14.375Z" fill="currentColor"/></svg></div><div class="text-link_arrow w-embed"><svg width="12" height="20" viewBox="0 0 12 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M7.15223 14.375H5.74204L8.58535 11.5548H1.5V10.451H8.58535L5.74204 7.625H7.15223L10.5 11L7.15223 14.375Z" fill="currentColor"/></svg></div></div></div><div class="nav-dropdown_link_subtitle">Move funds instantly, anytime, and anywhere with privacy.</div></div><div class="list-item_link_icon"><img src="https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578/6af374ba37a4b2f6b6f078d1_Container-4.svg" loading="lazy" alt="Yellow network or hub icon with a central circle connected by straight lines to eight outer circles with hollow centers." class="list-item_link_svg"/></div></a></li><li class="nav-dropdown_link_item"><a data-feature-image="https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578/6b12cd3c2c3e47a81d7a29e1_Treasury%20and%20Liquidity%20Management.avif" href="/treasury-and-liquidity-management" class="list-item_link w-inline-block"><div class="list-item_link_line"><div class="nav-dropdown_link_fill"></div></div><div class="list-item_link_content"><div class="list-item_link_title"><div class="text-style-cta">Treasury and Liquidity Management</div><div class="list-item_arrow_wrap"><div class="text-link_arrow_absolute w-embed"><svg width="12" height="20" viewBox="0 0 12 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M7.15223 14.375H5.74204L8.58535 11.5548H1.5V10.451H8.58535L5.74204 7.625H7.15223L10.5 11L7.15223 14.375Z" fill="currentColor"/></svg></div><div class="text-link_arrow w-embed"><svg width="12" height="20" viewBox="0 0 12 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M7.15223 14.375H5.74204L8.58535 11.5548H1.5V10.451H8.58535L5.74204 7.625H7.15223L10.5 11L7.15223 14.375Z" fill="currentColor"/></svg></div></div></div><div class="nav-dropdown_link_subtitle">Keep cash and capital productive around the clock.</div></div><div class="list-item_link_icon"><img src="https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578/6af374bafff703d2546f8e11_Container-2.svg" loading="lazy" alt="A yellow geometric network of nine circles connected by lines, forming a grid-like structure with varying circle sizes." class="list-item_link_svg"/></div></a></li><li class="nav-dropdown_link_item"><a data-feature-image="https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578/6b12cd3dd0972c1f08c75d14_Institutional%20DeFi.avif" href="/institutional-defi" class="list-item_link w-inline-block"><div class="list-item_link_line"><div class="nav-dropdown_link_fill"></div></div><div class="list-item_link_content"><div class="list-item_link_title"><div class="text-style-cta">Institutional DeFi</div><div class="list-item_arrow_wrap"><div class="text-link_arrow_absolute w-embed"><svg width="12" height="20" viewBox="0 0 12 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M7.15223 14.375H5.74204L8.58535 11.5548H1.5V10.451H8.58535L5.74204 7.625H7.15223L10.5 11L7.15223 14.375Z" fill="currentColor"/></svg></div><div class="text-link_arrow w-embed"><svg width="12" height="20" viewBox="0 0 12 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M7.15223 14.375H5.74204L8.58535 11.5548H1.5V10.451H8.58535L5.74204 7.625H7.15223L10.5 11L7.15223 14.375Z" fill="currentColor"/></svg></div></div></div><div class="nav-dropdown_link_subtitle">Build financial applications using institutional-grade assets and known counterparties.</div></div><div class="list-item_link_icon"><img src="https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578/6afc5392354cd37b2cab120f_Container.svg" loading="lazy" alt="Geometric design with a central solid circle surrounded by four symmetrical shapes, each consisting of a small circle connected to a short horizontal or vertical line, forming a balanced pattern in yellow." class="list-item_link_svg"/></div></a></li></ul></div><div class="nav-dropdown_right"><div class="nav-featured_card"><div class="nav-featured_eyebrow"><div>[</div><div>Featured</div><div>]</div></div><div class="nav-featured_thumbnail"><img sizes="100vw" srcset="https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578/6ad0eb2a1250421a10caf3bb_Resource%20Asset-p-500.png 500w, https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578/6ad0eb2a1250421a10caf3bb_Resource%20Asset.png 684w" alt="A 3D illustration of black square tiles with one central tile elevated and highlighted with yellow and purple lighting effects." src="https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578/6ad0eb2a1250421a10caf3bb_Resource%20Asset.png" loading="lazy" class="insight-featured_img"/></div><div class="insight-featured_content"><div class="text-style-cta text-color-light">See how Tokenized Assets work</div><div class="insight-featured_line"><div class="nav-featured_fill"></div></div><div class="text-color-lgrey64 text-style-eyebrow">Tokenized Assets</div></div><a href="/tokenized-assets" class="link-absolute w-inline-block"></a></div></div></div></div><div class="nav-dropdown_ribbon"><div class="nav-dropdown_ribbon_bg"><div class="nav-dropdown_ribbon_bg_fill"></div></div><div class="nav-dropdown_ribbon_content"><a href="/get-started" class="nav-ribbon-link w-inline-block"><div>Get Started</div><div class="text-link_decoration"><div>[</div><div class="list-item_arrow_wrap"><div class="text-link_arrow_absolute w-embed"><svg width="12" height="20" viewBox="0 0 12 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M7.15223 14.375H5.74204L8.58535 11.5548H1.5V10.451H8.58535L5.74204 7.625H7.15223L10.5 11L7.15223 14.375Z" fill="currentColor"/></svg></div><div class="text-link_arrow w-embed"><svg width="12" height="20" viewBox="0 0 12 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M7.15223 14.375H5.74204L8.58535 11.5548H1.5V10.451H8.58535L5.74204 7.625H7.15223L10.5 11L7.15223 14.375Z" fill="currentColor"/></svg></div></div><div>]</div></div></a><div class="nav-ribbon_social_wrap"><a href="https://www.linkedin.com/company/canton-network" class="nav-link dark">LinkedIn</a><a href="https://www.youtube.com/channel/UCIHXoQayuWc_F41qa4Nf_Hw" target="_blank" class="nav-link dark">YouTube</a><a href="https://x.com/cantonnetwork" class="nav-link dark">X</a><a href="https://discord.com/invite/canton" target="_blank" class="nav-link dark">Discord</a></div></div></div></div></div></li><li class="nav-list_item"><a href="/developer-resources" class="nav-link w-inline-block"><div class="nav-dropdown_trigger"><div>Developers</div><div class="nav-dropdown_arrow w-embed"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M7.15223 9.375H5.74204L8.58535 6.55479H1.5V5.45098H8.58535L5.74204 2.625H7.15223L10.5 6L7.15223 9.375Z" fill="currentColor"/>
+</svg>
+</div></div></a></li><li class="nav-dropdown"><div id="nav-trigger-resources" role="button" tabindex="0" aria-expanded="false" aria-controls="nav-menu-resources" class="nav-dropdown_trigger"><div>Resources</div><div class="nav-dropdown_arrow w-embed"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M9.375 5.40784L6 8.75L2.625 5.40784V4L6 7.34216L7.6875 5.67108L9.375 4V5.40784Z" fill="currentColor"/>
+</svg></div><div class="nav-dropdown_count_mbl"><div>[</div><div>4</div><div>]</div></div></div><div id="nav-menu-resources" aria-labelledby="nav-trigger-resources" class="nav-dropdown_menu"><div class="nav-dropdown_inner"><div class="container-global nav-menu"><div class="nav-dropdown_grid"><div class="nav-dropdown_left"><div class="nav-dropdown_title"><div class="heading-style-h3 text-color-light">Resources</div><div class="nav-dropdown_count_wrapper"><div class="heading-style-h3-wide">[</div><div class="heading-style-h3-wide">5</div><div class="heading-style-h3-wide">]</div></div></div><ul role="list" class="nav-dropdown_link_grid"><li class="nav-dropdown_link_item"><a href="/insights-and-resources" class="list-item_link w-inline-block"><div class="list-item_link_line"><div class="nav-dropdown_link_fill"></div></div><div class="list-item_link_content"><div class="list-item_link_title"><div class="text-style-cta">Insights</div><div class="list-item_arrow_wrap"><div class="text-link_arrow_absolute w-embed"><svg width="12" height="20" viewBox="0 0 12 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M7.15223 14.375H5.74204L8.58535 11.5548H1.5V10.451H8.58535L5.74204 7.625H7.15223L10.5 11L7.15223 14.375Z" fill="currentColor"/></svg></div><div class="text-link_arrow w-embed"><svg width="12" height="20" viewBox="0 0 12 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M7.15223 14.375H5.74204L8.58535 11.5548H1.5V10.451H8.58535L5.74204 7.625H7.15223L10.5 11L7.15223 14.375Z" fill="currentColor"/></svg></div></div></div><div class="nav-dropdown_link_subtitle">Guidance for moving value in modern markets.</div></div><div class="list-item_link_icon"><img src="https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578/6afee01aebfa7833a69ab68f_Container.svg" loading="lazy" alt="Yellow sun icon with a central circle and eight alternating short and long rays." class="list-item_link_svg"/></div></a></li><li class="nav-dropdown_link_item"><a href="/news" class="list-item_link w-inline-block"><div class="list-item_link_line"><div class="nav-dropdown_link_fill"></div></div><div class="list-item_link_content"><div class="list-item_link_title"><div class="text-style-cta">News</div><div class="list-item_arrow_wrap"><div class="text-link_arrow_absolute w-embed"><svg width="12" height="20" viewBox="0 0 12 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M7.15223 14.375H5.74204L8.58535 11.5548H1.5V10.451H8.58535L5.74204 7.625H7.15223L10.5 11L7.15223 14.375Z" fill="currentColor"/></svg></div><div class="text-link_arrow w-embed"><svg width="12" height="20" viewBox="0 0 12 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M7.15223 14.375H5.74204L8.58535 11.5548H1.5V10.451H8.58535L5.74204 7.625H7.15223L10.5 11L7.15223 14.375Z" fill="currentColor"/></svg></div></div></div><div class="nav-dropdown_link_subtitle">The latest on reshaping global finance.</div></div><div class="list-item_link_icon"><img src="https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578/6afee019a957a875ea89019f_Container-1.svg" loading="lazy" alt="Icon of a rounded square document with three horizontal lines and an oval shape inside, representing text or a form." class="list-item_link_svg"/></div></a></li><li class="nav-dropdown_link_item"><a href="/faq" class="list-item_link w-inline-block"><div class="list-item_link_line"><div class="nav-dropdown_link_fill"></div></div><div class="list-item_link_content"><div class="list-item_link_title"><div class="text-style-cta">FAQs</div><div class="list-item_arrow_wrap"><div class="text-link_arrow_absolute w-embed"><svg width="12" height="20" viewBox="0 0 12 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M7.15223 14.375H5.74204L8.58535 11.5548H1.5V10.451H8.58535L5.74204 7.625H7.15223L10.5 11L7.15223 14.375Z" fill="currentColor"/></svg></div><div class="text-link_arrow w-embed"><svg width="12" height="20" viewBox="0 0 12 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M7.15223 14.375H5.74204L8.58535 11.5548H1.5V10.451H8.58535L5.74204 7.625H7.15223L10.5 11L7.15223 14.375Z" fill="currentColor"/></svg></div></div></div><div class="nav-dropdown_link_subtitle">Frequently asked questions.</div></div><div class="list-item_link_icon"><img src="https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578/6afee01aebfa7833a69ab694_Container-2.svg" loading="lazy" alt="Speech bubble icon with three dots inside, indicating a message or conversation." class="list-item_link_svg"/></div></a></li><li class="nav-dropdown_link_item"><a href="/why-canton#cantonomics" class="list-item_link w-inline-block"><div class="list-item_link_line"><div class="nav-dropdown_link_fill"></div></div><div class="list-item_link_content"><div class="list-item_link_title"><div class="text-style-cta">Cantonomics</div><div class="list-item_arrow_wrap"><div class="text-link_arrow_absolute w-embed"><svg width="12" height="20" viewBox="0 0 12 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M7.15223 14.375H5.74204L8.58535 11.5548H1.5V10.451H8.58535L5.74204 7.625H7.15223L10.5 11L7.15223 14.375Z" fill="currentColor"/></svg></div><div class="text-link_arrow w-embed"><svg width="12" height="20" viewBox="0 0 12 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M7.15223 14.375H5.74204L8.58535 11.5548H1.5V10.451H8.58535L5.74204 7.625H7.15223L10.5 11L7.15223 14.375Z" fill="currentColor"/></svg></div></div></div><div class="nav-dropdown_link_subtitle">Learn more about Canton&#x27;s Tokenomics.</div></div><div class="list-item_link_icon"><img src="https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578/6b102440f239d0734ddf536e_Icon-Cantonomics.svg" loading="lazy" alt="" class="list-item_link_svg"/></div></a></li><li class="nav-dropdown_link_item"><a href="/brand-kit-trademark-use" class="list-item_link w-inline-block"><div class="list-item_link_line"><div class="nav-dropdown_link_fill"></div></div><div class="list-item_link_content"><div class="list-item_link_title"><div class="text-style-cta">Brand Kit</div><div class="list-item_arrow_wrap"><div class="text-link_arrow_absolute w-embed"><svg width="12" height="20" viewBox="0 0 12 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M7.15223 14.375H5.74204L8.58535 11.5548H1.5V10.451H8.58535L5.74204 7.625H7.15223L10.5 11L7.15223 14.375Z" fill="currentColor"/></svg></div><div class="text-link_arrow w-embed"><svg width="12" height="20" viewBox="0 0 12 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M7.15223 14.375H5.74204L8.58535 11.5548H1.5V10.451H8.58535L5.74204 7.625H7.15223L10.5 11L7.15223 14.375Z" fill="currentColor"/></svg></div></div></div><div class="nav-dropdown_link_subtitle">Resources and terms for the Canton brand.</div></div><div class="list-item_link_icon"><img src="https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578/6b1024d78d0ffd5c37f47f2c_9ac1e02d51cac8fa347ea9ae90015b30_Icon-BrandKit.svg" loading="lazy" alt="" class="list-item_link_svg"/></div></a></li></ul></div><div class="nav-dropdown_right"><div class="nav-featured_card"><div class="nav-featured_eyebrow"><div>[</div><div>Featured</div><div>]</div></div><div class="nav-featured_thumbnail"><img sizes="100vw" srcset="https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578/6b12ce19c945bac4625174a8_Insights-p-500.avif 500w, https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578/6b12ce19c945bac4625174a8_Insights.avif 684w" alt="" src="https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578/6b12ce19c945bac4625174a8_Insights.avif" loading="lazy" class="insight-featured_img"/></div><div class="insight-featured_content"><div class="text-style-cta text-color-light">Cantonomics</div><div class="insight-featured_line"><div class="nav-featured_fill"></div></div><div class="text-color-lgrey64 text-style-eyebrow">Learn more about Canton&#x27;s Tokenomics<br/></div></div><a href="/why-canton#cantonomics" class="link-absolute w-inline-block"></a></div></div></div></div><div class="nav-dropdown_ribbon"><div class="nav-dropdown_ribbon_bg"><div class="nav-dropdown_ribbon_bg_fill"></div></div><div class="nav-dropdown_ribbon_content"><a aria-label="Get Started" href="/get-started" class="nav-ribbon-link w-inline-block"><div>Get Started</div><div class="text-link_decoration"><div>[</div><div class="list-item_arrow_wrap"><div class="text-link_arrow_absolute w-embed"><svg width="12" height="20" viewBox="0 0 12 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M7.15223 14.375H5.74204L8.58535 11.5548H1.5V10.451H8.58535L5.74204 7.625H7.15223L10.5 11L7.15223 14.375Z" fill="currentColor"/></svg></div><div class="text-link_arrow w-embed"><svg width="12" height="20" viewBox="0 0 12 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M7.15223 14.375H5.74204L8.58535 11.5548H1.5V10.451H8.58535L5.74204 7.625H7.15223L10.5 11L7.15223 14.375Z" fill="currentColor"/></svg></div></div><div>]</div></div></a><div class="nav-ribbon_social_wrap"><a href="https://www.linkedin.com/company/canton-network" target="_blank" class="nav-link dark">LinkedIn</a><a href="https://www.youtube.com/channel/UCIHXoQayuWc_F41qa4Nf_Hw" target="_blank" class="nav-link dark">YouTube</a><a href="https://x.com/cantonnetwork" target="_blank" class="nav-link dark">X</a><a href="https://discord.com/invite/canton" target="_blank" class="nav-link dark">Discord</a></div></div></div></div></div></li></ul></div><div class="nav-menu_ribbon"><div class="nav-menu_ribbon_fill"></div><div class="nav-menu_ribbon_links"><a href="https://discord.com/invite/canton" class="nav-link dark">Discord</a><a href="https://t.me/cantonnetwork1" target="_blank" class="nav-link dark">Telegram</a><a href="https://x.com/cantonnetwork" target="_blank" class="nav-link dark">X</a><a href="https://www.linkedin.com/company/canton-network" target="_blank" class="nav-link dark">LinkedIn</a></div></div></nav></div><div class="nav-cta-wrapper"><a data-wf--main-cta--variant="secondary" href="/get-started" class="button-main w-variant-a04c9d99-584a-4f51-8f3e-2cc3b5724a02 w-inline-block"><div aria-hidden="true" class="button-fill"></div><div class="button-text_wrapper"><div class="button-text_main">Get Started</div><div class="button-text_absolute">Get Started</div></div><div class="button-circle w-variant-a04c9d99-584a-4f51-8f3e-2cc3b5724a02"><div class="button-arrow w-embed"><svg width="9" height="7" viewBox="0 0 9 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M5.65223 6.75H4.24204L7.08535 3.92979H0V2.82598H7.08535L4.24204 0H5.65223L9 3.375L5.65223 6.75Z" fill="currentColor"/>
+</svg>
+</div></div></a></div><div class="nav-menu-button w-nav-button"><div class="nav-menu-hamburger"><div class="nav-menu-line top"></div><div class="nav-menu-line middle"></div><div class="nav-menu-line bottom"></div></div></div></div></div><div aria-hidden="true" class="nav-dropdown_overlay"></div><div class="hide w-embed w-script"><!-- Nav dropdown blur: the .nav-dropdown_overlay element lives in this component (so its CSS ships on every page);
+     this moves it out right after the navbar so it sits behind the bar (navbar z 100, overlay z 99). The nav script in site footer code animates it. -->
+<script>
+(function () {
+  var s = document.currentScript, nav = s && s.closest('.navbar');
+  var o = nav && nav.querySelector('.nav-dropdown_overlay');
+  if (o) nav.after(o);
+})();
+</script>
+
+<!-- Featured card: every time a dropdown opens, its featured card (in .nav-dropdown_right) shows a RANDOM link from that dropdown's
+     own list (.list-item_link). Never the same link twice in a row (the last one shown is remembered in localStorage, across pages,
+     tabs and visits), and never the link to the page you're on.
+     Card top (bold) line = the link's title; card lower line = the link's subtitle (.nav-dropdown_link_subtitle); card link = the link's URL.
+     Optional custom attributes on a .list-item_link:
+       data-feature-heading = overrides the card's top line
+       data-feature-image   = image URL for the card's thumbnail (links without it show the card's own image from the Designer,
+                              e.g. Resources keeps one image for every link). Every link's image is preloaded once the page has
+                              loaded, so it never pops in after the menu opens.
+     Runs in the capture phase, before the nav script opens the menu and measures it. -->
+<script>
+(function () {
+  if (window.__navFeature) return;
+  window.__navFeature = true;
+  var text = function (el) { return el ? el.textContent.trim() : ""; };
+  var path = function (p) { return p.replace(/\/$/, "") || "/"; };
+  // the last shown link is remembered in localStorage (carries on across pages, tabs and visits); memory if storage is blocked
+  var mem = {};
+  var load = function (k) { try { var v = localStorage.getItem(k); if (v !== null) return v; } catch (e) {} return mem[k] || null; };
+  var save = function (k, v) { mem[k] = v; try { localStorage.setItem(k, v); } catch (e) {} };
+  var LINKS = ".nav-dropdown_link_grid .list-item_link";
+
+  // thumbnail: the link's data-feature-image when it has one, otherwise the card's own image as set in the Designer
+  // (so a link without an image never keeps the picture of the link shown before it)
+  function setImage(img, a, title) {
+    if (!img) return;
+    if (!img.__navDefault) img.__navDefault = { src: img.getAttribute("src"), srcset: img.getAttribute("srcset"), sizes: img.getAttribute("sizes"), alt: img.getAttribute("alt") || "" };
+    img.loading = "eager"; // the card sits in a hidden menu: a lazy image would only start loading once the menu shows
+    var d = img.__navDefault, src = a.getAttribute("data-feature-image");
+    var set = function (k, v) { if (v === null || v === undefined) img.removeAttribute(k); else img.setAttribute(k, v); };
+    if (src) { set("srcset", null); set("sizes", null); set("src", src); img.alt = title; }
+    else { set("src", d.src); set("sizes", d.sizes); set("srcset", d.srcset); img.alt = d.alt; }
+  }
+
+  function fill(trigger) {
+    var dd = trigger.closest(".nav-dropdown");
+    var menu = dd && dd.querySelector(".nav-dropdown_menu");
+    var card = menu && menu.querySelector(".nav-featured_card");
+    if (!card) return;
+    var all = [].slice.call(menu.querySelectorAll(LINKS));
+    if (!all.length) return;
+    var here = path(location.pathname);
+
+    // a RANDOM link from the menu's list: never the link to the page you're on, and never the one shown last time
+    // (remembered across pages, tabs and visits), so the card changes on every opening
+    var key = "navFeatureLast:" + text(trigger).split("\n")[0].trim().toLowerCase(); // the trigger name only (not its link count)
+    var last = load(key);
+    var pool = all.filter(function (l) { return path(l.pathname) !== here; });
+    var fresh = pool.filter(function (l) { return path(l.pathname) !== last; });
+    if (fresh.length) pool = fresh; // only one link left to choose from: it may repeat
+    if (!pool.length) return;
+    var a = pool[Math.floor(Math.random() * pool.length)];
+    save(key, path(a.pathname));
+
+    var title = text(a.querySelector(".list-item_link_title .text-style-cta"));
+    var heading = a.getAttribute("data-feature-heading") || title;            // card's top (bold) line = the link's title
+    var sub = text(a.querySelector(".nav-dropdown_link_subtitle"));           // card's lower line = the link's subtitle
+    var h = card.querySelector(".insight-featured_content .text-style-cta");
+    var eyebrow = card.querySelector(".insight-featured_content .text-style-eyebrow");
+    if (h) h.textContent = heading;
+    if (eyebrow) eyebrow.textContent = sub;
+    setImage(card.querySelector(".insight-featured_img"), a, title);
+    [].forEach.call(card.querySelectorAll(".link-absolute"), function (l) { l.href = a.href; l.setAttribute("aria-label", heading); });
+  }
+
+  function onOpen(e) {
+    var trigger = e.target.closest && e.target.closest(".nav-dropdown_trigger");
+    if (!trigger || trigger.getAttribute("aria-expanded") === "true") return; // only when it's about to open
+    if (e.type === "keydown" && e.key !== "Enter" && e.key !== " ") return;
+    fill(trigger);
+  }
+  document.addEventListener("click", onOpen, true);
+  document.addEventListener("keydown", onOpen, true);
+
+  // preload every link's thumbnail quietly once the page has finished loading, so a picture never pops in after the menu opens
+  function preload() {
+    var seen = {};
+    [].forEach.call(document.querySelectorAll(LINKS + "[data-feature-image]"), function (a) {
+      var u = a.getAttribute("data-feature-image");
+      if (!u || seen[u]) return;
+      seen[u] = true;
+      var i = new Image();
+      i.decoding = "async";
+      i.src = u;
+    });
+  }
+  var later = function () { if (window.requestIdleCallback) requestIdleCallback(preload, { timeout: 2000 }); else setTimeout(preload, 500); };
+  if (document.readyState === "complete") later(); else window.addEventListener("load", later);
+})();
+</script></div></div><main class="main-wrapper"><div class="insight-index"><div class="container-global"><div class="insight-index_wrapper"><aside class="insight-index_left"><div class="insight-toc_wrapper"><a href="/news" class="insight-back_link w-inline-block"><div class="icon-embed-flex w-embed"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M4.84777 9.375H6.25796L3.41465 6.55479H10.5V5.45098H3.41465L6.25796 2.625H4.84777L1.5 6L4.84777 9.375Z" fill="currentColor"/>
+</svg>
+</div><div>Back</div></a><div dev-target="table" class="insight-toc_list"><div data-wf--eyebrow--variant="base" class="eyebrow-wrapper"><div class="text-color-lgrey24">[</div><div class="text-eyebrow-centered">Canton</div><div class="text-color-lgrey24">]</div></div><div class="insight-toc_divider"></div><a fs-toc-element="link" href="#" class="insight-toc_link">Text Link</a></div></div><div class="insight-share_wrapper"><div data-wf--eyebrow--variant="base" class="eyebrow-wrapper"><div class="text-color-lgrey24">[</div><div class="text-eyebrow-centered">Share Article</div><div class="text-color-lgrey24">]</div></div><div class="insight-toc_divider"></div><div fs-socialshare-instance="desktop" class="insight-share_list"><a fs-socialshare-element="linkedin" href="#" class="insight-share_link w-inline-block"><div class="icon-embed-flex w-embed"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_22170_22133)">
+<path d="M14.8156 0H1.18125C0.528125 0 0 0.515625 0 1.15312V14.8437C0 15.4812 0.528125 16 1.18125 16H14.8156C15.4687 16 16 15.4812 16 14.8469V1.15312C16 0.515625 15.4687 0 14.8156 0ZM4.74687 13.6344H2.37187V5.99687H4.74687V13.6344ZM3.55937 4.95625C2.79687 4.95625 2.18125 4.34062 2.18125 3.58125C2.18125 2.82187 2.79687 2.20625 3.55937 2.20625C4.31875 2.20625 4.93437 2.82187 4.93437 3.58125C4.93437 4.3375 4.31875 4.95625 3.55937 4.95625ZM13.6344 13.6344H11.2625V9.92187C11.2625 9.0375 11.2469 7.89687 10.0281 7.89687C8.79375 7.89687 8.60625 8.8625 8.60625 9.85937V13.6344H6.2375V5.99687H8.5125V7.04062H8.54375C8.85937 6.44062 9.63437 5.80625 10.7875 5.80625C13.1906 5.80625 13.6344 7.3875 13.6344 9.44375V13.6344V13.6344Z" fill="currentColor"/>
+</g>
+<defs>
+<clipPath id="clip0_22170_22133">
+<rect width="16" height="16" fill="white"/>
+</clipPath>
+</defs>
+</svg></div></a><a aria-label="Copy link to share on Discord" data-copy-link="" href="#" class="insight-share_link w-inline-block"><div class="icon-embed-flex w-embed"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M13.5447 2.77071C12.5249 2.30279 11.4313 1.95804 10.2879 1.76059C10.2671 1.75678 10.2463 1.76631 10.2356 1.78535C10.0949 2.0355 9.93915 2.36183 9.83006 2.61832C8.60027 2.43421 7.37679 2.43421 6.17221 2.61832C6.0631 2.35613 5.90166 2.0355 5.76038 1.78535C5.74966 1.76694 5.72886 1.75742 5.70803 1.76059C4.56527 1.95741 3.47171 2.30216 2.45129 2.77071C2.44246 2.77452 2.43488 2.78087 2.42986 2.78912C0.355594 5.88803 -0.212633 8.91076 0.0661201 11.896C0.0673814 11.9106 0.0755799 11.9246 0.086932 11.9335C1.45547 12.9385 2.78114 13.5486 4.08219 13.9531C4.10301 13.9594 4.12507 13.9518 4.13832 13.9347C4.44608 13.5144 4.72043 13.0712 4.95565 12.6052C4.96953 12.5779 4.95628 12.5455 4.92791 12.5347C4.49275 12.3696 4.0784 12.1684 3.67982 11.9398C3.64829 11.9214 3.64577 11.8763 3.67477 11.8547C3.75865 11.7919 3.84255 11.7265 3.92264 11.6605C3.93713 11.6484 3.95732 11.6459 3.97435 11.6535C6.59286 12.849 9.4277 12.849 12.0153 11.6535C12.0323 11.6452 12.0525 11.6478 12.0677 11.6598C12.1478 11.7259 12.2316 11.7919 12.3161 11.8547C12.3451 11.8763 12.3433 11.9214 12.3117 11.9398C11.9131 12.1728 11.4988 12.3696 11.063 12.5341C11.0346 12.5449 11.022 12.5779 11.0359 12.6052C11.2762 13.0706 11.5505 13.5137 11.8526 13.934C11.8652 13.9518 11.8879 13.9594 11.9087 13.9531C13.2161 13.5486 14.5417 12.9385 15.9103 11.9335C15.9223 11.9246 15.9298 11.9113 15.9311 11.8967C16.2647 8.44537 15.3723 5.44742 13.5655 2.78975C13.5611 2.78087 13.5535 2.77452 13.5447 2.77071ZM5.34668 10.0783C4.55833 10.0783 3.90876 9.35455 3.90876 8.46569C3.90876 7.57684 4.54574 6.85307 5.34668 6.85307C6.15392 6.85307 6.79721 7.58319 6.78459 8.46569C6.78459 9.35455 6.14761 10.0783 5.34668 10.0783ZM10.6632 10.0783C9.87484 10.0783 9.22526 9.35455 9.22526 8.46569C9.22526 7.57684 9.86222 6.85307 10.6632 6.85307C11.4704 6.85307 12.1137 7.58319 12.1011 8.46569C12.1011 9.35455 11.4704 10.0783 10.6632 10.0783Z" fill="currentColor"/>
+</svg>
+</div></a><a fs-socialshare-element="telegram" href="#" class="insight-share_link w-inline-block"><div class="icon-embed-flex w-embed"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_22170_22143)">
+<path d="M16 8C16 12.4183 12.4183 16 8 16C3.58172 16 0 12.4183 0 8C0 3.58172 3.58172 0 8 0C12.4183 0 16 3.58172 16 8ZM8.28668 5.90595C7.50857 6.2296 5.95342 6.89946 3.62126 7.91555C3.24256 8.06615 3.04417 8.21348 3.02611 8.35754C2.99559 8.601 3.30047 8.69687 3.71565 8.82741C3.77212 8.84517 3.83064 8.86357 3.89062 8.88307C4.29909 9.01585 4.84855 9.17118 5.13419 9.17735C5.3933 9.18295 5.68249 9.07613 6.00176 8.85689C8.18077 7.386 9.30559 6.64254 9.37621 6.62651C9.42603 6.6152 9.49507 6.60099 9.54184 6.64256C9.58862 6.68414 9.58402 6.76288 9.57907 6.784C9.54886 6.91276 8.35208 8.0254 7.73275 8.60119C7.53967 8.78069 7.40272 8.90801 7.37472 8.93709C7.312 9.00223 7.24809 9.06385 7.18665 9.12307C6.80718 9.48889 6.52261 9.76321 7.20241 10.2112C7.52909 10.4265 7.79051 10.6045 8.05131 10.7821C8.33612 10.9761 8.62019 11.1695 8.98774 11.4104C9.08139 11.4718 9.17082 11.5356 9.25793 11.5977C9.58938 11.834 9.88717 12.0463 10.2551 12.0124C10.4688 11.9928 10.6896 11.7917 10.8018 11.1922C11.0668 9.77543 11.5878 6.70564 11.7081 5.44065C11.7187 5.32982 11.7054 5.18798 11.6948 5.12572C11.6841 5.06345 11.6618 4.97474 11.5809 4.90907C11.4851 4.83129 11.3371 4.81489 11.2709 4.81606C10.97 4.82136 10.5084 4.98188 8.28668 5.90595Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/>
+</g>
+<defs>
+<clipPath id="clip0_22170_22143">
+<rect width="16" height="16" fill="white"/>
+</clipPath>
+</defs>
+</svg>
+</div></a><a fs-socialshare-element="x" href="#" class="insight-share_link w-inline-block"><div class="icon-embed-flex w-embed"><svg width="17" height="16" viewBox="0 0 17 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_22170_22148)">
+<path d="M12.2149 1.26953H14.4639L9.55054 6.88519L15.3307 14.5268H10.8049L7.26009 9.89222L3.20403 14.5268H0.953684L6.20902 8.52026L0.664062 1.26953H5.3048L8.50899 5.50575L12.2149 1.26953ZM11.4256 13.1807H12.6718L4.62766 2.54495H3.29037L11.4256 13.1807Z" fill="currentColor"/>
+</g>
+<defs>
+<clipPath id="clip0_22170_22148">
+<rect width="16" height="16" fill="white"/>
+</clipPath>
+</defs>
+</svg>
+</div></a></div></div></aside><div class="insight-index_middle"><div class="insight-index_headline"><h1 class="heading-style-h3">Canton’s Industry Working Group Advances Cross-Border Collateral Mobility on Canton</h1><div class="insight-toc_divider"></div><p class="text-weight-light text-color-lgrey64">Digital Asset, in collaboration with a consortium of leading financial institutions, today announced the completion of a fourth set of transactions on Canton.</p><img src="https://cdn.prod.website-files.com/6ac8e3bb2a5ff3698b57b44e/6b0ef2c611f3381b2b0e750d_6b0eebccc2c1617e6342be76_228-cantons-industry-working-group-advances-cross-border-col.png" loading="eager" fetchpriority="high" alt="Dot-matrix illustration of a passport" class="insight-header_thumbnail"/></div><div class="insight-index_rt"><div fs-toc-offsettop="6rem" fs-toc-element="contents" class="article-rt w-richtext"><h3>Industry working group completes first cross-border intraday repo with tokenized Gilts</h3><p><strong>NEW YORK, NY–February 24, 2026</strong>–Digital Asset, in collaboration with a consortium of leading financial institutions, today announced the completion of a fourth set of transactions on Canton. This latest set of transactions showcases continued momentum in cross-border intraday repurchase activity across a growing variety of asset classes. </p><p>Participants included: <strong>LSEG</strong>, <strong>Euroclear</strong>, <strong>Citadel Securities</strong>, <strong>Tradeweb</strong>, <strong>Societe Generale, Virtu Financial, The Depository Trust &amp; Clearing Corporation (DTCC), Digital Asset, Cumberland DRW, TreasurySpring, Archax, </strong>and<strong> IntellectEU. </strong></p><p>Following the working group’s <a href="https://www.canton.network/canton-network-press-releases/canton-industry-working-group-showcases-expanded-24/7-global-collateral-mobility">third set of transactions</a> conducted in December 2025, which featured cross-border intraday repurchase transactions across multiple asset classes and multiple currencies and leveraged tokenized deposits, this latest milestone demonstrates:</p><ul role="list"><li><strong>Asset Diversification and Cross-Currency Momentum</strong>: For the first time, cross-border intraday repo transactions were conducted using tokenized Gilts. In addition, this round featured the first cross-currency intraday repo transaction executed using tokenized Gilts against non-GBP tokenized deposits.</li><li><strong>Growing Participation: </strong>The working group welcomed Archax, a regulated digital asset exchange, broker, and custodian, and deeper involvement from existing members, such as TreasurySpring, LSEG, Euroclear, Citadel Securities, and IntellectEU, illustrating continued traction in European markets. </li></ul><p><br/>These transactions underscore the value of 24/7, global collateral mobility in action and help further the acceleration toward a more scalable, always-on capital markets infrastructure. The working group plans to continue to collaborate on groundbreaking on-chain financing initiatives throughout 2026.</p><h3>LSEG</h3><p><strong>Bud Novin, Head of Payment Systems, Post Trade Solutions, LSEG</strong> said: “We are delighted to welcome Citadel Securities and TreasurySpring to the LSEG DiSH network and to have successfully completed the first tokenized intraday Gilt repo on the Canton Network using DiSH Cash. Through commercial bank deposits held on its ledger, LSEG DiSH will enable the 24/7 instantaneous beneficial ownership transfer of commercial bank money in multiple currencies and jurisdictions at any bank within its network. This reinforces the role of LSEG DiSH as a trusted third-party cash leg for digital asset transactions and as an effective solution for mobilizing networks in tokenized and digital markets. We look forward to further expanding the use cases of LSEG DiSH.” </p><h3>Euroclear</h3><p><strong>Chris Elms, CEO, Euroclear UK &amp; International (EUI) </strong>commented: “In our role as the UK’s CSD, we are proud to be helping drive the next phase of digital market evolution. These Canton-enabled transactions represent a significant step forward for the industry working group in successfully tokenising Gilts, while also demonstrating the encouraging pace at which transactions are now progressing across multiple asset classes. By enabling real-time, cross-border collateral mobility, EUI is helping unlock new sources of liquidity. Our focus remains on delivering digital asset solutions that generate meaningful value for clients and create a more connected and efficient marketplace.”</p><h3>Tradeweb</h3><p><strong>Chris Bruner, Chief Product Officer at Tradeweb, </strong>said<strong>: </strong>“As the execution platform connecting liquidity providers and the buy-side, Tradeweb is proud to play a central role in these transactions on the Canton Network. These transactions mark clear progress toward globally scalable, real-time repo activity and reflect both the market’s confidence in this model, and the tangible momentum behind expanding these cross-border capabilities. As the leading platform supporting both traditional and decentralized finance repo trading, we are uniquely positioned to help bridge these markets while benefiting from Canton’s post-trade efficiencies. We look forward to continuing our collaboration with Canton and other industry partners to modernize more efficient, always-on capital markets infrastructure.”</p><h3>DTCC</h3><p>“As we help build the financial ecosystem of the future, collaboration is critically important to set industry-wide standards and to accelerate the adoption of digital assets while maintaining the same high levels of scalability, efficiency and security as experienced in traditional markets today,” said<strong> Brian Steele, Managing Director, President, Clearing &amp; Securities Services at DTCC</strong>. &quot;This latest use case on cross-border intraday repo activity confirms the growing opportunity and demand for seamless financial infrastructure that provides a robust foundation for a digital future.”</p><h3>Digital Asset</h3><p>‘’With greater asset diversity and expanded participation from partners, we are paving the way for more efficient, liquid, and scalable capital markets,’’ said <strong>Kelly Mathieson, Chief Business Development Officer, Digital Asset</strong>. “Our third round of transactions completed late last year was groundbreaking as it demonstrated the ability to conduct cross-border, intraday repo activity across multiple asset classes and currencies, and this latest round builds directly off that with the incorporation of tokenized Gilts. We’re eager to continue progress in European markets as well as other key markets in 2026.’’</p><h3>Cumberland DRW</h3><p>“Demonstrating cross-border intraday repo using tokenized Gilts is an important step toward truly global, always-on collateral markets,” said <strong>Chris Zuehlke, Partner and Global Head of DRW Cumberland</strong>. “Canton continues to show how tokenization can unlock real efficiency gains by enabling seamless collateral mobility across an increasingly diverse set of assets and currencies, all within a framework that meets institutional requirements.”</p><h3>TreasurySpring</h3><p><strong>Matthew Longhurst, Co-Founder and Chief Innovation Officer, TreasurySpring</strong> commented: “As a Canton network first, we have validated cross-currency intra-day repo and reverse repo against UK Gilts, with haircuts and repo interest embedded into the smart contracts to reflect real economic and risk terms. These transactions advance our long-term vision of frictionless liquidity and collateral mobility across borders, sectors and currencies, all within an institutional governance framework. We believe these advances will bring real benefits to our clients, allowing both more efficient cash portfolio allocations and increased utility of Fixed-Term Funds.”</p><h3>Archax</h3><p>“We were delighted to have Archax join Digital Asset, Citadel Securities, TreasurySpring and their consortium of other leading financial institutions, and support them with this intraday repo transaction using digital Gilts on the Canton Network,” added <strong>Graham Rodford, CEO and co-founder of Archax</strong>. “Leveraging our broker/custody permissions to buy and hold traditional real-world assets, like Gilts, for clients/partners, and then our tokenisation engine to create regulated digital representations of them for innovative use cases like this, is key to the Archax vision and strategy.”</p><h3>IntellectEU</h3><p>&quot;What stands out in this milestone is how quickly the scope is expanding - more assets, more infrastructure capability, and more players actively involved,&quot; said <strong>Anastasiia Vitmer, Product GTM Lead at IntellectEU</strong>. &quot;For us, the next step is ensuring this can scale from a successful pilot into production-grade adoption. At IntellectEU and Catalyst Suite, we’re building the foundation that can support any institutional use case on Canton Network as on-chain markets continue to mature.&quot;</p><h3>About the Canton Network</h3><p>The Canton Network is the only public, permissionless blockchain purpose-built for institutional finance–uniquely combining privacy, compliance, and scalability. Governed by the Canton Foundation with participation from leading global financial institutions, Canton enables real-time, secure synchronization and settlement across multiple asset classes on a shared, interoperable infrastructure. The open-sourced network is powered by its native token, Canton Coin, and supports decentralized governance and collaborative application development. It’s the proven link between the promise of blockchain and the power of global finance, making finance flow the way it should. Learn more at:<a href="//www.canton.network">canton.network</a>.</p><p><strong>Contact:</strong></p><p>Paul Patella<br/><a href="mailto:paul.patella@digitalasset.com">paul.patella@digitalasset.com</a></p></div></div></div><div class="insight-index_left hide-tablet"></div></div></div></div><div class="hide w-embed"><style>
+  .insights-card_tags > .w-dyn-item:last-child .tag-lozenge,
+  .insights-card_tags > .insights-card_tag:last-child .tag-lozenge { display: none; }
+  /* while Finsweet filters, the old cards fade back (its own class on the list wrapper) */
+  .is-list-filtering .insights-list_content { opacity: 0.25; transition: opacity 200ms cubic-bezier(0.45, 0, 0.2, 1); }
+
+  /* ---- Article lists (article-rt Rich Text, or a List with the class list-lozenge / list-bracket) ----
+     no angle brackets anywhere in this CSS: the Designer would read them as HTML and drop the styles */
+
+  /* unordered: 6px Canton Yellow lozenge, centred on the item's first line */
+  .article-rt ul, ul.list-lozenge { list-style: none; padding-left: 0; }
+  .article-rt ul > li, ul.list-lozenge > li { position: relative; padding-left: 1.25rem; }
+  .article-rt ul > li::before, ul.list-lozenge > li::before {
+    content: "";
+    position: absolute;
+    left: 0.1875rem;
+    top: calc(0.5lh - 0.1875rem); /* the bullet has the item's own text size, so 1lh = the item's line */
+    width: 0.375rem;
+    height: 0.375rem;
+    background-color: var(--primary--canton-yellow);
+    transform: rotate(45deg);
+  }
+
+  /* ordered: [1] [2] [3] in the eyebrow style, Light Grey Alpha 40, centred on the item's first line
+     (--li-line is measured on the item itself, so the smaller number still centres on the item's line) */
+  @property --li-line { syntax: "\3C length\3E"; inherits: true; initial-value: 0px; }
+  .article-rt ol, ol.list-bracket { list-style: none; padding-left: 0; counter-reset: li; }
+  .article-rt ol > li, ol.list-bracket > li { position: relative; padding-left: 2rem; counter-increment: li; --li-line: 1lh; }
+  .article-rt ol > li::before, ol.list-bracket > li::before {
+    content: "[\2009" counter(li) "\2009]"; /* \2009 = thin space: ~2px between the number and each bracket */
+    position: absolute;
+    left: 0;
+    top: 0;
+    line-height: var(--li-line);
+    font-family: var(--_typography---font-family--neue-gstaad);
+    font-size: var(--_typography---font-size--eyebrow);
+    font-weight: var(--_typography---font-weight--l);
+    letter-spacing: var(--_typography---letter-spacing--l);
+    color: var(--light-greys--light-grey-alpha-40);
+  }
+</style></div><div data-wf--spacer--variant="m" class="spacer w-variant-c6be6f33-e829-41c2-91df-fccdca1fcb63"></div><section class="section"><div><div class="line-spacer"><div class="line-spacer-top"></div><div class="line-spacer-middle"><div class="lozenge is-line-spacer"></div></div></div><div class="centered-headline"><div class="centered-headline_eyebrow"><div data-wf--eyebrow--variant="base" class="eyebrow-wrapper"><div class="text-color-lgrey24">[</div><div class="text-eyebrow-centered">Start today</div><div class="text-color-lgrey24">]</div></div></div><div class="centered-title"><div class="title-rt w-richtext"><h2>Ready to get started?</h2></div><div class="centered-paragraph_wrapper"><p class="text-color-lgrey64 text-color-light">Every new asset, application, and participant expands what can be built, connected, and put to work on Canton.</p></div></div></div></div></section><div data-wf--spacer--variant="m" class="spacer w-variant-c6be6f33-e829-41c2-91df-fccdca1fcb63"></div><div class="insights-section"><div class="container-global"><div class="stretch-headline"><div class="stretch-headline_eyebrow"><div data-wf--eyebrow--variant="base" class="eyebrow-wrapper"><div class="text-color-lgrey24">[</div><div class="text-eyebrow-centered">Canton News and Insights</div><div class="text-color-lgrey24">]</div></div></div><div class="stretch-headline_divider"></div><div class="stretch-headline_title"><div class="stretch-headline_heading_wrapper"><div class="w-richtext"><h2>Related resources</h2></div></div><div class="stretch-headline_content"><div class="button-group"><div class="stretch-headline_cta"><a data-wf--main-cta--variant="primary" href="/insights-and-resources" class="button-main w-inline-block"><div aria-hidden="true" class="button-fill"></div><div class="button-text_wrapper"><div class="button-text_main">Explore Insights</div><div class="button-text_absolute">Explore Insights</div></div><div class="button-circle"><div class="button-arrow w-embed"><svg width="9" height="7" viewBox="0 0 9 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M5.65223 6.75H4.24204L7.08535 3.92979H0V2.82598H7.08535L4.24204 0H5.65223L9 3.375L5.65223 6.75Z" fill="currentColor"/>
+</svg>
+</div></div></a></div><div class="stretch-headline_cta"><a data-wf--main-cta--variant="secondary" href="/news" class="button-main w-variant-a04c9d99-584a-4f51-8f3e-2cc3b5724a02 w-inline-block"><div aria-hidden="true" class="button-fill"></div><div class="button-text_wrapper"><div class="button-text_main">Read the News</div><div class="button-text_absolute">Read the News</div></div><div class="button-circle w-variant-a04c9d99-584a-4f51-8f3e-2cc3b5724a02"><div class="button-arrow w-embed"><svg width="9" height="7" viewBox="0 0 9 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M5.65223 6.75H4.24204L7.08535 3.92979H0V2.82598H7.08535L4.24204 0H5.65223L9 3.375L5.65223 6.75Z" fill="currentColor"/>
+</svg>
+</div></div></a></div></div></div></div><div class="hide w-embed"><!-- Stretch headline layout fixes. The reveal itself (eyebrow, divider, word sweep, buttons) lives in the Global Styles embed. -->
+<style>
+  /* paragraph + both CTAs switched off: their wrappers collapse too (no extra toggle needed) */
+  .stretch-headline .button-group:not(:has(.stretch-headline_cta:not(.w-condition-invisible))) { display: none; }
+  .stretch-headline_content:not(:has(p:not(.w-condition-invisible), .stretch-headline_cta:not(.w-condition-invisible))) { display: none; }
+  /* the eyebrow reveal clips the text (overflow hidden) to a tight 1.08 line: give descenders (g, p, y) room, no layout change */
+  .stretch-headline .text-eyebrow-centered { padding-top: 0.15em; padding-bottom: 0.2em; margin-top: -0.15em; margin-bottom: -0.2em; }
+</style>
+</div></div><div class="insights_wrapper w-dyn-list"><div role="list" class="insights-grid w-dyn-items"><div role="listitem" class="w-dyn-item"><div class="insights-card"><div class="insights-card_thumbnail_wrapper"><img src="https://cdn.prod.website-files.com/6ac8e3bb2a5ff3698b57b44e/6b106db0ba0036568eca20a6_260-sec-recognizes-canton-coin.webp" loading="lazy" alt="" sizes="(max-width: 684px) 100vw, 684px" srcset="https://cdn.prod.website-files.com/6ac8e3bb2a5ff3698b57b44e/6b106db0ba0036568eca20a6_260-sec-recognizes-canton-coin-p-500.webp 500w, https://cdn.prod.website-files.com/6ac8e3bb2a5ff3698b57b44e/6b106db0ba0036568eca20a6_260-sec-recognizes-canton-coin-p-800.webp 800w, https://cdn.prod.website-files.com/6ac8e3bb2a5ff3698b57b44e/6b106db0ba0036568eca20a6_260-sec-recognizes-canton-coin.webp 1920w" class="insights-card_thumbnail"/></div><div class="insights-card_content"><div class="insights-card_title"><p class="insights-card_parapgraph">SEC Recognizes Canton Coin as a Digital Commodity, Providing Additional Regulatory Clarity for Institutional Adoption</p></div><div class="insights-card_divider"><div class="insights-card_fill"></div></div></div><a aria-label="SEC Recognizes Canton Coin as a Digital Commodity, Providing Additional Regulatory Clarity for Institutional Adoption" href="/canton-network-press-releases/sec-recognizes-canton-coin-as-a-digital-commodity-providing-additional-regulatory-clarity-for-institutional-adoption" class="link-absolute w-inline-block"></a></div></div><div role="listitem" class="w-dyn-item"><div class="insights-card"><div class="insights-card_thumbnail_wrapper"><img src="https://cdn.prod.website-files.com/6ac8e3bb2a5ff3698b57b44e/6b109266ecaf05b22b38414d_257-uber-completes-pilot-of-a-first-ever-on-chain-liquidity.webp" loading="lazy" alt="" sizes="(max-width: 684px) 100vw, 684px" srcset="https://cdn.prod.website-files.com/6ac8e3bb2a5ff3698b57b44e/6b109266ecaf05b22b38414d_257-uber-completes-pilot-of-a-first-ever-on-chain-liquidity-p-500.webp 500w, https://cdn.prod.website-files.com/6ac8e3bb2a5ff3698b57b44e/6b109266ecaf05b22b38414d_257-uber-completes-pilot-of-a-first-ever-on-chain-liquidity.webp 1920w" class="insights-card_thumbnail"/></div><div class="insights-card_content"><div class="insights-card_title"><p class="insights-card_parapgraph">Uber Completes Pilot of a First-Ever On-Chain Liquidity and Settlement Solution on a Public Network Pioneered by HSBC, Franklin Templeton, Tradeweb, and Fireblocks, on Canton</p></div><div class="insights-card_divider"><div class="insights-card_fill"></div></div></div><a aria-label="Uber Completes Pilot of a First-Ever On-Chain Liquidity and Settlement Solution on a Public Network Pioneered by HSBC, Franklin Templeton, Tradeweb, and Fireblocks, on Canton" href="/canton-network-press-releases/uber-completes-pilot-of-a-first-ever-on-chain-liquidity-and-settlement-solution-on-a-public-network" class="link-absolute w-inline-block"></a></div></div><div role="listitem" class="w-dyn-item"><div class="insights-card"><div class="insights-card_thumbnail_wrapper"><img src="https://cdn.prod.website-files.com/6ac8e3bb2a5ff3698b57b44e/6b109271a36d564387767626_259-derivnex-launches-industry.webp" loading="lazy" alt="" sizes="(max-width: 684px) 100vw, 684px" srcset="https://cdn.prod.website-files.com/6ac8e3bb2a5ff3698b57b44e/6b109271a36d564387767626_259-derivnex-launches-industry-p-500.webp 500w, https://cdn.prod.website-files.com/6ac8e3bb2a5ff3698b57b44e/6b109271a36d564387767626_259-derivnex-launches-industry.webp 1920w" class="insights-card_thumbnail"/></div><div class="insights-card_content"><div class="insights-card_title"><p class="insights-card_parapgraph">Derivnex Launches Industry-First OTC Swap on Canton with DRW and Marex</p></div><div class="insights-card_divider"><div class="insights-card_fill"></div></div></div><a aria-label="Derivnex Launches Industry-First OTC Swap on Canton with DRW and Marex" href="/canton-network-press-releases/derivnex-launches-industry-first-otc-swap-on-canton-with-drw-and-marex" class="link-absolute w-inline-block"></a></div></div></div></div></div><div class="hide w-embed"><!-- Insights cards: the tag separator (tag-lozenge) only shows BETWEEN tags.
+     Each tag sits in its own CMS item, so the check is on the item: the last (or only) tag in the list hides its lozenge. -->
+<style>
+  .insights-card_tags > .w-dyn-item:last-child .tag-lozenge,
+  .insights-card_tags > .insights-card_tag:last-child .tag-lozenge { display: none; }
+</style></div></div><div data-wf--spacer--variant="m" class="spacer w-variant-c6be6f33-e829-41c2-91df-fccdca1fcb63"></div></main><footer class="footer"><div class="footer-top"><div class="container-global"><div class="footer-grid"><div class="footer-left"><a href="/" class="footer-index w-nav-brand"><img loading="lazy" src="https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578/6ac670e996fdb808f8ff5cf0_88e422715d16ddc37aed67b4fdc1dbc4_Canton%20Circle.png" alt="Stylized letter C in black with diagonal lines on a light yellow background." class="nav-canton-circle"/><img loading="lazy" src="https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578/6ac6710772000dcedc7a3f64_Canton%20Typemark.svg" alt="The word &#x27;Canton&#x27; in large, bold, white sans-serif letters." class="nav-canton-typemark"/></a><p class="footer-left_paragraph">Built to meet the demands of institutional finance, <span class="text-color-lgrey64">Canton brings markets onchain without compromising privacy or control.</span></p><div class="footer-social_list"><a aria-label="LinkedIn" href="https://www.linkedin.com/company/canton-network" target="_blank" class="footer-social_links w-inline-block"><div class="icon-embed-flex w-embed"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_19270_20873)">
+<path d="M14.8156 0H1.18125C0.528125 0 0 0.515625 0 1.15312V14.8437C0 15.4812 0.528125 16 1.18125 16H14.8156C15.4687 16 16 15.4812 16 14.8469V1.15312C16 0.515625 15.4687 0 14.8156 0ZM4.74687 13.6344H2.37187V5.99687H4.74687V13.6344ZM3.55937 4.95625C2.79687 4.95625 2.18125 4.34062 2.18125 3.58125C2.18125 2.82187 2.79687 2.20625 3.55937 2.20625C4.31875 2.20625 4.93437 2.82187 4.93437 3.58125C4.93437 4.3375 4.31875 4.95625 3.55937 4.95625ZM13.6344 13.6344H11.2625V9.92187C11.2625 9.0375 11.2469 7.89687 10.0281 7.89687C8.79375 7.89687 8.60625 8.8625 8.60625 9.85937V13.6344H6.2375V5.99687H8.5125V7.04062H8.54375C8.85937 6.44062 9.63437 5.80625 10.7875 5.80625C13.1906 5.80625 13.6344 7.3875 13.6344 9.44375V13.6344Z" fill="currentColor"/>
+</g>
+<defs>
+<clipPath id="clip0_19270_20873">
+<rect width="16" height="16" fill="currentColor"/>
+</clipPath>
+</defs>
+</svg></div></a><a aria-label="YouTube" href="https://www.youtube.com/channel/UCIHXoQayuWc_F41qa4Nf_Hw" target="_blank" class="footer-social_links w-inline-block"><div class="icon-embed-flex w-embed"><div class="icon-embed-flex w-embed"><svg width="17" height="16" viewBox="0 0 17 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M15 4.2c-.17-.65-.68-1.16-1.33-1.33C12.5 2.55 8 2.55 8 2.55s-4.5 0-5.67.32c-.65.17-1.16.68-1.33 1.33C.67 5.37.67 8 .67 8s0 2.63.33 3.8c.17.65.68 1.16 1.33 1.33 1.17.32 5.67.32 5.67.32s4.5 0 5.67-.32c.65-.17 1.16-.68 1.33-1.33.33-1.17.33-3.8.33-3.8s0-2.63-.33-3.8ZM6.53 10.27V5.73L10.33 8l-3.8 2.27Z" fill="currentColor"></path>
+</svg>
+</div></div></a><a aria-label="X" href="https://x.com/cantonnetwork" target="_blank" class="footer-social_links w-inline-block"><div class="icon-embed-flex w-embed"><svg width="17" height="16" viewBox="0 0 17 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_19270_20876)">
+<path d="M12.2175 1.26953H14.4665L9.5531 6.88519L15.3333 14.5268H10.8074L7.26265 9.89222L3.20659 14.5268H0.956247L6.21158 8.52026L0.666626 1.26953H5.30736L8.51155 5.50575L12.2175 1.26953ZM11.4282 13.1807H12.6743L4.63022 2.54495H3.29293L11.4282 13.1807Z" fill="currentColor"/>
+</g>
+<defs>
+<clipPath id="clip0_19270_20876">
+<rect width="16" height="16" fill="white"/>
+</clipPath>
+</defs>
+</svg>
+</div></a><a aria-label="discord" href="https://discord.com/invite/canton" target="_blank" class="footer-social_links w-inline-block"><div class="icon-embed-flex w-embed"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M13.5447 2.77071C12.5249 2.30279 11.4313 1.95804 10.2879 1.76059C10.2671 1.75678 10.2463 1.76631 10.2356 1.78535C10.0949 2.0355 9.93915 2.36183 9.83006 2.61832C8.60027 2.43421 7.37679 2.43421 6.17221 2.61832C6.0631 2.35613 5.90166 2.0355 5.76038 1.78535C5.74966 1.76694 5.72886 1.75742 5.70803 1.76059C4.56527 1.95741 3.47171 2.30216 2.45129 2.77071C2.44246 2.77452 2.43488 2.78087 2.42986 2.78912C0.355594 5.88803 -0.212633 8.91076 0.0661201 11.896C0.0673814 11.9106 0.0755799 11.9246 0.086932 11.9335C1.45547 12.9385 2.78114 13.5486 4.08219 13.9531C4.10301 13.9594 4.12507 13.9518 4.13832 13.9347C4.44608 13.5144 4.72043 13.0712 4.95565 12.6052C4.96953 12.5779 4.95628 12.5455 4.92791 12.5347C4.49275 12.3696 4.0784 12.1684 3.67982 11.9398C3.64829 11.9214 3.64577 11.8763 3.67477 11.8547C3.75865 11.7919 3.84255 11.7265 3.92264 11.6605C3.93713 11.6484 3.95732 11.6459 3.97435 11.6535C6.59286 12.849 9.4277 12.849 12.0153 11.6535C12.0323 11.6452 12.0525 11.6478 12.0677 11.6598C12.1478 11.7259 12.2316 11.7919 12.3161 11.8547C12.3451 11.8763 12.3433 11.9214 12.3117 11.9398C11.9131 12.1728 11.4988 12.3696 11.063 12.5341C11.0346 12.5449 11.022 12.5779 11.0359 12.6052C11.2762 13.0706 11.5505 13.5137 11.8526 13.934C11.8652 13.9518 11.8879 13.9594 11.9087 13.9531C13.2161 13.5486 14.5417 12.9385 15.9103 11.9335C15.9223 11.9246 15.9298 11.9113 15.9311 11.8967C16.2647 8.44537 15.3723 5.44742 13.5655 2.78975C13.5611 2.78087 13.5535 2.77452 13.5447 2.77071ZM5.34668 10.0783C4.55833 10.0783 3.90876 9.35455 3.90876 8.46569C3.90876 7.57684 4.54574 6.85307 5.34668 6.85307C6.15392 6.85307 6.79721 7.58319 6.78459 8.46569C6.78459 9.35455 6.14761 10.0783 5.34668 10.0783ZM10.6632 10.0783C9.87484 10.0783 9.22526 9.35455 9.22526 8.46569C9.22526 7.57684 9.86222 6.85307 10.6632 6.85307C11.4704 6.85307 12.1137 7.58319 12.1011 8.46569C12.1011 9.35455 11.4704 10.0783 10.6632 10.0783Z" fill="currentColor"/>
+</svg>
+</div></a></div><div class="footer-tbl_divider"></div></div><div class="footer-right"><div class="footer-col"><div class="footer-link_list"><div class="eyebrow-wrapper"><div class="text-color-lgrey24">[</div><div>Canton</div><div class="text-color-lgrey24">]</div></div><a href="/why-canton" class="footer-link w-inline-block"><div class="footer-link_cube"></div><div class="cube-text">Why Canton</div></a><a href="/developer-resources" class="footer-link w-inline-block"><div class="footer-link_cube"></div><div class="cube-text">Developers</div></a><a href="https://docs.canton.network/global-synchronizer/understand/overview" target="_blank" class="footer-link w-inline-block"><div class="footer-link_cube"></div><div class="cube-text">Global Synchronizer</div></a></div><div class="footer-link_list"><div class="eyebrow-wrapper"><div class="text-color-lgrey24">[</div><div>Resources</div><div class="text-color-lgrey24">]</div></div><a href="/insights-and-resources" class="footer-link w-inline-block"><div class="footer-link_cube"></div><div class="cube-text">Insights</div></a><a href="/#case-studies" class="footer-link w-inline-block"><div class="footer-link_cube"></div><div class="cube-text">Case Studies</div></a><a href="/news" class="footer-link w-inline-block"><div class="footer-link_cube"></div><div class="cube-text">News</div></a><a href="/faq" class="footer-link w-inline-block"><div class="footer-link_cube"></div><div class="cube-text">FAQ</div></a><a href="/brand-kit-trademark-use" class="footer-link w-inline-block"><div class="footer-link_cube"></div><div class="cube-text">Brand Kit</div></a></div><div class="footer-disclaimer"><div class="text-color-lgrey40 text-style-eyebrow">© 2026 Canton Network</div></div></div><div class="footer-col"><div class="footer-link_list"><div class="eyebrow-wrapper"><div class="text-color-lgrey24">[</div><div>Use Cases</div><div class="text-color-lgrey24">]</div></div><a href="/tokenized-assets" class="footer-link w-inline-block"><div class="footer-link_cube"></div><div class="cube-text">Tokenized Assets</div></a><a href="/onchain-payments-with-privacy" class="footer-link w-inline-block"><div class="footer-link_cube"></div><div class="cube-text">Onchain Payments with Privacy</div></a><a href="/digital-market-infrastructure" class="footer-link w-inline-block"><div class="footer-link_cube"></div><div class="cube-text">Digital Market Infrastructure</div></a><a href="/treasury-and-liquidity-management" class="footer-link w-inline-block"><div class="footer-link_cube"></div><div class="cube-text">Treasury and Liquidity Management</div></a><a href="/post-trade-and-financing" class="footer-link w-inline-block"><div class="footer-link_cube"></div><div class="cube-text">Post-Trade and Financing</div></a><a href="/institutional-defi" class="footer-link w-inline-block"><div class="footer-link_cube"></div><div class="cube-text">Institutional DeFi</div></a></div><div class="footer-link_list"><div class="eyebrow-wrapper"><div class="text-color-lgrey24">[</div><div>Legal</div><div class="text-color-lgrey24">]</div></div><a href="/privacy" class="footer-link w-inline-block"><div class="footer-link_cube"></div><div class="cube-text">Privacy Policy</div></a><a href="https://www.digitalasset.com/responsible-disclosure" target="_blank" class="footer-link w-inline-block"><div class="footer-link_cube"></div><div class="cube-text">Responsible Disclosure</div></a><a href="https://pages.digitalasset.com/UnsubscribePage.html" target="_blank" class="footer-link w-inline-block"><div class="footer-link_cube"></div><div class="cube-text">Unsubscribe</div></a></div><div class="footer-disclaimer"><div class="text-color-lgrey40 text-style-eyebrow">All rights reserved</div></div></div></div><div class="footer-tbl_disclaimer"><div class="text-color-lgrey24 text-style-eyebrow">© 2026 Canton Network.</div><div class="text-color-lgrey24 text-style-eyebrow">All rights reserved </div></div></div></div></div><a href="/get-started" class="footer-ribbon w-inline-block"><div class="nav-dropdown_ribbon_content"><div class="nav-ribbon-link"><div>Get Started</div><div class="text-link_decoration"><div>[</div><div class="list-item_arrow_wrap"><div class="text-link_arrow_absolute w-embed"><svg width="12" height="20" viewBox="0 0 12 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_19461_23862)">
+<path d="M7.15223 14.375H5.74204L8.58535 11.5548H1.5V10.451H8.58535L5.74204 7.625H7.15223L10.5 11L7.15223 14.375Z" fill="currentColor"/>
+</g>
+<defs>
+<clipPath id="clip0_19461_23862">
+<rect width="12" height="20" fill="currentColor"/>
+</clipPath>
+</defs>
+</svg>
+</div><div class="text-link_arrow w-embed"><svg width="12" height="20" viewBox="0 0 12 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_19461_23862)">
+<path d="M7.15223 14.375H5.74204L8.58535 11.5548H1.5V10.451H8.58535L5.74204 7.625H7.15223L10.5 11L7.15223 14.375Z" fill="currentColor"/>
+</g>
+<defs>
+<clipPath id="clip0_19461_23862">
+<rect width="12" height="20" fill="currentColor"/>
+</clipPath>
+</defs>
+</svg>
+</div></div><div>]</div></div></div></div><div class="footer-ribbon-bg"></div></a><div class="footer-bot"><video autoplay="autoplay" muted="" loop="" playsinline="playsinline" preload="metadata" aria-hidden="true" poster="https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578/6b044fcec7fa0c6bd34d3e77_Footer_Desktop-Mobile.jpg" class="footer-image"><source type="video/mp4" src="https://player.vimeo.com/progressive_redirect/playback/1249345496/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&amp;signature=a6a4e88514cfc40986334ca8f7f97daf2214ffb50ecea73d3b12585f66ec3551"/></video></div></footer></div><script src="https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=6ac62bfc6cb60783c84b1578" type="text/javascript" integrity="sha256-9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0=" crossorigin="anonymous"></script><script src="https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578/js/canton-network-new.ebb4c0d7.263f35139647d785.js" type="text/javascript" integrity="sha384-JPwUVavyzsmEuX6pmVmlrwE8BSm+izIVdj0FJFlIBNvLMWB1Zpz0j7P/JJAd/C20" crossorigin="anonymous"></script><script src="https://cdn.prod.website-files.com/gsap/3.15.0/gsap.min.js" type="text/javascript"></script><script src="https://cdn.prod.website-files.com/gsap/3.15.0/CustomEase.min.js" type="text/javascript"></script><script src="https://cdn.prod.website-files.com/gsap/3.15.0/ScrollTrigger.min.js" type="text/javascript"></script><script type="text/javascript">gsap.registerPlugin(CustomEase,ScrollTrigger);</script><!-- Lenis smooth scroll (wheel/trackpad only; touch keeps native scrolling) - drives ScrollTrigger from GSAP's ticker -->
+<style>
+  html.lenis, html.lenis body { height: auto; }
+  .lenis.lenis-smooth { scroll-behavior: auto !important; }
+  .lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+  .lenis.lenis-stopped { overflow: hidden; }
+</style>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.26/dist/lenis.min.js"></script>
+<script>
+window.Webflow = window.Webflow || [];
+window.Webflow.push(() => {
+  if (!window.Lenis || !window.gsap || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const lenis = new Lenis({
+    lerp: 0.07,         // smoothing: lower = more drag / floatier, higher = snappier (0.05 - 0.15; was 0.1)
+    wheelMultiplier: 1, // scroll distance per wheel tick
+    anchors: true,      // #links glide to their section
+  });
+  // whole pixels only: the smoothing otherwise ends in sub-pixel steps (e.g. 1233.6 -> 1233.8 -> 1234), and anything moved by a
+  // scroll animation lands on a slightly different pixel than the page around it each frame, so text shimmers up and down by ~1px
+  const setScroll = lenis.setScroll;
+  if (typeof setScroll === "function") lenis.setScroll = (s) => setScroll.call(lenis, Math.round(s));
+  window.lenis = lenis;
+  if (window.ScrollTrigger) lenis.on("scroll", ScrollTrigger.update);
+  gsap.ticker.add((time) => lenis.raf(time * 1000));
+  gsap.ticker.lagSmoothing(0);
+});
+</script>
+
+<!-- Nav: desktop dropdowns, tablet/mobile submenus, scroll collapse + accessibility - uses Webflow's GSAP + CustomEase -->
+<script>
+window.Webflow = window.Webflow || [];
+window.Webflow.push(() => {
+  if (!window.gsap || !window.ScrollTrigger) { console.warn("GSAP + ScrollTrigger are not enabled in Webflow"); return; }
+
+  // ---- 1. Elements ----
+  const navbar = document.querySelector(".navbar-wrapper");
+  const navBar = document.querySelector(".navbar");                    // the sticky bar with the Dark background
+  if (!navbar) return; // no nav on this page
+  const overlay      = document.querySelector(".nav-dropdown_overlay");  // desktop: full-screen blur behind the nav
+  const ctaWrap      = document.querySelector(".nav-cta-wrapper");
+  const cta          = ctaWrap ? ctaWrap.firstElementChild : null;
+  const typemark     = document.querySelector(".nav-canton-typemark");  // "Canton" word next to the circle
+  const navIndex     = document.querySelector(".nav-index");
+  const navList      = document.querySelector(".nav-list");
+  const navLinks     = [...document.querySelectorAll(".nav-list .nav-link")];
+  const back         = document.querySelector(".nav-back");             // mobile: "Back" in the top bar
+  const burger       = document.querySelector(".w-nav-button");         // Webflow hamburger (gets w--open)
+  const mRibbon      = document.querySelector(".nav-menu_ribbon");      // mobile: lime social ribbon, stuck to the screen bottom
+  const mRibbonFill  = mRibbon ? mRibbon.querySelector(".nav-menu_ribbon_fill") : null;
+  const mRibbonLinks = mRibbon ? [...mRibbon.querySelectorAll(".nav-menu_ribbon_links > *")] : [];
+
+  // ---- 2. Curves + settings you can tweak ----
+  gsap.registerPlugin(CustomEase);
+  const EASE_MENU     = CustomEase.create("menu", "0.75, 0, 0.25, 1"); // menu expand / collapse
+  const EASE_FILL_IN  = "power1.out"; // lime fill: fast start, very slight slowdown at the end
+  const EASE_FILL_OUT = "power2.in";  // line withdrawal: slow start, speeds up after the middle
+  const EASE_CONTENT  = "power3.out"; // content dropping / sliding into place
+  const EASE_LINKS    = "power1.out"; // links widening + card uncovering
+
+  // desktop dropdown speed: EVERY dropdown timing below (marked DD) is multiplied by this, so the whole sequence keeps its rhythm.
+  // 1 = original speed, 0.8 = 20% faster, 1.2 = 20% slower
+  const DD_TIME      = 0.8;
+  const PANEL_BOTTOM = 30;      // desktop: where the open panel ends, from the top of the page, in rem (480px)
+  const RIBBON_PAD   = 0.75;    // desktop: ribbon top/bottom padding when open, in rem
+  const T_FILL       = 0.4  * DD_TIME; // DD: lime fill duration
+  const FILL_LEAD    = T_FILL;         // DD: desktop open: the menu starts dropping once the lime fill has crossed the whole line
+  const T_MENU       = 0.8  * DD_TIME; // DD: desktop menu expand duration
+  const T_CLOSE      = 0.55 * DD_TIME; // DD: desktop menu close: quicker than opening
+  const T_COLLAPSE   = 0.6;     // scroll collapse duration (scrolling back up expands 1.2x faster)
+  const T_SUB        = 0.6;     // tablet/mobile: submenu slide in / back
+  const T_CONTENT    = 0.7  * DD_TIME; // DD: content drop-in duration
+  const T_LINE_OUT   = 0.35 * DD_TIME; // DD: line withdrawal duration
+  const T_ARROW      = 0.4  * DD_TIME; // DD: arrow rotation duration
+  const T_CONTENT_UP = 0.25 * DD_TIME; // DD: desktop close: ribbon content lifting away
+  const SWITCH_CLOSE = 0.45;    // desktop: switching dropdowns - the open one collapses in this fraction of its normal close time (smaller = quicker)
+  const LINKS_WIDTH  = "80%";   // desktop: links' starting width
+  const ITEMS_LEAD   = 0.1  * DD_TIME; // DD: desktop close: items start this long BEFORE the menu collapses
+  const CARD_CLIP    = "inset(0% 0% 20% 0%)"; // featured card starts with its bottom 20% cut off
+  const BOX_Y        = "-2rem";    // featured content box starts this far above its place
+  const TEXT_Y       = "-0.75rem"; // text inside the box starts this far above its place (parallax)
+  const T_TEXT       = 0.95 * DD_TIME; // DD: text settles slightly after the box
+  const M_FILL       = 0.4;     // tablet/mobile hamburger panel: ribbon fill duration
+  const M_CONTENT    = 0.7;     // tablet/mobile hamburger panel: ribbon links drop-in duration
+  const STAGGER      = 0.05;    // mobile: delay between rows sliding in
+  const COLLAPSE_AT  = 80;      // scroll: below this many px from the top the nav is always full (and its background transparent)
+  const SCROLL_TOL   = 8;       // scroll: ignore movements smaller than this (no jitter)
+  const HIDE_CLIP    = "inset(0% 0% 100% 0%)"; // scroll: items wipe up out of view
+  const SIDE_X       = 0.06;    // scroll (desktop): the nav link row wipes out to the right as one piece, travelling right by this much of the row's width
+  const LINE_CLIP    = "inset(0% 100% 0% 0%)"; // scroll: the underline draws back to the left
+
+  const rem          = () => parseFloat(getComputedStyle(document.documentElement).fontSize);
+  const navBottom    = () => navbar.getBoundingClientRect().bottom;
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const slug = (s) => s.toLowerCase().trim().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  // add a listener tied to a breakpoint's AbortController (aborting it removes all of that breakpoint's listeners)
+  const on = (ac, el, type, fn) => el && el.addEventListener(type, fn, { signal: ac.signal });
+  // keep a trigger in its hover look (Trigger variables = Active) while its menu is open
+  const holdHover = (el, hold) => ["on", "off"].forEach((k, i) => hold ? el.style.setProperty("--_trigger---" + k, String(i)) : el.style.removeProperty("--_trigger---" + k));
+
+  // ---- 3. Dropdowns + accessibility (shared by every breakpoint) ----
+  const dds = [...document.querySelectorAll(".nav-dropdown")].map((root, i) => {
+    const trigger = root.querySelector(".nav-dropdown_trigger");
+    const menu    = root.querySelector(".nav-dropdown_menu");
+    if (!trigger || !menu) return null;
+    menu.classList.remove("dev-expand"); // the Designer-only helper never affects the live site
+    const name = slug(trigger.textContent) || "menu-" + i;
+    if (!trigger.id) trigger.id = "nav-trigger-" + name;
+    if (!menu.id)    menu.id    = "nav-menu-" + name;
+    trigger.setAttribute("role", "button");
+    trigger.setAttribute("tabindex", "0");
+    trigger.setAttribute("aria-expanded", "false");
+    trigger.setAttribute("aria-controls", menu.id);
+    menu.setAttribute("aria-labelledby", trigger.id);
+    const arrow = trigger.querySelector(".nav-dropdown_arrow");
+    if (arrow) arrow.setAttribute("aria-hidden", "true");
+    menu.inert = true; // closed menu: links can't be tabbed to or read out
+    return {
+      root, trigger, menu, arrow,
+      arrowIcon: arrow ? (arrow.querySelector("svg") || arrow.firstElementChild) : null,
+      inner:     menu.querySelector(".nav-dropdown_inner"),
+      count:     menu.querySelector(".nav-dropdown_count"),
+      links:     [...menu.querySelectorAll(".nav-dropdown_link_grid .list-item_link")], // the list links (widen as the menu opens)
+      ribbon:    menu.querySelector(".nav-dropdown_ribbon"),
+      bg:        menu.querySelector(".nav-dropdown_ribbon_bg"),
+      fill:      menu.querySelector(".nav-dropdown_ribbon_bg_fill"),
+      content:   menu.querySelector(".nav-dropdown_ribbon_content"),
+      cards:     [...menu.querySelectorAll(".nav-featured_card")],
+      cardBoxes: [...menu.querySelectorAll(".nav-featured_content")],
+      cardText:  [...menu.querySelectorAll(".nav-featured_content > *")],
+    };
+  }).filter(Boolean);
+  if (overlay) overlay.setAttribute("aria-hidden", "true");
+  // Lenis: scrollable nav panels keep their own native scrolling
+  [document.querySelector(".nav-menu"), ...dds.map((d) => d.menu)].filter(Boolean).forEach((el) => el.setAttribute("data-lenis-prevent", ""));
+  if (back && !back.getAttribute("aria-label")) back.setAttribute("aria-label", "Back to menu");
+
+  // ---- 4. Scroll collapse: down = only the circle, up = full nav ----
+  let collapsed = false;
+  let collapseImpl = null;  // set by the active breakpoint
+  let blockCollapse = null; // e.g. mobile: never collapse while the hamburger panel is open
+
+  // bar background (CSS in the site head): transparent at the top of the page and while collapsed;
+  // Dark (.is-solid) once scrolled down with the nav expanded, and whenever a menu is open
+  let atTop = window.scrollY < COLLAPSE_AT;
+  let menuOpen = false;
+  const updateBg = () => { if (navBar) navBar.classList.toggle("is-solid", menuOpen || (!atTop && !collapsed)); };
+  const setMenuOpen = (o) => { menuOpen = o; updateBg(); };
+
+  function setCollapsed(c) {
+    if (c === collapsed) return;
+    if (c && blockCollapse && blockCollapse()) return;
+    collapsed = c;
+    updateBg();
+    if (collapseImpl) collapseImpl(c, false);
+  }
+  // lets other scripts (e.g. the home hero intro) play the same collapse / expand
+  window.cantonNav = {
+    setCollapsed(c, instant) {
+      if (c === collapsed || !collapseImpl) return;
+      collapsed = c;
+      updateBg();
+      collapseImpl(c, !!instant);
+    },
+  };
+  // collapsed: the bar lets clicks through to the page beneath it (pointer-events none); only the Canton circle (the home link)
+  // stays clickable. Switched the moment the collapse starts, and back the moment the nav expands again
+  const navCircle = document.querySelector(".nav-canton-circle");
+  const setPassThrough = (c) => {
+    if (navBar) navBar.style.pointerEvents = c ? "none" : "";
+    if (navCircle) navCircle.style.pointerEvents = c ? "auto" : "";
+  };
+  // builds the collapse for one breakpoint: typemark retracts, the given items wipe up out of view, the side items (sideEls)
+  // wipe out to the right as ONE row, and the underline (lineEls) draws back to the left (the bar's background is handled by updateBg above)
+  function buildCollapse(hideEls, beforeCollapse, lineEls = [], sideEls = []) {
+    hideEls = hideEls.filter(Boolean);
+    lineEls = lineEls.filter(Boolean);
+    sideEls = sideEls.filter(Boolean);
+    const goneEls = [...hideEls, ...sideEls];
+    // at rest (nav fully shown) nothing may keep a clip-path, not even inset(0%): a clip-path on a parent switches off
+    // backdrop-filter inside it, so the nav CTA (Secondary variant, blurred glass) would lose its blur
+    const clearClip = () => gsap.set([...goneEls, ...lineEls], { clearProps: "clipPath" });
+    const tl = gsap.timeline({ paused: true, onReverseComplete: clearClip });
+    let typeShift = 0; // the retracting typemark pulls the links left by this much: the side items make up for it, so they really go right
+    if (typemark) {
+      const s = getComputedStyle(typemark);
+      typeShift = typemark.offsetWidth + (parseFloat(s.marginLeft) || 0) + (parseFloat(s.marginRight) || 0);
+      tl.fromTo(typemark,
+        { width: typemark.offsetWidth, marginLeft: s.marginLeft, marginRight: s.marginRight },
+        { width: 0, marginLeft: 0, marginRight: 0, duration: T_COLLAPSE, ease: EASE_MENU }, 0);
+    }
+    if (lineEls.length) tl.fromTo(lineEls, { clipPath: "inset(0% 0% 0% 0%)" }, { clipPath: LINE_CLIP, duration: T_COLLAPSE, ease: EASE_MENU }, 0);
+    if (hideEls.length) tl.fromTo(hideEls, { clipPath: "inset(0% 0% 0% 0%)", yPercent: 0 },
+                       { clipPath: HIDE_CLIP, yPercent: -30, duration: T_COLLAPSE, ease: EASE_MENU }, 0);
+    // side items as one row: they all travel right by the same amount, and a single edge sweeps across the whole row from its
+    // left end to its right end, cutting each item as it passes (so the row disappears together, not link by link)
+    let row = null;
+    const measureRow = () => {
+      const r = sideEls.map((el) => el.getBoundingClientRect());
+      const x0 = Math.min(...r.map((b) => b.left));
+      const w = Math.max(...r.map((b) => b.right)) - x0 || 1;
+      row = { w, boxes: r.map((b) => ({ l: b.left - x0, w: b.width || 1 })) };
+    };
+    if (sideEls.length) {
+      const wipe = { p: 0 };
+      tl.to(wipe, { p: 1, duration: T_COLLAPSE, ease: EASE_MENU, onUpdate: () => {
+        if (!row) measureRow();
+        const edge = wipe.p * row.w;
+        const x = wipe.p * (typeShift + row.w * SIDE_X);
+        sideEls.forEach((el, i) => {
+          const b = row.boxes[i];
+          const cut = Math.min(100, Math.max(0, ((edge - b.l) / b.w) * 100));
+          gsap.set(el, { x, clipPath: "inset(0% 0% 0% " + cut + "%)" });
+        });
+      } }, 0);
+    }
+    tl.set(goneEls, { visibility: "hidden" }, T_COLLAPSE); // fully gone: not clickable (reversing brings it back)
+    clearClip(); // the fromTo's above stamp their start clip on straight away: remove it until the first collapse
+    const impl = (c, instant) => {
+      if (c && beforeCollapse) beforeCollapse();
+      if (c && tl.progress() === 0 && sideEls.length) measureRow(); // measure the row at rest, right before it moves
+      goneEls.forEach((el) => (el.inert = c)); // hidden items: no Tab stop
+      setPassThrough(c);
+      if (instant || reduceMotion) { tl.progress(c ? 1 : 0); if (!c) clearClip(); }
+      else if (c) tl.timeScale(1).play(); else tl.timeScale(1.2).reverse(); // expanding is a touch quicker: people scroll up to reach the nav
+    };
+    const cleanup = () => {
+      tl.kill();
+      gsap.set([typemark, ...goneEls].filter(Boolean), { clearProps: "width,marginLeft,marginRight,clipPath,transform,visibility" });
+      if (lineEls.length) gsap.set(lineEls, { clearProps: "clipPath" });
+      goneEls.forEach((el) => (el.inert = false));
+      setPassThrough(false);
+    };
+    return { impl, cleanup };
+  }
+  let lastY = window.scrollY;
+  gsap.registerPlugin(ScrollTrigger);
+  ScrollTrigger.create({ start: 0, end: "max", onUpdate: (self) => { // runs once per frame while the page scrolls
+    const y = self.scroll();
+    const top = y < COLLAPSE_AT;
+    if (top !== atTop) { atTop = top; updateBg(); }
+    if (top) { setCollapsed(false); lastY = y; return; }
+    if (Math.abs(y - lastY) < SCROLL_TOL) return;
+    setCollapsed(y > lastY); // scrolling down collapses, any scroll up expands
+    lastY = y;
+  } });
+  updateBg(); // starting state (e.g. a reload halfway down the page shows the Dark bar)
+
+  const mm = gsap.matchMedia();
+
+  // ======================= DESKTOP (992px and up) =======================
+  mm.add("(min-width: 992px)", () => {
+    const ac = new AbortController();
+    const openHeight = () => PANEL_BOTTOM * rem() - navBottom(); // panel sits BELOW the nav and ends at PANEL_BOTTOM
+    const ribbonPad  = () => RIBBON_PAD * rem();
+
+    // shared blur + CTA (stay put when switching from one menu to the other)
+    if (overlay) gsap.set(overlay, { opacity: 0, pointerEvents: "none" });
+    if (ctaWrap) gsap.set(ctaWrap, { overflow: "hidden" }); // clip so the CTA disappears upward
+    let sharedTl;
+    function setShared(open, instant) {
+      setMenuOpen(open); // a menu is open: the bar shows its Dark background
+      if (overlay) gsap.set(overlay, { pointerEvents: open ? "auto" : "none" }); // open: clicking the blur closes the menu
+      if (cta) { gsap.set(cta, { pointerEvents: open ? "none" : "auto" }); cta.inert = open; }
+      if (sharedTl) sharedTl.kill();
+      const t = open ? T_MENU : T_CLOSE;
+      sharedTl = gsap.timeline({ delay: open ? FILL_LEAD : ITEMS_LEAD });
+      if (overlay) sharedTl.to(overlay, { opacity: open ? 1 : 0, duration: t, ease: EASE_MENU }, 0);
+      if (cta)     sharedTl.to(cta, { yPercent: open ? -101 : 0, duration: t, ease: EASE_MENU }, 0);
+      if (reduceMotion || instant) sharedTl.progress(1);
+    }
+
+    // closed menus all sit in the same spot: only ONE may show its 1px line at a time
+    const showOnly = (menu) => dds.forEach((d) => gsap.set(d.menu, { visibility: d.menu === menu ? "visible" : "hidden" }));
+    // a line that collapsed without its withdrawal (switching dropdowns) stays lime: empty it once it's hidden
+    const resetOtherLines = (menu) => dds.forEach((d) => { if (d.menu !== menu && d.fill) { gsap.killTweensOf(d.fill); gsap.set(d.fill, { scaleX: 0 }); } });
+
+    const items = dds.map((d) => {
+      const { trigger, menu, inner, count, links, ribbon, bg, fill, content, cards, cardBoxes, cardText, arrowIcon } = d;
+      const ribbonOpenHeight = () => content.offsetHeight + 2 * ribbonPad(); // never "auto", so it never jumps
+      const contentHiddenY   = () => -(content.offsetHeight + ribbonPad());  // ribbon content waits above the ribbon
+      // open height: down to PANEL_BOTTOM, but never shorter than the content (the panel clips at the top,
+      // so a too-short panel would cut off the top of the featured card + its eyebrow)
+      const fitHeight = () => {
+        const kids = [...inner.children].filter((k) => { const s = getComputedStyle(k); return s.display !== "none" && s.position !== "absolute" && s.position !== "fixed"; });
+        const gap = parseFloat(getComputedStyle(inner).rowGap) || 0;
+        return kids.reduce((h, k) => h + (k === ribbon ? ribbonOpenHeight() : Math.max(k.offsetHeight, k.scrollHeight)), 0) + gap * Math.max(kids.length - 1, 0);
+      };
+      const panelHeight = () => Math.max(openHeight(), fitHeight());
+      let closedBg;
+      function measureClosed() {
+        const s = getComputedStyle(bg);
+        // the line's ends (Site Margin in from the window edges). Only left/right are animated: the ribbon widens outward from
+        // exactly where the lime line ends (no max-width tween - from "none" it starts at 0 and the ribbon grew out of the middle)
+        closedBg = { left: s.left, right: s.right };
+        gsap.set(menu,    { top: navBottom() }); // panel starts right under the nav
+        gsap.set(inner,   { height: 1, backgroundColor: "transparent" }); // only the 1px line shows (no full-width dark strip over the page)
+        gsap.set(content, { y: contentHiddenY() });
+      }
+      measureClosed();
+      gsap.set(menu, { pointerEvents: "none" });
+      if (count) { gsap.set(count.parentElement, { overflow: "hidden" }); gsap.set(count, { display: "inline-block", yPercent: -100 }); }
+      gsap.set(links,     { width: LINKS_WIDTH });
+      gsap.set(cards,     { clipPath: CARD_CLIP });
+      gsap.set(cardBoxes, { overflow: "hidden", y: BOX_Y });
+      gsap.set(cardText,  { y: TEXT_Y });
+      if (arrowIcon) gsap.set(arrowIcon, { transformOrigin: "50% 50%" });
+
+      // OPEN (delay = wait for another menu to finish closing first)
+      function openTimeline(delay) {
+        const ribbonDone = FILL_LEAD + T_MENU * 0.75;
+        const t = gsap.timeline({ delay, onStart: () => { showOnly(menu); resetOtherLines(menu); } })
+          .to(fill, { scaleX: 1, duration: T_FILL, ease: EASE_FILL_IN }, 0)                    // 1. lime fills the line
+          .addLabel("expand", FILL_LEAD)                                                        // 2. once the line is fully lime, the menu drops
+          .set(inner, { clearProps: "backgroundColor" }, "expand")                              //    panel gets its Dark background back
+          .to(inner, { height: panelHeight(), duration: T_MENU, ease: EASE_MENU }, "expand")
+          .to(bg,    { left: 0, right: 0, duration: T_MENU, ease: EASE_MENU }, "expand")         //    ribbon widens out from the line's two ends
+          .to(ribbon, { height: ribbonOpenHeight(), paddingTop: ribbonPad(), paddingBottom: ribbonPad(), duration: T_MENU * 0.75, ease: EASE_MENU }, "expand")
+          .to(links, { width: "100%", duration: T_MENU, ease: EASE_LINKS }, "expand")
+          .to(cards,     { clipPath: "inset(0% 0% 0% 0%)", duration: T_MENU, ease: EASE_LINKS }, "expand")
+          .to(cardBoxes, { y: 0, duration: T_MENU, ease: EASE_LINKS }, "expand")
+          .to(cardText,  { y: 0, duration: T_TEXT, ease: EASE_LINKS }, "expand")
+          .to(content, { y: 0, duration: T_CONTENT, ease: EASE_CONTENT }, ribbonDone);          // 3. ribbon content slides in
+        if (count)     t.to(count, { yPercent: 0, duration: T_CONTENT, ease: EASE_CONTENT }, "expand");
+        if (arrowIcon) t.to(arrowIcon, { rotation: 180, duration: T_ARROW, ease: EASE_MENU }, 0);
+        return t;
+      }
+      // CLOSE: content withdraws, menu collapses to the line, the lime draws back as the collapse lands
+      // quick (switching dropdowns): no line withdrawal - the next menu opens on the line instead
+      function closeTimeline(quick) {
+        const t = gsap.timeline()
+          .to(links,     { width: LINKS_WIDTH, duration: T_CLOSE, ease: EASE_MENU }, 0)
+          .to(cards,     { clipPath: CARD_CLIP, duration: T_CLOSE, ease: EASE_MENU }, 0)
+          .to(cardBoxes, { y: BOX_Y,  duration: T_CLOSE, ease: EASE_MENU }, 0)
+          .to(cardText,  { y: TEXT_Y, duration: T_CLOSE, ease: EASE_MENU }, 0)
+          .addLabel("collapse", ITEMS_LEAD)
+          .to(content, { y: contentHiddenY(), duration: T_CONTENT_UP, ease: "power2.in" }, "collapse")
+          .to(inner,  { height: 1, duration: T_CLOSE, ease: EASE_MENU }, "collapse")
+          .to(ribbon, { height: 1, paddingTop: 0, paddingBottom: 0, duration: T_CLOSE, ease: EASE_MENU }, "collapse")
+          .to(bg,     { ...closedBg, duration: T_CLOSE, ease: EASE_MENU }, "collapse")
+          .set(inner, { backgroundColor: "transparent" }, "collapse+=" + T_CLOSE);           // collapsed to the line: no dark strip
+        if (!quick) t.to(fill, { scaleX: 0, duration: T_LINE_OUT, ease: EASE_FILL_OUT }, "collapse+=" + T_CLOSE * 0.7); // line withdrawal
+        if (count)     t.to(count, { yPercent: -100, duration: T_CLOSE, ease: EASE_MENU }, 0);
+        if (arrowIcon) t.to(arrowIcon, { rotation: 0, duration: T_ARROW, ease: EASE_MENU }, 0);
+        return t;
+      }
+      let tl;
+      // mode: "animate" (default), "instant" (jump to the end state), "quick" (close only: sped-up collapse, line stays lime)
+      function set(open, delay = 0, mode = "animate") {
+        menu.classList.toggle("is-active", open);
+        trigger.setAttribute("aria-expanded", open ? "true" : "false");
+        menu.inert = !open;
+        gsap.set(menu, { pointerEvents: open ? "auto" : "none" });
+        holdHover(trigger, open); // while open, the trigger keeps its hover look (arrow visible + in place)
+        if (tl) tl.kill();
+        tl = open ? openTimeline(delay) : closeTimeline(mode === "quick");
+        if (mode === "quick") tl.timeScale(1 / SWITCH_CLOSE);
+        if (mode === "instant" || reduceMotion) tl.progress(1);
+        return tl;
+      }
+      function resize() {
+        if (tl && tl.isActive()) return;
+        gsap.set(menu, { top: navBottom() });
+        if (menu.classList.contains("is-active")) {
+          gsap.set(inner,  { height: panelHeight() });
+          gsap.set(ribbon, { height: ribbonOpenHeight(), paddingTop: ribbonPad(), paddingBottom: ribbonPad() });
+        } else {
+          gsap.set(bg, { clearProps: "left,right,maxWidth" });
+          measureClosed();
+        }
+      }
+      const reset = () => {
+        if (tl) tl.kill();
+        menu.classList.remove("is-active");
+        trigger.setAttribute("aria-expanded", "false");
+        holdHover(trigger, false);
+        menu.inert = true;
+        gsap.set([menu, inner, ribbon, bg, fill, content, count, count && count.parentElement, ...links, ...cards, ...cardBoxes, ...cardText, arrowIcon].filter(Boolean), { clearProps: "all" });
+      };
+      const started = () => !!tl && tl.time() > 0; // open: false while it still waits for another menu to collapse
+      return { d, root: d.root, trigger, set, resize, reset, started };
+    });
+    if (!items.length) return;
+    showOnly(items[0].d.menu); // at rest, the first menu's line is the visible one
+
+    // only one dropdown open at a time. Switching: the open one collapses quickly (SWITCH_CLOSE) without its line withdrawal,
+    // then the new one plays its full opening on the line. The blur + CTA stay as they are throughout.
+    let current = null;
+    let collapsing = null, collapseTl = null; // the menu doing that quick collapse
+    const remaining = (t) => (t ? Math.max(0, (t.totalDuration() - t.totalTime()) / t.timeScale()) : 0);
+    function open(item) {
+      if (current === item) return;
+      if (!current) { item.set(true); setShared(true); current = item; return; }
+      const prev = current;
+      current = item;
+      if (prev.started()) {                        // the open menu is showing: collapse it quickly, open the new one once it's down
+        collapseTl = prev.set(false, 0, "quick");
+        collapsing = prev;
+        item.set(true, remaining(collapseTl));
+      } else {                                     // it was still waiting for its turn (a fast second switch): drop it
+        prev.set(false, 0, "instant");
+        if (collapsing === item) { collapsing = collapseTl = null; item.set(true); } // back to the one collapsing: it reopens from where it is
+        else item.set(true, remaining(collapseTl));
+      }
+    }
+    function close(returnFocus) {
+      if (!current) return;
+      const item = current;
+      current = null;
+      if (item.started()) item.set(false);
+      else {                                       // closed mid-switch: the new menu never showed, the collapsing one withdraws its line
+        item.set(false, 0, "instant");
+        if (collapsing) gsap.to(collapsing.d.fill, { scaleX: 0, duration: T_LINE_OUT, ease: EASE_FILL_OUT, delay: remaining(collapseTl) });
+      }
+      collapsing = collapseTl = null;
+      setShared(false);
+      if (returnFocus) item.trigger.focus();
+    }
+    const toggle = (item) => (current === item ? close() : open(item));
+    // a link inside an open menu was clicked: everything jumps straight to its closed state (menu, lime line, blur, CTA),
+    // so the menu is already gone while the next page loads / the page glides to the section
+    function closeNow() {
+      if (!current) return;
+      const item = current;
+      current = null;
+      if (collapseTl) collapseTl.progress(1); // a menu still doing its quick collapse (mid-switch) lands too
+      item.set(false, 0, "instant");
+      resetOtherLines(null); // every lime line empty (a quick collapse leaves its line lime)
+      collapsing = collapseTl = null;
+      setShared(false, true);
+    }
+
+    items.forEach((item) => {
+      on(ac, item.trigger, "click", (e) => { e.preventDefault(); toggle(item); });
+      on(ac, item.d.menu, "click", (e) => { // any link in the open menu (list links, featured card, ribbon links)
+        const a = e.target.closest("a[href]");
+        if (!a || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || a.target === "_blank") return; // new tab/window: the menu stays
+        closeNow();
+      });
+      on(ac, item.trigger, "keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(item); } });
+      on(ac, item.root, "focusout", (e) => { // tabbing out of an open dropdown closes it
+        const to = e.relatedTarget;
+        if (current !== item || !to || item.root.contains(to)) return;
+        if (items.some((o) => o !== item && o.trigger.contains(to))) return;
+        close();
+      });
+    });
+    on(ac, document, "keydown", (e) => { if (e.key === "Escape" && current) close(true); });
+    on(ac, document, "click", (e) => {
+      if (current && !current.root.contains(e.target) && !items.some((i) => i.trigger.contains(e.target))) close();
+    });
+    on(ac, window, "resize", () => items.forEach((i) => i.resize()));
+
+    // scroll collapse on desktop: the CTA wipes up, the top-level links + dropdown triggers wipe out to the right as one row (never their
+    // li, which holds the fixed menus; never the social links inside the menus), and the lines under the nav draw back to the left
+    const topLinks = navLinks.filter((a) => !a.closest(".nav-dropdown_menu"));
+    const col = buildCollapse([ctaWrap], () => close(), dds.flatMap((d) => [d.bg, d.inner]), [...topLinks, ...dds.map((d) => d.trigger)]);
+    collapseImpl = col.impl; blockCollapse = null;
+    if (collapsed) col.impl(true, true);
+
+    return () => { // leaving desktop: remove everything this mode added
+      ac.abort();
+      if (sharedTl) sharedTl.kill();
+      items.forEach((i) => i.reset());
+      if (cta) cta.inert = false;
+      gsap.set([overlay, ctaWrap, cta].filter(Boolean), { clearProps: "all" });
+      col.cleanup();
+      setMenuOpen(false);
+      collapseImpl = null;
+    };
+  });
+
+  // ======================= TABLET + MOBILE (991px and down) =======================
+  // the open hamburger panel is full screen (CSS in the nav embed); the ribbon is stuck to its bottom,
+  // and each submenu covers the whole panel, sliding in from the right (only the top bar stays above it)
+  mm.add("(max-width: 991px)", () => {
+    if (!navList) return;
+    const ac = new AbortController();
+    const rows = [...navList.children];
+    let sub = null;   // the open submenu
+    let subTl = null;
+
+    // submenus wait off-canvas on the right (CSS: translateX(100%)), hidden from clicks + screen readers
+    dds.forEach((d) => { gsap.set(d.menu, { xPercent: 100, x: 0, visibility: "hidden", pointerEvents: "none" }); d.menu.inert = true; });
+    if (mRibbonFill) gsap.set(mRibbonFill, { scaleX: 0 });
+
+    // while a submenu is open, the rest of the main list is unreachable (not the submenu's own li: it holds the submenu)
+    const setRowsInert = (d, v) => { rows.forEach((li) => { if (li !== d.root) li.inert = v; }); d.trigger.inert = v; };
+    // top bar: Back replaces the logo while a submenu is open
+    const showBack = (v) => { if (back) gsap.set(back, { display: v ? "flex" : "none" }); if (navIndex) gsap.set(navIndex, { display: v ? "none" : "" }); };
+
+    function openSub(d, viaKeyboard) {
+      if (sub === d) return;
+      if (sub) closeSub(true);
+      sub = d;
+      d.trigger.setAttribute("aria-expanded", "true");
+      d.menu.inert = false;
+      setRowsInert(d, true);
+      showBack(true);
+      d.menu.scrollTop = 0; // always start at the top of the submenu
+      if (subTl) subTl.kill();
+      subTl = gsap.timeline({ onComplete: () => { if (viaKeyboard && d.links[0]) d.links[0].focus(); } })
+        .set(d.menu, { visibility: "visible", pointerEvents: "auto" }, 0)
+        .to(d.menu, { xPercent: 0, duration: T_SUB, ease: EASE_MENU }, 0)                                     // submenu slides in from the right
+        .fromTo(d.links, { x: "1.5rem" }, { x: 0, duration: 0.6, ease: EASE_CONTENT, stagger: STAGGER }, 0.15) // links follow, one after another
+        .fromTo(d.cards, { clipPath: CARD_CLIP }, { clipPath: "inset(0% 0% 0% 0%)", duration: T_SUB, ease: EASE_LINKS }, 0.15);
+      if (reduceMotion) subTl.progress(1);
+    }
+    function closeSub(instant, focusTrigger) {
+      if (!sub) return;
+      const d = sub;
+      sub = null;
+      d.trigger.setAttribute("aria-expanded", "false");
+      d.menu.inert = true;
+      setRowsInert(d, false);
+      showBack(false);
+      if (subTl) subTl.kill();
+      subTl = gsap.timeline({ onComplete: () => gsap.set(d.menu, { visibility: "hidden", pointerEvents: "none" }) })
+        .to(d.menu, { xPercent: 100, duration: T_SUB, ease: EASE_MENU }, 0);
+      if (instant || reduceMotion) subTl.progress(1);
+      if (focusTrigger) d.trigger.focus();
+    }
+
+    // hamburger panel opening: rows slide in one after another, the ribbon fills, its links drop in
+    function playMenuIn() {
+      const t = gsap.timeline()
+        .fromTo(rows, { x: "2rem" }, { x: 0, duration: 0.6, ease: EASE_CONTENT, stagger: STAGGER, clearProps: "transform" }, 0.1);
+      if (mRibbonFill) t.fromTo(mRibbonFill, { scaleX: 0 }, { scaleX: 1, duration: M_FILL, ease: EASE_FILL_IN }, 0.15);
+      if (mRibbonLinks.length) t.fromTo(mRibbonLinks, { yPercent: -150 }, { yPercent: 0, duration: M_CONTENT, ease: EASE_CONTENT, stagger: 0.03 }, 0.15 + M_FILL);
+      if (reduceMotion) t.progress(1);
+    }
+    let wasOpen = !!burger && burger.classList.contains("w--open");
+    let resetCall;
+    const mo = new MutationObserver(() => {
+      const isOpen = burger.classList.contains("w--open");
+      if (isOpen === wasOpen) return;
+      wasOpen = isOpen;
+      setMenuOpen(isOpen); // panel open: the bar shows its Dark background
+      if (resetCall) resetCall.kill();
+      if (window.lenis) isOpen ? window.lenis.stop() : window.lenis.start(); // page behind the open panel doesn't scroll
+      if (isOpen) playMenuIn();
+      // closing: once the panel has slid away, quietly go back to the main list for next time
+      else resetCall = gsap.delayedCall(0.5, () => closeSub(true));
+    });
+    if (burger) mo.observe(burger, { attributes: true, attributeFilter: ["class"] });
+
+    dds.forEach((d) => {
+      on(ac, d.trigger, "click", (e) => { e.preventDefault(); sub === d ? closeSub(false) : openSub(d, false); });
+      on(ac, d.trigger, "keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); sub === d ? closeSub(false) : openSub(d, true); }
+      });
+    });
+    // stopPropagation: Back sits outside Webflow's .w-nav-menu, so Webflow would treat the click as "outside" and close the whole nav
+    on(ac, back, "click", (e) => { e.preventDefault(); e.stopPropagation(); closeSub(false, true); });
+    on(ac, document, "keydown", (e) => { if (e.key === "Escape" && sub) closeSub(false, true); });
+
+    // scroll collapse on mobile: hamburger + CTA wipe away; never while the panel is open
+    const col = buildCollapse([burger, ctaWrap], null);
+    collapseImpl = col.impl;
+    blockCollapse = () => !!burger && burger.classList.contains("w--open");
+    if (collapsed) col.impl(true, true);
+
+    return () => { // leaving tablet/mobile: remove everything this mode added
+      ac.abort();
+      mo.disconnect();
+      if (subTl) subTl.kill();
+      if (resetCall) resetCall.kill();
+      if (window.lenis) window.lenis.start();
+      rows.forEach((li) => (li.inert = false));
+      dds.forEach((d) => { d.trigger.inert = false; d.menu.inert = true; d.trigger.setAttribute("aria-expanded", "false"); });
+      sub = null;
+      gsap.set([...dds.map((d) => d.menu), ...dds.flatMap((d) => [...d.links, ...d.cards]), back, navIndex, mRibbonFill, ...mRibbonLinks, ...rows].filter(Boolean), { clearProps: "all" });
+      col.cleanup();
+      setMenuOpen(false);
+      collapseImpl = null; blockCollapse = null;
+    };
+  });
+});
+</script>
+
+<!-- Hard reset (CN-18): reload the page when the viewport width crosses the desktop / tablet breakpoint (992px) in either direction,
+     so every script (nav, Lenis, ScrollTrigger, section intros) starts clean in the new layout.
+     Debounced, and only fires on a real width crossing: height-only changes (mobile URL bar, on-screen keyboard) never match. -->
+<script>
+(function () {
+  var mq = window.matchMedia("(max-width: 991px)"); // same breakpoint as the nav script (Webflow tablet)
+  var wasMobile = mq.matches;
+  var DEBOUNCE = 300; // ms after the last resize event
+  var timer;
+  function check() {
+    clearTimeout(timer);
+    timer = setTimeout(function () {
+      if (mq.matches !== wasMobile) location.reload();
+    }, DEBOUNCE);
+  }
+  if (mq.addEventListener) mq.addEventListener("change", check); else mq.addListener(check);
+})();
+</script><!-- Empty TOC = hide EVERY dev-target="table" (a second, tablet / mobile TOC is covered too).
+     1) no H2-H6 in the article: hidden straight away (no flash).
+     2) headings, but Finsweet built no links (e.g. only H3s: Finsweet needs an H2 to start the list): hidden once Finsweet is done. -->
+<script>
+  (() => {
+    const richText = document.querySelector('.article-rt');
+    if (!richText) return;
+    const hideAll = () => document.querySelectorAll('[dev-target="table"]').forEach((el) => { el.style.display = 'none'; });
+    if (!richText.querySelector('h2, h3, h4, h5, h6')) { hideAll(); return; }
+    const check = () => {
+      const links = [...document.querySelectorAll('.insight-toc_list:not([data-toc-mirror]) a')]
+        .filter((a) => /^#.+/.test(a.getAttribute('href') || ''));
+      if (!links.length) hideAll();
+    };
+    window.FinsweetAttributes = window.FinsweetAttributes || [];
+    window.FinsweetAttributes.push(['toc', () => requestAnimationFrame(check)]);
+  })();
+</script>
+<script src="https://marketo.use1-marketplace-1p-apps-prod-red.if.webflow.services/static/v1.5.1/loader.js" type="text/javascript" async="" defer=""></script><script src="https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578%2F689e5ba67671442434f3ca35%2F6b046c5471a22f8080d1f15f%2Fimageparallax-1.2.0.js" type="text/javascript"></script><script src="https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578%2F689e5ba67671442434f3ca35%2F6b059122dc71c124ec13cd01%2Fcopytoast-1.2.0.js" type="text/javascript"></script></body></html>
