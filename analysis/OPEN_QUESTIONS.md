@@ -17,10 +17,10 @@ Open questions must be testable. Do not silently convert an unresolved issue int
 ### Q-CAN-SG-002 — What transaction evidence underlies the CIP-0115 USDCV/EURCV milestone approval?
 - **Project / area:** Canton, SG Forge stablecoin activity.
 - **Why it matters:** CIP-0115 Deliverable 5 requires a production Canton Mainnet transaction of at least USD 10m.
-- **Known:** The 9 Dec Tokenomics Outcomes indexed excerpt records CIP-0115 approval language and a weight-1 release request related to SG Forge USDCV/EURCV deployment.
-- **Unknown:** Transaction hash, value, participants, exact evidence reviewed and whether the indexed outcome explicitly identifies Deliverable 5.
-- **Evidence checked:** CAN-SG-TOKENOMICS-OUTCOME-001; CAN-SG-CIP-0115-001.
-- **Next step:** Obtain full message text or Tokenomics announcement archive, then find a public transaction/official record.
+- **Known:** The 9 Dec Tokenomics Outcomes indexed notice places CIP-0115 under milestones reviewed and approved complete and records a weight-1 release request for SG Forge USDCV/EURCV deployment. A separate expanded view of the official group's message index exposes two Canton MainNet partyIDs labelled with 71% and 29% rate splits, plus lock/reward partyIDs. These are official notice/index details, not independent transfer observations.
+- **Unknown:** Transaction hash, transfer record, notional/value, specific transaction participants and evidence reviewed by Tokenomics. The indexed material does not establish that a production transaction of at least USD 10m occurred or independently confirm that Deliverable 5's transaction criterion was satisfied.
+- **Evidence checked:** CAN-SG-TOKENOMICS-OUTCOME-001; CIP-0115; SRC-CAN-011.
+- **Next step:** Obtain a durable copy of the full message, then match the listed MainNet partyIDs to transaction-level records and verify the transaction value against Deliverable 5.
 - **Priority:** High. **Status:** Open.
 
 ### Q-CAN-SG-003 — Have SG's agency and principal repo milestones been completed?
@@ -98,7 +98,7 @@ The migration does not close or downgrade any open question.
 - **Resolution:** **RESOLVED NARROWLY — report-identified SBC / Mainnet identity established.**
 - **Known:** The DZ BANK report lists SBC `0x266F10C81500A5412160fDf9959F9c7D93268E94`. The researcher-recorded historical RPC capture reports `chainId=0x1` and code at that exact address at block `0x19359a5`. A linked transfer-ID event/receipt sequence was recorded in ONCHAIN-002–004, including `TransferKeyReleased(success=true)` and `TokenClaimed`.
 - **Still unknown:** The dynamic `isin()` and other bond getter values were not resolved. The available evidence does not prove that the captured transfer ID is the specific eWpG bond issuance described in the report. No Pontes Direct RTGS Payment-XvP export, Correlation ID, T2 `Completed` record, settlement timestamp or deal-specific legal-finality evidence was captured.
-- **Disposition:** Do not state that the NRW.BANK asset contract lacks a Mainnet identity check. Keep specific bond attribution, Pontes cash-leg settlement and legal finality open under Q-W2-001 and Q-CROSS-PONTES-001. Raw ONCHAIN-002–007 folders still need to be imported into this branch.
+- **Disposition:** Do not state that the NRW.BANK asset contract lacks a Mainnet identity check. The ONCHAIN-002–007 raw folders are committed in `54820fe` (145 files); the Mainnet identity question is resolved narrowly. Keep specific bond attribution, Pontes cash-leg settlement and legal finality open under Q-W2-001 and Q-CROSS-PONTES-001.
 - **Evidence checked:** ETH-NRWBANK-PONTES-001; ETH-NRWBANK-ONCHAIN-002 through ETH-NRWBANK-ONCHAIN-007; SRC-ETH-010.
 - **Priority:** Medium. **Status:** Resolved narrowly; broader DvP and legal questions remain open.
 

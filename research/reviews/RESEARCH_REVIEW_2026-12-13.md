@@ -66,3 +66,15 @@ No finding classification was upgraded as a result of this review.
 ## Review verdict
 
 **Content corrections applied; not yet ready for PR promotion or merge.** The research structure and source traceability are improved, but raw-evidence migration, security classification, independent on-chain verification and open banking/legal questions remain outstanding.
+
+
+## Post-review update — 13 December 2026
+
+This addendum records changes made after the original content review above. It does not rewrite the historical review observations or upgrade any finding beyond the evidence described here.
+
+1. **NRW.BANK raw evidence import completed.** Commit `54820fe` added the six ONCHAIN-002–007 folders (145 files) to the research branch. The six per-folder SHA-256 manifests passed in the integration worktree before commit, and the remote Git tree was checked for all 145 blobs. A fresh-checkout checksum rerun remains recommended before publication.
+2. **Narrow Ethereum Mainnet observation now established.** The captured records report `chainId=0x1`, code at the report-identified SBC address at historical block `0x19359a5`, and a linked asset-transfer event/receipt sequence. This establishes the report-identified contract's Mainnet identity and observed activity at that address within the capture's scope. It does not prove that the transfer ID is the report's specific eWpG bond issuance, the Pontes cash leg, successful DvP or legal finality. Q-ETH-NRW-001 is therefore resolved narrowly; Q-W2-001 and Q-CROSS-PONTES-001 remain open.
+3. **Additional indexed SG Tokenomics detail.** An expanded view of the official Tokenomics message index exposes the 9 Dec CIP-0115 / SG Forge USDCV-EURCV weight-1 release request and two Canton MainNet partyIDs with 71%/29% rate labels, plus lock/reward partyIDs. The direct topic page remains inaccessible to this review. No transaction hash, notional or transaction proof is exposed; Deliverable 5's qualifying >=USD 10m transaction remains unverified. See `SRC-CAN-011`, `CAN-SG-TOKENOMICS-OUTCOME-001` and `Q-CAN-SG-002`.
+4. **Current register checkpoint:** the repository now records 40 source IDs, 24 evidence records and 20 findings. The 9 Dec Tokenomics item remains an indexed official notice, not transaction-level proof. The original `ETH-JPMD-001/stdout.txt` remains withheld pending security classification.
+
+The original review verdict that the full comparison is not ready for promotion remains applicable: legal finality, like-for-like workflow evidence, SG transaction identity, production deployment controls and Rayls CTS/key-access boundaries are still unresolved.

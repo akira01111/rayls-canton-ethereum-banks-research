@@ -29,7 +29,7 @@
 | CAN-SG-CIP-0115-001 | Approved CIP-0115 proposal text | FND-CAN-SG-CIP-0115-001 | Verifies proposal criteria only. Deliverables 1, 3 and 5 are separate; proposal text is not completion proof. |
 | CAN-SG-CANTONNEWS-001 | CantonNews secondary report | FND-CAN-SG-COLLATERAL-DUPLICATE-001 | Context for an earlier July milestone. Exact URL must be restored; duplicate status stays UNKNOWN. |
 | CAN-SG-INDEXED-PDF-001 | Observation note from indexed SG PDF text, pages 1–2 | FND-CAN-SG-COLLATERAL-001; FND-CAN-SG-COLLATERAL-DUPLICATE-001 | Supports what the official indexed text stated. It is not the original PDF and does not independently prove the transaction. |
-| CAN-SG-TOKENOMICS-OUTCOME-001 | Indexed Tokenomics Outcomes excerpt, 9 Dec 2026 | FND-CAN-SG-CIP-0115-002 | Records approval language and weight-1 release request related to SG Forge USDCV/EURCV deployment. Direct page inaccessible; excerpt contains no transaction hash/value. Not evidence of collateral or repo completion. |
+| CAN-SG-TOKENOMICS-OUTCOME-001 | Indexed official Tokenomics Outcomes material, 9 Dec 2026 | FND-CAN-SG-CIP-0115-002 | The excerpt records CIP-0115 approval language and a weight-1 release request for SG Forge USDCV/EURCV deployment. The expanded official message index additionally exposes two Canton MainNet partyIDs labelled with 71%/29% rates plus lock/reward partyIDs. This is evidence of what the official indexed notice lists, not a transaction observation: no transaction hash, notional or transfer proof is exposed, and the >=USD 10m Deliverable 5 criterion remains unverified. |
 
 ## Auxiliary RPC and tooling records — do not promote as protocol findings
 
