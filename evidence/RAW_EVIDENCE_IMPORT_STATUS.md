@@ -3,7 +3,7 @@
 **Checked:** 13 December 2026
 **Transfer archive:** `research-workspace-transfer-2026-12-12.tar.gz`
 **Archive SHA-256:** `dcbfe87eefd5b636aec7c56a41c4e70cacceefed6d1bf4d47b7af0377bbf680e`
-**Disposition:** Workflow 1–2 import committed to `research/structured-findings-2026-12-13` in commit `e41d64c3602394f7bca1854ea153c09cf4a062cd`; the separate NRW.BANK ONCHAIN-002–007 import remains pending.
+**Disposition:** Workflow 1–2 import committed to `research/structured-findings-2026-12-13` in commit `e41d64c3602394f7bca1854ea153c09cf4a062cd`; the separate NRW.BANK ONCHAIN-002–007 import is committed in commit `54820fe` (145 files across six folders).
 
 ## Result
 
@@ -40,10 +40,10 @@ This is a focused repository-sensitivity screen, not a formal penetration test, 
 
 ## Separate NRW.BANK ONCHAIN capture status — 13 December 2026
 
-Six additional researcher-generated capture directories (`ETH-NRWBANK-ONCHAIN-002` through `ETH-NRWBANK-ONCHAIN-007`) were created in the Codespaces workspace. The terminal output supplied for this review shows all six per-folder `SHA256SUMS.txt` checks passing after copy into the Codespaces integration worktree. **The raw folders and manifests are still not present in this remote Git branch.** This review did not receive the actual capture files and therefore could not re-run those checks from the remote branch. Import the original folders unchanged and revalidate from the branch worktree before claiming full repository reproducibility. ONCHAIN-005 is a failed/partial `web3_sha3` attempt and must remain labelled as such.
+Six additional researcher-generated capture directories (`ETH-NRWBANK-ONCHAIN-002` through `ETH-NRWBANK-ONCHAIN-007`) were copied unchanged into the integration worktree and committed to this branch in commit `54820fe`. The commit contains 145 files: ONCHAIN-002 (6), ONCHAIN-003 (46), ONCHAIN-004 (26), ONCHAIN-005 (8), ONCHAIN-006 (8), and ONCHAIN-007 (51). All six per-folder `SHA256SUMS.txt` checks passed in the Codespaces integration worktree before commit. The remote Git tree was subsequently inspected and confirmed all 145 blobs across the six expected folders; a fresh-checkout checksum rerun is still recommended before publication. ONCHAIN-005 is a failed/partial `web3_sha3` attempt and must remain labelled as such.
 
 ## Integrity interpretation
 
 SHA-256 matches establish byte integrity against the supplied manifest. They do not prove the truth of a source claim, execution of a transaction, or production deployment behavior. Raw records in the payload are copied byte-for-byte; no stdout/source file was rewritten, truncated, or redacted.
 
-The Workflow 1–2 payload described above is already committed to `research/structured-findings-2026-12-13` in commit `e41d64c3602394f7bca1854ea153c09cf4a062cd`. The original `ETH-JPMD-001/stdout.txt` remains withheld. The separate ONCHAIN-002–007 folders are not committed; once copied into the branch worktree, verify their own per-folder manifests before staging.
+The Workflow 1–2 payload described above is already committed to `research/structured-findings-2026-12-13` in commit `e41d64c3602394f7bca1854ea153c09cf4a062cd`. The original `ETH-JPMD-001/stdout.txt` remains withheld. The separate ONCHAIN-002–007 folders are committed in `54820fe`; their manifests passed before commit and their presence was verified in the remote Git tree. Re-run the manifests from a fresh branch checkout before publication or independent re-performance.

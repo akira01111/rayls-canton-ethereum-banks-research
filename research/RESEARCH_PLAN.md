@@ -65,14 +65,14 @@ A proposal milestone, press release or successful command is not independent tra
 - Findings Log: 20 adjudicated findings, each with a separate platform/component-specific detail file.
 - Evidence Register: 24 records (20 research-related + 2 historical RPC + 2 tooling tests), including W3-PRIMARY-DOCS-001 and six NRW.BANK ONCHAIN capture records (002–007).
 - Workflow 1–2 raw evidence: 10 complete directories and a partial ETH-JPMD directory are included from the reviewed 11-directory transfer archive; original ETH-JPMD stdout remains withheld.
-- NRW.BANK ONCHAIN-002–007: six raw capture folders were copied into the Codespaces integration worktree and their per-folder SHA-256 manifests passed there according to the recorded terminal output. They are not yet in the remote branch and have not been revalidated from the repository branch itself; ONCHAIN-005 remains failed/partial provenance.
+- NRW.BANK ONCHAIN-002–007: six raw capture folders are committed in branch `research/structured-findings-2026-12-13` at `54820fe` (145 files total). All six per-folder SHA-256 manifests passed before commit; the remote Git tree confirms all six folders and 145 blobs. Re-run the manifests from a fresh branch checkout before publication. ONCHAIN-005 remains failed/partial provenance.
 - Comparison Matrix: Workflow 1–2 and Workflow 3 documentation findings recorded; 13 dimensions remain partially open.
 - Rayls remains the third architectural reference; its components are distinct.
 - Independent bank-workflow on-chain observation: established narrowly for the NRW.BANK SBC address / captured asset-transfer sequence on Ethereum Mainnet; no individual Pontes cash-settlement record or legal-finality proof.
 
 ## 6. Immediate work sequence
 
-1. Obtain the six original NRW.BANK ONCHAIN-002–007 raw folders from the Codespaces worktree, import them unchanged into the research branch, then run each per-folder SHA-256 manifest from the branch worktree. Preserve ONCHAIN-005 as failed/partial provenance.
+1. **COMPLETE — raw evidence import:** six NRW.BANK ONCHAIN-002–007 folders were committed unchanged to the research branch in `54820fe` (145 files); all six per-folder SHA-256 manifests passed before commit and remote tree presence was verified. Re-run the manifests from a fresh branch checkout before publication. Preserve ONCHAIN-005 as failed/partial provenance.
 2. Keep the original ETH-JPMD stdout excluded until the two client-side key-like configuration fields are classified by the source owner or a competent security review.
 3. Obtain the full 9 Dec Tokenomics outcome message; the current evidence remains an indexed excerpt.
 4. Resolve whether the 2 Nov SG collateral announcement is the same underlying transaction as CIP-0115 Milestone #1; do not double-count without a transaction ID or explicit confirmation.
