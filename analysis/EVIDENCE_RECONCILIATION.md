@@ -8,7 +8,7 @@
 - Eight primary Workflow 1–2 source captures were recorded on 11 December 2026.
 - Two legacy RPC snapshots and two capture-helper smoke tests were captured on 9 December 2026. These are indexed separately and do not support the adjudicated bank-workflow findings.
 - Three SG-specific evidence records were recorded on 12 December 2026.
-- One additional Tokenomics Outcomes notice excerpt was reviewed during this repair on 12 December 2026.
+- One additional Tokenomics Outcomes notice excerpt was reviewed during this repair on 12 December 2026. The 30 September and 21 October official Tokenomics notices are now separately indexed as SRC-CAN-014 and SRC-CAN-015; both refer to the same CIP-0115 Milestone #1 and its Canton Coin allocation review, not two collateral transactions.
 - The Evidence Register now indexes 24 records in total: 20 research-related records (including the Workflow 3 documentation-review note and the ECB Pontes roadmap note) plus two legacy RPC snapshots and two tooling smoke tests. The original crosswalk below covers the 12 Workflow 1–2 records; Workflow 3 is recorded separately below.
 - The four 9 Dec auxiliary evidence sets (two legacy RPC snapshots and two tooling smoke tests) have been imported into this branch. Their metadata parsed, all stdout/stderr SHA-256 values matched, and all four stderr files were empty.
 - The reviewed 27-file import payload contains 10 complete Workflow 1–2 evidence directories and a partial ETH-JPMD-001 directory (metadata and empty stderr only). All original archive hashes were recalculated and matched; ETH-JPMD stdout remains held pending sensitivity classification.
@@ -52,7 +52,7 @@ The 2 November SG press release reports a USD 10m collateral-acceptance transact
 
 ## NRW.BANK Ethereum Mainnet capture reconciliation — 13 December 2026
 
-The following six ONCHAIN records were generated in the research Codespaces workspace. The terminal transcript available for this integration records the RPC outcomes, derived event report and selected content hashes. The raw request/response folders and their manifests have **not yet been mirrored into this branch**; the derived note is therefore a curated summary, not a substitute for the raw artifacts.
+The following six ONCHAIN records were generated in the research Codespaces workspace. The supplied terminal log reports that all six raw folders were copied into the integration worktree and each per-folder SHA-256 manifest passed. However, these raw request/response folders have **not yet been mirrored into the remote branch**; the derived note is therefore a curated summary, not a substitute for the raw artifacts.
 
 | Evidence ID | Captured observation | Current disposition |
 |---|---|---|

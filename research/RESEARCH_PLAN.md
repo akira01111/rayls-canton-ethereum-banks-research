@@ -61,26 +61,25 @@ A proposal milestone, press release or successful command is not independent tra
 - Workflow 1: partially adjudicated at source/document level; legal finality, liquidity/default arrangements, transaction-level evidence, and matched interbank comparison remain open.
 - Workflow 2: partially adjudicated at source/document level with an additional independent observation of the report-identified NRW.BANK SBC and captured asset-transfer sequence on Ethereum Mainnet; the Pontes cash leg, dynamic bond identifiers and legal finality remain unverified. SG collateral, repo and stablecoin milestones remain separate.
 - Workflow 3: first-pass official-document adjudication recorded; production Daml settings, regulator access, Rayls CTS key custody/ACLs, and independent transaction checks remain open.
-- Source Register: 38 source IDs.
+- Source Register: 40 source IDs.
 - Findings Log: 20 adjudicated findings, each with a separate platform/component-specific detail file.
 - Evidence Register: 24 records (20 research-related + 2 historical RPC + 2 tooling tests), including W3-PRIMARY-DOCS-001 and six NRW.BANK ONCHAIN capture records (002–007).
 - Workflow 1–2 raw evidence: 10 complete directories and a partial ETH-JPMD directory are included from the reviewed 11-directory transfer archive; original ETH-JPMD stdout remains withheld.
-- NRW.BANK ONCHAIN-002–007: six local capture records support the new Mainnet asset-contract observation, but their raw request/response folders have not yet been imported to this branch.
+- NRW.BANK ONCHAIN-002–007: six raw capture folders were copied into the Codespaces integration worktree and their per-folder SHA-256 manifests passed there according to the recorded terminal output. They are not yet in the remote branch and have not been revalidated from the repository branch itself; ONCHAIN-005 remains failed/partial provenance.
 - Comparison Matrix: Workflow 1–2 and Workflow 3 documentation findings recorded; 13 dimensions remain partially open.
 - Rayls remains the third architectural reference; its components are distinct.
 - Independent bank-workflow on-chain observation: established narrowly for the NRW.BANK SBC address / captured asset-transfer sequence on Ethereum Mainnet; no individual Pontes cash-settlement record or legal-finality proof.
 
 ## 6. Immediate work sequence
 
-1. Complete sensitivity review of the ETH-JPMD HTML capture before importing its stdout; then import the remaining raw evidence directories from the transfer archive in a separately validated change.
-2. Restore exact CantonNews URL and archive the full Tokenomics outcome notice.
-3. Resolve whether the July and November SG disclosures refer to one or two collateral transactions.
-4. Search for completion evidence for SG agency/principal repo deliverables separately from the stablecoin milestone.
-5. Begin Workflow 3 with Canton, Ethereum Mainnet and clearly scoped Rayls components.
-6. Complete the 13 technical dimensions from evidence.
-7. Adjudicate workflow fit, dependencies and counterarguments.
-8. Draft and fact-check the long-form article; verify bounty deadline/submission requirements at that time.
-9. Record actual publication links only after publication.
+1. Obtain the six original NRW.BANK ONCHAIN-002–007 raw folders from the Codespaces worktree, import them unchanged into the research branch, then run each per-folder SHA-256 manifest from the branch worktree. Preserve ONCHAIN-005 as failed/partial provenance.
+2. Keep the original ETH-JPMD stdout excluded until the two client-side key-like configuration fields are classified by the source owner or a competent security review.
+3. Obtain the full 9 Dec Tokenomics outcome message; the current evidence remains an indexed excerpt.
+4. Resolve whether the 2 Nov SG collateral announcement is the same underlying transaction as CIP-0115 Milestone #1; do not double-count without a transaction ID or explicit confirmation.
+5. Search for completion evidence for SG agency/principal repo deliverables separately from the stablecoin milestone.
+6. Continue only evidence-led closure of the open Workflow 1–3 questions and remaining TBD dimensions; do not repeat successful RPC calls or infer production behavior.
+7. Complete the final claim/source pass and bounty listing verification before submission. The long-form article draft is intentionally kept outside this repository per the current project instruction.
+8. Record actual publication links only after explicit approval and actual publication.
 
 ## 7. Editorial rules
 
@@ -106,4 +105,4 @@ Never edit raw evidence to fit a conclusion; a hash proves byte integrity, not f
 
 ## 9. Content review corrections — 13 December 2026
 
-The 19 existing finding records were reviewed against their source/evidence indices. The seven Workflow 3/cross-cutting notes now state their direct observations. Canton audit access includes both relevant Canton privacy/AppDev source IDs. SG's collateral announcement is not treated as proof of Mainnet execution. The NRW.BANK/DZ BANK Ethereum transaction remains an issuer-reported public Ethereum example pending chain-level identification. Pontes' current T2 RTGS finality is distinguished from the mid-2027 Eurosystem DLT finality roadmap. See `research/reviews/RESEARCH_REVIEW_2026-12-13.md`.
+The 20 existing finding records were reviewed against their source/evidence indices. The seven Workflow 3/cross-cutting notes now state their direct observations. Canton audit access includes both relevant Canton privacy/AppDev source IDs. SG's collateral announcement is not treated as proof of Mainnet execution. The NRW.BANK/DZ BANK Ethereum transaction remains an issuer-reported public Ethereum example pending chain-level identification. Pontes' current T2 RTGS finality is distinguished from the mid-2027 Eurosystem DLT finality roadmap. See `research/reviews/RESEARCH_REVIEW_2026-12-13.md`.

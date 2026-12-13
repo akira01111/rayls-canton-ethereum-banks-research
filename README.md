@@ -26,7 +26,7 @@ Rayls is examined through distinct components: Rayls Sovereign, Rayls Private Ne
 
 | Register | Current count / status |
 |---|---|
-| Source Register | **38 source IDs** |
+| Source Register | **40 source IDs** |
 | Adjudicated Findings | **20 findings**, with one detailed file per finding |
 | Evidence Register | **24 records**: 20 research-related, 2 historical RPC snapshots, 2 tooling smoke tests |
 | Workflow 1 | Partially adjudicated at source/document level |
@@ -34,7 +34,7 @@ Rayls is examined through distinct components: Rayls Sovereign, Rayls Private Ne
 | Workflow 3 | First-pass documentation adjudication; production and independent checks remain open |
 | Independent banking-workflow transaction observation | Established narrowly for the report-identified NRW.BANK SBC and captured asset-transfer sequence on Ethereum Mainnet; Pontes cash settlement and legal finality remain unverified |
 
-The Workflow 1–2 transfer archive contained 11 evidence directories; the reviewed import brought 10 complete directories and a partial ETH-JPMD directory (metadata and empty stderr only) into this branch, while its original stdout remains withheld pending sensitivity classification. Six further NRW.BANK ONCHAIN captures (002–007) were recorded in the local Codespaces workspace and are summarized in a derived note, but their raw folders are not yet present in this branch. See [raw evidence import status](evidence/RAW_EVIDENCE_IMPORT_STATUS.md). A hash match proves byte integrity, not the truth of an institutional claim.
+The Workflow 1–2 transfer archive contained 11 evidence directories. The import is in this branch (commit `e41d64c`): 10 complete directories plus the partial ETH-JPMD directory containing metadata and empty stderr; the original JPMD stdout remains withheld pending sensitivity review. The separate NRW.BANK ONCHAIN-002–007 folders have been copied and checksum-validated in the Codespaces integration worktree according to the terminal log, but are not yet in this branch. The 30 September and 21 October Tokenomics notices refer to the same CIP-0115 collateral milestone; whether the 2 November SG announcement describes that same underlying transaction remains unresolved. See [raw evidence import status](evidence/RAW_EVIDENCE_IMPORT_STATUS.md). A hash match proves byte integrity, not the truth of an institutional claim.
 
 ## Evidence and research method
 

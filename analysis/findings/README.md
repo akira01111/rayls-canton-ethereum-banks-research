@@ -13,6 +13,6 @@ Every note contains a research question, claim, scope, evidence, observation, fi
 
 ## Record counts
 - 20 adjudicated findings.
-- 38 registered source IDs.
+- 40 registered source IDs.
 - 24 evidence-register records (20 research-related, 2 historical RPC snapshots, 2 tooling smoke tests); six NRW.BANK ONCHAIN capture records are indexed but their raw files remain local-only.
-- The 11 Workflow 1–2 raw capture directories were validated in the supplied transfer archive but are not included in this branch; see [Raw Evidence Import Status](../../evidence/RAW_EVIDENCE_IMPORT_STATUS.md).
+- The Workflow 1–2 payload is included in this branch as 10 complete directories plus the partial ETH-JPMD record; the original JPMD stdout is withheld. The separate NRW.BANK ONCHAIN-002–007 raw folders are still local to the Codespaces worktree and are not in this branch; checksum success is recorded in the user-provided terminal log. See [Raw Evidence Import Status](../../evidence/RAW_EVIDENCE_IMPORT_STATUS.md).
