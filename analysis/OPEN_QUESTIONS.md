@@ -91,14 +91,16 @@ Close a question only when the evidence and scope are explicit. Link any resulti
 The migration does not close or downgrade any open question.
 
 
-### Q-ETH-NRW-001 — Can the NRW.BANK / DZ BANK public Ethereum transaction be independently identified on Mainnet?
+### Q-ETH-NRW-001 — Can the NRW.BANK / DZ BANK report-identified SBC be independently identified on Ethereum Mainnet?
+
 - **Project / area:** Ethereum, NRW.BANK tokenized eWpG bond.
-- **Why it matters:** The issuer describes a public Ethereum transaction, but the research has not independently inspected a transaction hash, chain ID or contract address.
-- **Known:** DZ BANK's 17 Nov 2026 announcement describes a market-neutral public blockchain Ethereum asset leg and Pontes central-bank-money cash settlement using DvP.
-- **Unknown:** Transaction hash, contract address, chain ID, block and independently verifiable connection to Ethereum Mainnet.
-- **Next step:** Inspect the linked transaction report for a transaction/contract locator; if none is published, seek a direct issuer or participant record. Do not infer Mainnet execution solely from the press-release wording.
-- **Evidence checked:** ETH-NRWBANK-PONTES-001; SRC-ETH-010.
-- **Priority:** Medium. **Status:** Open.
+- **Why it matters:** The official report describes a public Ethereum asset leg; the research needed to match its named contract to Mainnet and inspect related activity.
+- **Resolution:** **RESOLVED NARROWLY — report-identified SBC / Mainnet identity established.**
+- **Known:** The DZ BANK report lists SBC `0x266F10C81500A5412160fDf9959F9c7D93268E94`. The researcher-recorded historical RPC capture reports `chainId=0x1` and code at that exact address at block `0x19359a5`. A linked transfer-ID event/receipt sequence was recorded in ONCHAIN-002–004, including `TransferKeyReleased(success=true)` and `TokenClaimed`.
+- **Still unknown:** The dynamic `isin()` and other bond getter values were not resolved. The available evidence does not prove that the captured transfer ID is the specific eWpG bond issuance described in the report. No Pontes Direct RTGS Payment-XvP export, Correlation ID, T2 `Completed` record, settlement timestamp or deal-specific legal-finality evidence was captured.
+- **Disposition:** Do not state that the NRW.BANK asset contract lacks a Mainnet identity check. Keep specific bond attribution, Pontes cash-leg settlement and legal finality open under Q-W2-001 and Q-CROSS-PONTES-001. Raw ONCHAIN-002–007 folders still need to be imported into this branch.
+- **Evidence checked:** ETH-NRWBANK-PONTES-001; ETH-NRWBANK-ONCHAIN-002 through ETH-NRWBANK-ONCHAIN-007; SRC-ETH-010.
+- **Priority:** Medium. **Status:** Resolved narrowly; broader DvP and legal questions remain open.
 
 ### Q-CROSS-PONTES-001 — How are cash settlement and finality divided between Pontes, T2 RTGS and the Eurosystem DLT?
 - **Project / area:** ECB Pontes settlement infrastructure.

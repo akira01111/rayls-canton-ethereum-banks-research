@@ -38,7 +38,7 @@ This is an example of a public Ethereum asset-ledger leg combined with an extern
 
 ## 8. Limitations
 
-No transaction hash, contract address, chain ID, block, Pontes settlement record or executed legal agreement was independently inspected. The source does not provide a reproducible chain identifier in the reviewed evidence. Treat it as an issuer-reported public Ethereum transaction rather than an independently verified Ethereum Mainnet record.
+The original issuer-announcement capture did not itself contain a transaction hash or individual Pontes settlement record. A follow-on researcher RPC capture has since matched the report-listed SBC address to code at the same address on Ethereum Mainnet (`chainId=0x1`) at historical block `0x19359a5`, with a linked event/receipt sequence. See [FND-ETH-NRWBANK-ONCHAIN-001](FND-ETH-NRWBANK-ONCHAIN-001.md). This separate observation supports Mainnet contract identity and activity at the contract; it does not resolve the dynamic ISIN or establish that the observed transfer ID is the specific bond issuance. No Pontes payment export, T2 settlement record or executed legal agreement was independently inspected.
 
 ## 9. Confidence
 
@@ -52,6 +52,10 @@ Re-open SRC-ETH-010 and inspect the 17 Nov 2026 announcement and linked transact
 
 Compare the asset ledger and cash settlement rail separately. Do not attribute central-bank-money settlement to Ethereum itself.
 
+### Follow-on independent observation
+
+The official report's SBC address is now matched to a code-bearing Ethereum Mainnet contract (`chainId=0x1`) at historical block `0x19359a5`. A separately recorded RPC log/receipt sequence is documented in [FND-ETH-NRWBANK-ONCHAIN-001](FND-ETH-NRWBANK-ONCHAIN-001.md). This does not change this record's classification as an official announcement; the independently inspected contract/event observations remain in a separate finding.
+
 ## 12. Related records
 
 - **Evidence:** ETH-NRWBANK-PONTES-001
@@ -61,4 +65,4 @@ Compare the asset ledger and cash settlement rail separately. Do not attribute c
 
 ---
 
-*Official announcement only. It is not an independent transaction trace or legal-finality assessment.*
+*This finding remains an official-announcement record. The follow-on contract/event observation is separately classified in FND-ETH-NRWBANK-ONCHAIN-001; neither record establishes Pontes cash settlement or legal finality.*

@@ -59,15 +59,16 @@ A proposal milestone, press release or successful command is not independent tra
 ## 5. Current status at 13 December 2026
 
 - Workflow 1: partially adjudicated at source/document level; legal finality, liquidity/default arrangements, transaction-level evidence, and matched interbank comparison remain open.
-- Workflow 2: partially adjudicated at source/document level; SG collateral, repo, and stablecoin milestones remain separate, with duplicate and underlying transaction questions open.
+- Workflow 2: partially adjudicated at source/document level with an additional independent observation of the report-identified NRW.BANK SBC and captured asset-transfer sequence on Ethereum Mainnet; the Pontes cash leg, dynamic bond identifiers and legal finality remain unverified. SG collateral, repo and stablecoin milestones remain separate.
 - Workflow 3: first-pass official-document adjudication recorded; production Daml settings, regulator access, Rayls CTS key custody/ACLs, and independent transaction checks remain open.
 - Source Register: 38 source IDs.
-- Findings Log: 19 adjudicated findings, each with a separate platform/component-specific detail file.
-- Evidence Register: 18 records (14 research-related + 2 historical RPC + 2 tooling tests), including W3-PRIMARY-DOCS-001.
-- Workflow 1–2 raw evidence: 11 capture directories are hash-checked in the supplied transfer archive but are not committed to this branch.
+- Findings Log: 20 adjudicated findings, each with a separate platform/component-specific detail file.
+- Evidence Register: 24 records (20 research-related + 2 historical RPC + 2 tooling tests), including W3-PRIMARY-DOCS-001 and six NRW.BANK ONCHAIN capture records (002–007).
+- Workflow 1–2 raw evidence: 10 complete directories and a partial ETH-JPMD directory are included from the reviewed 11-directory transfer archive; original ETH-JPMD stdout remains withheld.
+- NRW.BANK ONCHAIN-002–007: six local capture records support the new Mainnet asset-contract observation, but their raw request/response folders have not yet been imported to this branch.
 - Comparison Matrix: Workflow 1–2 and Workflow 3 documentation findings recorded; 13 dimensions remain partially open.
 - Rayls remains the third architectural reference; its components are distinct.
-- Independent bank-workflow on-chain observation: not yet established.
+- Independent bank-workflow on-chain observation: established narrowly for the NRW.BANK SBC address / captured asset-transfer sequence on Ethereum Mainnet; no individual Pontes cash-settlement record or legal-finality proof.
 
 ## 6. Immediate work sequence
 

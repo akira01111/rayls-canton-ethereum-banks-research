@@ -27,14 +27,14 @@ Rayls is examined through distinct components: Rayls Sovereign, Rayls Private Ne
 | Register | Current count / status |
 |---|---|
 | Source Register | **38 source IDs** |
-| Adjudicated Findings | **19 findings**, with one detailed file per finding |
-| Evidence Register | **18 records**: 14 research-related, 2 historical RPC snapshots, 2 tooling smoke tests |
+| Adjudicated Findings | **20 findings**, with one detailed file per finding |
+| Evidence Register | **24 records**: 20 research-related, 2 historical RPC snapshots, 2 tooling smoke tests |
 | Workflow 1 | Partially adjudicated at source/document level |
-| Workflow 2 | Partially adjudicated at source/document level |
+| Workflow 2 | Partially adjudicated; includes NRW.BANK Mainnet contract observation, while Pontes cash-leg and legal-finality checks remain open |
 | Workflow 3 | First-pass documentation adjudication; production and independent checks remain open |
-| Independent banking-workflow transaction observation | Not yet established |
+| Independent banking-workflow transaction observation | Established narrowly for the report-identified NRW.BANK SBC and captured asset-transfer sequence on Ethereum Mainnet; Pontes cash settlement and legal finality remain unverified |
 
-The 11 raw Workflow 1–2 capture directories were recovered and hash-checked in the supplied transfer archive. **Their raw bytes are not included in this branch update.** The ETH-JPMD HTML capture is additionally withheld pending review of client-side key-like configuration fields; see the raw-evidence status note. See [raw evidence import status](evidence/RAW_EVIDENCE_IMPORT_STATUS.md). A hash match proves byte integrity, not the truth of an institutional claim.
+The Workflow 1–2 transfer archive contained 11 evidence directories; the reviewed import brought 10 complete directories and a partial ETH-JPMD directory (metadata and empty stderr only) into this branch, while its original stdout remains withheld pending sensitivity classification. Six further NRW.BANK ONCHAIN captures (002–007) were recorded in the local Codespaces workspace and are summarized in a derived note, but their raw folders are not yet present in this branch. See [raw evidence import status](evidence/RAW_EVIDENCE_IMPORT_STATUS.md). A hash match proves byte integrity, not the truth of an institutional claim.
 
 ## Evidence and research method
 

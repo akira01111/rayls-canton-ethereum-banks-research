@@ -1,6 +1,6 @@
 # Evidence Register
 
-**Checkpoint:** 13 December 2026. This index separates source captures, legacy RPC snapshots and capture-tool tests. The four 9 Dec RPC/tooling artifact sets below are committed in the parent PR branch and retained in this review branch. The supplied archive's eight Workflow 1–2 captures and three SG evidence artifacts were hash-checked; a 27-file payload contains 10 complete directories and a partial ETH-JPMD record (metadata and empty stderr only). Original JPMD stdout remains withheld pending sensitivity classification. See RAW_EVIDENCE_IMPORT_STATUS.md.
+**Checkpoint:** 13 December 2026. This index separates source captures, legacy RPC snapshots and capture-tool tests. The four 9 Dec RPC/tooling artifact sets below are committed in the parent PR branch and retained in this review branch. The supplied archive's eight Workflow 1–2 captures and three SG evidence artifacts were hash-checked; a 27-file payload contains 10 complete directories and a partial ETH-JPMD record (metadata and empty stderr only). Original JPMD stdout remains withheld pending sensitivity classification. Six NRW.BANK ONCHAIN capture records (002–007) are listed below; their raw folders exist in the local Codespaces workspace but are not present in this branch yet. The capture summaries are documented from the terminal transcript and are not substitutes for archived raw requests/responses. See RAW_EVIDENCE_IMPORT_STATUS.md.
 
 ## Handling rules
 - Preserve original captures; do not edit them to improve readability.
@@ -33,12 +33,19 @@
 | CROSS-ECB-PONTES-ROADMAP-001 | evidence/raw-data/2026-12-13/CROSS-ECB-PONTES-ROADMAP-001/observations.md | Curated observation note; raw PDF hash not stored in this record. | **Present in this review branch; official ECB presentation review only.** Supports the distinction between initial Pontes settlement-finality arrangements and the planned mid-2027 Eurosystem DLT finality enhancement. No individual settlement record or screenshot. |
 | CAN-SG-TOKENOMICS-OUTCOME-001 | `evidence/raw-data/2026-12-12/CAN-SG-TOKENOMICS-OUTCOME-001/observations.md` | Recompute from the observation file in this branch | Indexed Tokenomics Outcomes excerpt; supports an official notice finding only, not an independently inspected transaction. |
 
+| ETH-NRWBANK-ONCHAIN-002 | Local capture: `evidence/raw-data/2026-12-13/ETH-NRWBANK-ONCHAIN-002/response.json` and `SHA256SUMS.txt` (not yet mirrored in this branch) | Manifest reported saved; raw hash not independently rechecked in this integration | Historical `eth_getLogs` call against SBC/decryption addresses for blocks `0x1935982`–`0x19359e5`; HTTP 200; 20 logs. Capture result is preserved in the Codespaces terminal record. |
+| ETH-NRWBANK-ONCHAIN-003 | Local capture: `decoded-event-report.json`, receipt records and `SHA256SUMS.txt` (not yet mirrored in this branch) | Derived report SHA-256 `6c0ce2a31476ac4d9373f6afd8b08e225360691c27d1e9541aa290adcce39143` as displayed in terminal output | Decoded 20 logs and seven receipts; identified two ERC-20 Transfer events and a transfer-ID-linked event sequence. Derived output, not raw RPC alone. |
+| ETH-NRWBANK-ONCHAIN-004 | Local capture: RPC records, summary and `SHA256SUMS.txt` (not yet mirrored in this branch) | Manifest reported created; raw files not independently rechecked here | Historical block `0x19359a5`; RPC reported `chainId=0x1`; SBC/decryption/token code present; asset/payment inception records share a 608-byte application-payload hash. |
+| ETH-NRWBANK-ONCHAIN-005 | Local partial capture: RPC error output for selector derivation (not yet mirrored in this branch) | Failed method, no positive evidence | `web3_sha3` selector derivation failed because the dRPC free plan did not expose the method. Retain as failed/partial provenance; do not count as a successful RPC result. |
+| ETH-NRWBANK-ONCHAIN-006 | Local capture: `stateXmlTemplate()` RPC response and `derived/stateXmlTemplate.xml` (not yet mirrored in this branch) | Template SHA-256 `ed3b57871dbe4e9176eaea4d3fc297b6ee3f4a017848fc9563d5ee251e774d46` as displayed in ONCHAIN-007 metadata | At historical block `0x19359a5`, SBC call returned a 1,290-byte template with two `web3://` content references and product registry/factory/provider/definition getter bindings. |
+| ETH-NRWBANK-ONCHAIN-007 | Local capture: XML/XSLT content, RPC request/response records and `SHA256SUMS.txt` (not yet mirrored in this branch) | XML SHA-256 `277cec65c2c53ded756728b31df9d1c676bc3ced68b8f44feaac1e24ce32773c`; XSLT SHA-256 `66999fb7693e9fbbdcb3e5de3e64d6b16f805252a8fb01a071f604e481e68` | dRPC returned both referenced contents and their Keccak-256 values matched the on-chain template integrity references; PublicNode requests returned HTTP 403. |
+
 ## Integrity and transfer status
 
-Current count: **18 entries** — 14 research-related records, two historical RPC snapshots and two tooling smoke tests. CROSS-ECB-PONTES-ROADMAP-001 is a curated review note, not a raw PDF archive.
+Current count: **24 entries** — 20 research-related records, two historical RPC snapshots and two tooling smoke tests. CROSS-ECB-PONTES-ROADMAP-001 is a curated review note, not a raw PDF archive.
 
 
-Current count: **18 entries** — 14 research-related records, two historical RPC snapshots, and two tooling smoke tests. The Workflow 3 documentation-review note is registered as W3-PRIMARY-DOCS-001.
+Current count: **24 entries** — 20 research-related records, two historical RPC snapshots, and two tooling smoke tests. The Workflow 3 documentation-review note is registered as W3-PRIMARY-DOCS-001.
 
 The four auxiliary evidence sets dated 9 Dec 2026 are now mirrored in this branch:
 - `ETH-RPC-LEGACY-001`
@@ -51,6 +58,8 @@ Their four metadata JSON files parsed successfully. The SHA-256 values recorded 
 The reviewed import payload contains 10 complete directories and a partial ETH-JPMD-001 directory. ETH-JPMD metadata and empty stderr are included; the original stdout remains in the transfer archive and is not included. The payload SHA-256 manifest is evidence/RAW_EVIDENCE_SHA256SUMS_2026-12-13.txt. The Tokenomics Outcomes item in this branch remains an observation note from an indexed excerpt, not the full mailing-list message.
 
 A matching SHA-256 proves byte integrity only; it does not prove the truth of the underlying institutional statement. No finding has been promoted from the four auxiliary evidence records.
+
+Six NRW.BANK capture records above are currently local-only: the request/response bytes and per-folder manifests remain in the Codespaces workspace and are not included in this branch commit. The derived adjudication note is based on the recorded terminal output. Before publication or independent re-performance, import the original ONCHAIN-002–007 folders unchanged and validate their manifests in the repository workspace.
 
 ## Evidence entry template
 

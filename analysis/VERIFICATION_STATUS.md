@@ -1,21 +1,21 @@
 # Verification Status
 
 **Last updated:** 2026-12-13 (content review)  
-**Overall status:** Workflows 1 and 2 remain partially adjudicated at source/document level. Workflow 3 has a first-pass official-document adjudication; deployment-specific verification and independent transaction checks remain incomplete. Evidence-byte migration remains incomplete.
+**Overall status:** Workflow 1 remains partially adjudicated at source/document level. Workflow 2 remains partially adjudicated and now includes a bounded researcher-captured Ethereum Mainnet SBC/event observation; deal-specific attribution, Pontes cash-leg settlement and legal finality remain open. Workflow 3 has a first-pass official-document adjudication; deployment-specific verification remains incomplete. Raw-file import for ONCHAIN-002–007 remains incomplete.
 
 ## Tracker
 
 | Work item | Status | Record | Required before closure |
 |---|---|---|---|
 | Workflow 1 — wholesale payments and settlement | PARTIALLY ADJUDICATED | Five findings in FINDINGS_LOG.md | Legal finality, liquidity/default arrangements, underlying settlement records and like-for-like interbank activity. |
-| Workflow 2 — tokenized assets and collateral | PARTIALLY ADJUDICATED | Seven findings in FINDINGS_LOG.md | Separate SG collateral/repo/stablecoin milestones, source recovery, duplicate check and transaction evidence. |
+| Workflow 2 — tokenized assets and collateral | PARTIALLY ADJUDICATED (includes NRW.BANK Mainnet asset-contract observation) | Eight findings in FINDINGS_LOG.md | SG milestone separation/duplicate check, deal-specific getter values, transaction-specific Pontes cash record, matched lifecycle comparison and legal finality remain open. |
 | Workflow 3 — confidential institutional transfers | PARTIALLY ADJUDICATED (DOCUMENTATION) | Six Workflow 3 findings in FINDINGS_LOG.md | Production Daml/deployment settings, auditor/regulator authority, Rayls operator/regulator boundary, CTS ACL/key custody and independent transaction/contract checks. |
 | Source Register | POPULATED | 38 source IDs | SRC-CAN-010 URL recovered; Canton, Ethereum PoS and Rayls implementation/cryptography docs added; verify mutable/unpinned locators before publication. |
 | Findings Log | POPULATED | 19 findings | Seven Workflow 3/cross-cutting documentation findings added. Do not upgrade documented design claims to production behavior without deployment/transaction evidence. |
-| Evidence Register | PARTIALLY MIRRORED | 18 records total: 14 research-related + 2 legacy RPC + 2 tooling tests. Four 9 Dec RPC/tooling sets and the Workflow 3 documentation-review note and ECB Pontes roadmap note are in this branch; eight 11 Dec captures and three SG raw artifacts passed local recovery checks but remain outside this PR branch. | Import the remaining eleven raw evidence sets in a separately reviewed change; preserve the Tokenomics indexed-excerpt limitation and documentation-note scope. |
+| Evidence Register | PARTIALLY MIRRORED | 24 records total: 20 research-related + 2 legacy RPC + 2 tooling tests. The 11-directory Workflow 1–2 transfer payload is imported as 10 complete directories plus partial ETH-JPMD metadata/stderr; six NRW.BANK ONCHAIN-002–007 records are indexed from local captures but their raw folders are not yet mirrored in this branch. | Import the six ONCHAIN raw folders with checksum verification; preserve the ETH-JPMD sensitivity hold and Tokenomics indexed-excerpt limitation. |
 | Evidence reconciliation | CREATED | analysis/EVIDENCE_RECONCILIATION.md | Obtain full Tokenomics outcome and import raw captures. |
 | Comparison Matrix | WORKFLOW 1–2 POPULATED; WORKFLOW 3 DOCUMENTATION PARTIAL | analysis/COMPARISON_MATRIX.md | Workflow 3 and selected aspects of dimensions 2, 3, 6, 9, 11 and 12 now cite findings. All 13 dimensions and deployment-level comparisons remain open. |
-| Original independent on-chain observation | NOT YET ESTABLISHED | No independent transaction finding | Inspect and record a reproducible transaction, contract or RPC check linked to the bank workflow. |
+| Original independent on-chain observation | ESTABLISHED NARROWLY — NRW.BANK asset contract | FND-ETH-NRWBANK-ONCHAIN-001; ONCHAIN-002–007 terminal-recorded captures | Raw evidence import remains pending; specific bond attribution, Pontes/T2 cash-leg record and legal finality remain unverified. |
 
 ## Integrity results reported from Codespaces
 
@@ -46,11 +46,11 @@ Mark a check COMPLETE only after its source, method, environment, scope, output,
 ## 13 December 2026 — structural migration checkpoint
 
 - Source Register: 38 source IDs.
-- Findings Log: 19 findings, each with a separate detail file under analysis/findings/.
-- Evidence Register: 18 records (14 research-related, two historical RPC snapshots, two tooling smoke tests), including W3-PRIMARY-DOCS-001 and CROSS-ECB-PONTES-ROADMAP-001.
+- Findings Log: 20 findings, each with a separate detail file under analysis/findings/.
+- Evidence Register: 24 records (20 research-related, two historical RPC snapshots, two tooling smoke tests), including W3-PRIMARY-DOCS-001, CROSS-ECB-PONTES-ROADMAP-001 and six NRW.BANK ONCHAIN records.
 - Workflow 1 and 2 remain partially adjudicated at source/document level; legal finality, liquidity/default arrangements, underlying settlement records, and matched comparisons remain open.
 - Workflow 3 remains partially adjudicated at documentation level. Production configuration and independent tests remain open.
-- Independent banking-workflow on-chain observation: NOT YET ESTABLISHED.
+- Independent banking-workflow on-chain observation: established narrowly for the report-identified NRW.BANK SBC / captured asset-transfer sequence on Ethereum Mainnet; specific deal attribution, Pontes cash settlement and legal-finality proof remain open.
 - Raw evidence transfer: 11 Workflow 1–2 directories passed recorded transfer-archive integrity checks, but raw bytes remain outside this Git branch. See evidence/RAW_EVIDENCE_IMPORT_STATUS.md.
 
 The per-platform files are a navigation and traceability change. They do not promote findings, close open questions, or claim new production verification.
@@ -58,7 +58,7 @@ The per-platform files are a navigation and traceability change. They do not pro
 
 ## 13 December 2026 — content review corrections
 
-- Reviewed all 19 detailed finding records against the master Findings Log, Evidence Register, Source Register and the evidence notes.
+- Reviewed all 20 detailed finding records against the master Findings Log, Evidence Register, Source Register and the evidence notes.
 - Rewrote the seven Workflow 3/cross-cutting records to include the actual observations recorded in W3-PRIMARY-DOCS-001 and question-specific research prompts.
 - Added SRC-CAN-013 to the Canton audit finding because the AppDev privacy comparison supports the observer/metadata boundary.
 - Tightened SG collateral and NRW.BANK network-identity language; neither finding now claims independently verified Mainnet execution.
@@ -66,7 +66,7 @@ The per-platform files are a navigation and traceability change. They do not pro
 - Added Q-ETH-NRW-001 and Q-CROSS-PONTES-001. Both remain open.
 - Identified key-like client-side configuration fields in the ETH-JPMD raw page capture. That stdout file is withheld from repository import until its sensitivity is classified. No field values are reproduced.
 - **Source Register:** 38 source IDs.
-- **Evidence Register:** 18 records (14 research-related, two historical RPC snapshots, two tooling smoke tests).
+- **Evidence Register:** 24 records (20 research-related, two historical RPC snapshots, two tooling smoke tests), including six NRW.BANK ONCHAIN capture records whose raw folders remain local-only.
 - **Independent bank-workflow transaction observation:** NOT YET ESTABLISHED.
 - **Raw evidence:** 11 directories remain in the transfer archive; ETH-JPMD stdout is on hold pending security review. No raw evidence bytes were altered or imported in this correction.
 

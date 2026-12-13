@@ -9,7 +9,7 @@
 - Two legacy RPC snapshots and two capture-helper smoke tests were captured on 9 December 2026. These are indexed separately and do not support the adjudicated bank-workflow findings.
 - Three SG-specific evidence records were recorded on 12 December 2026.
 - One additional Tokenomics Outcomes notice excerpt was reviewed during this repair on 12 December 2026.
-- The Evidence Register now indexes 18 records in total: 14 research-related records (including the Workflow 3 documentation-review note and the ECB Pontes roadmap note) plus two legacy RPC snapshots and two tooling smoke tests. The original crosswalk below covers the 12 Workflow 1–2 records; Workflow 3 is recorded separately below.
+- The Evidence Register now indexes 24 records in total: 20 research-related records (including the Workflow 3 documentation-review note and the ECB Pontes roadmap note) plus two legacy RPC snapshots and two tooling smoke tests. The original crosswalk below covers the 12 Workflow 1–2 records; Workflow 3 is recorded separately below.
 - The four 9 Dec auxiliary evidence sets (two legacy RPC snapshots and two tooling smoke tests) have been imported into this branch. Their metadata parsed, all stdout/stderr SHA-256 values matched, and all four stderr files were empty.
 - The reviewed 27-file import payload contains 10 complete Workflow 1–2 evidence directories and a partial ETH-JPMD-001 directory (metadata and empty stderr only). All original archive hashes were recalculated and matched; ETH-JPMD stdout remains held pending sensitivity classification.
 - A hash match verifies artifact integrity only, not the truth of the underlying institutional claim.
@@ -49,6 +49,23 @@ CIP-0115 defines three relevant deliverables:
 3. **Deliverable 5 — EURCV / USDCV:** at least one qualifying production Canton Mainnet transaction of at least USD 10m using either EURCV or USDCV.
 
 The 2 November SG press release reports a USD 10m collateral-acceptance transaction. It does not say an agency or principal repo was completed. The 9 December Tokenomics indexed excerpt shows CIP-0115 milestone approval language and a weight-1 release request for SG Forge's USDCV/EURCV deployment. This is consistent with Deliverable 5's +1 weight, but the indexed excerpt does not expose the underlying transaction evidence. Do not use it as proof of the repo or collateral deliverables.
+
+## NRW.BANK Ethereum Mainnet capture reconciliation — 13 December 2026
+
+The following six ONCHAIN records were generated in the research Codespaces workspace. The terminal transcript available for this integration records the RPC outcomes, derived event report and selected content hashes. The raw request/response folders and their manifests have **not yet been mirrored into this branch**; the derived note is therefore a curated summary, not a substitute for the raw artifacts.
+
+| Evidence ID | Captured observation | Current disposition |
+|---|---|---|
+| ETH-NRWBANK-ONCHAIN-002 | `eth_getLogs` against SBC and decryption contract over blocks `0x1935982`–`0x19359e5`; HTTP 200; 20 logs. | Primary log capture reported saved locally; raw response not in branch. |
+| ETH-NRWBANK-ONCHAIN-003 | 20 logs decoded; seven distinct transaction receipts inspected; two ERC-20 Transfer events; transfer-ID-linked event sequence. | Derived report; terminal output gives SHA-256 `6c0ce2a31476ac4d9373f6afd8b08e225360691c27d1e9541aa290adcce39143`; raw files not in branch. |
+| ETH-NRWBANK-ONCHAIN-004 | At block `0x19359a5`, reported `chainId=0x1`; code present at SBC, decryption contract and token; two inception records share a 608-byte application payload (SHA-256 `dd7ca309bb083bc1cdd76f596ee3abd20a942be23fbed3dca5acff43ba60753d`). | Historical contract/code and payload observation; raw files not in branch. |
+| ETH-NRWBANK-ONCHAIN-005 | `web3_sha3` selector calculation failed with dRPC free-plan method restriction (error code 35). | Failed/partial attempt; retained as provenance only. |
+| ETH-NRWBANK-ONCHAIN-006 | `stateXmlTemplate()` call using known selector `0xf44f902c` returned 1,290 bytes at block `0x19359a5`; template SHA-256 `ed3b57871dbe4e9176eaea4d3fc297b6ee3f4a017848fc9563d5ee251e774d46`. | Historical contract-call observation; raw files not in branch. |
+| ETH-NRWBANK-ONCHAIN-007 | Two `web3://` contents retrieved through dRPC; XML/XSLT Keccak values matched template references. PublicNode returned HTTP 403. | Content-integrity observation; raw files not in branch. XML SHA-256 `277cec65c2c53ded756728b31df9d1c676bc3ced68b8f44feaac1e24ce32773c`; XSLT SHA-256 `66999fb7693e9fbbdcb3e5de3e64d6b16f805252a8fb01a071f604e481e68`. |
+
+The DZ BANK report identifies the Smart Bond Contract at `0x266F10C81500A5412160fDf9959F9c7D93268E94`. The recorded RPC capture reports `chainId=0x1` and code at that address at historical block `0x19359a5`, matching the report-identified contract address. The log/receipt capture records a linked asset-transfer event sequence. This supports Mainnet identity of the report-identified SBC and observed activity at that contract; it does **not** independently tie the particular transfer ID to the reported bond's dynamic ISIN or notional.
+
+`TransferKeyReleased(success=true)` and `TokenClaimed` are on-chain application events, not a Pontes/T2 RTGS settlement record. The payment-side raw amount (`1000000000`) and asset-side token amount (`100`) are different raw domains and must not be equated or expressed in EUR without a documented unit mapping. No individual Pontes payment ID, Correlation ID, `Completed` status or settlement timestamp was obtained.
 
 ## Open reconciliation tasks
 

@@ -38,6 +38,10 @@ The payload therefore contains **27 of the 28 original evidence files**. The ori
 
 This is a focused repository-sensitivity screen, not a formal penetration test, source-owner attestation, or exhaustive security audit. Do not interpret a clean pattern scan as proof that every possible secret is absent.
 
+## Separate NRW.BANK ONCHAIN capture status — 13 December 2026
+
+Six additional researcher-generated capture directories (`ETH-NRWBANK-ONCHAIN-002` through `ETH-NRWBANK-ONCHAIN-007`) were created in the Codespaces workspace. Their terminal-recorded results are summarized in `evidence/derived/ETH-NRWBANK-ONCHAIN-001.md` and adjudicated in `analysis/findings/ethereum/FND-ETH-NRWBANK-ONCHAIN-001.md`. **Their raw folders and manifests are not yet present in this Git branch.** The terminal transcript reports that manifests were created for the successful captures, but this integration did not have access to the actual files and did not re-run checksum validation. Import the original folders unchanged and validate them before publication or claiming full repository reproducibility. ONCHAIN-005 is a failed/partial `web3_sha3` attempt and must remain labelled as such.
+
 ## Integrity interpretation
 
 SHA-256 matches establish byte integrity against the supplied manifest. They do not prove the truth of a source claim, execution of a transaction, or production deployment behavior. Raw records in the payload are copied byte-for-byte; no stdout/source file was rewritten, truncated, or redacted.

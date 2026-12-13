@@ -1,6 +1,6 @@
 # Ethereum Mainnet — finding index
 
-Ethereum Mainnet is one of the two primary comparison platforms. Findings distinguish protocol properties, issuer terms, and official announcements. The JPMD and NRW.BANK records are issuer-announced Ethereum activity; neither includes an independently inspected chain ID or transaction trace in this repository. A private EVM, private Besu network, Layer 2, or external settlement rail is not Ethereum Mainnet.
+Ethereum Mainnet is one of the two primary comparison platforms. Findings distinguish protocol properties, issuer terms, and official announcements. The JPMD record remains an issuer announcement without an independently inspected chain ID or transfer trace. NRW.BANK has a separate bounded independent-observation record matching the report-identified SBC address to Ethereum Mainnet and recording a linked event sequence; Pontes settlement and deal-specific legal finality remain unverified. A private EVM, private Besu network, Layer 2, or external settlement rail is not Ethereum Mainnet.
 
 ## Workflow 1 — Wholesale payments and settlement
 
@@ -14,6 +14,7 @@ Ethereum Mainnet is one of the two primary comparison platforms. Findings distin
 | Finding | Classification | Evidence IDs |
 |---|---|---|
 | [FND-ETH-NRWBANK-001](FND-ETH-NRWBANK-001.md) — NRW.BANK announced an eWpG bond on Ethereum with Pontes cash settlement | OFFICIAL CLAIM | ETH-NRWBANK-PONTES-001 |
+| [FND-ETH-NRWBANK-ONCHAIN-001](FND-ETH-NRWBANK-ONCHAIN-001.md) — Report-identified SBC identity and linked asset-transfer event sequence observed on Ethereum Mainnet | INDEPENDENT OBSERVATION (raw import pending) | ETH-NRWBANK-ONCHAIN-002–007 |
 
 ## Workflow 3 — Privacy and public transaction visibility
 

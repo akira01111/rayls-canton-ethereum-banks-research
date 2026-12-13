@@ -12,7 +12,7 @@ This folder contains one file per adjudicated finding. It separates detailed evi
 Every note contains a research question, claim, scope, evidence, observation, finding, interpretation, limitations, confidence, reproduction guidance, and banking implication. Original classifications remain unchanged.
 
 ## Record counts
-- 19 adjudicated findings.
-- 37 registered source IDs.
-- 17 evidence-register records (13 research-related, 2 historical RPC snapshots, 2 tooling smoke tests).
+- 20 adjudicated findings.
+- 38 registered source IDs.
+- 24 evidence-register records (20 research-related, 2 historical RPC snapshots, 2 tooling smoke tests); six NRW.BANK ONCHAIN capture records are indexed but their raw files remain local-only.
 - The 11 Workflow 1–2 raw capture directories were validated in the supplied transfer archive but are not included in this branch; see [Raw Evidence Import Status](../../evidence/RAW_EVIDENCE_IMPORT_STATUS.md).

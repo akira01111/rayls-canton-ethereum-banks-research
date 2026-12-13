@@ -27,13 +27,14 @@
 | [FND-CAN-W3-PRIVACY-001](findings/canton/FND-CAN-W3-PRIVACY-001.md) — Canton documents sub-transaction privacy with synchronizer-visible routing metadata | VERIFIED FACT (scoped to official documentation) | W3-PRIMARY-DOCS-001 |
 | [FND-CAN-W3-AUDIT-001](findings/canton/FND-CAN-W3-AUDIT-001.md) — Canton supports application-configured observer and selective audit patterns | VERIFIED FACT (scoped to official documentation) | W3-PRIMARY-DOCS-001 |
 
-## Ethereum / issuer-described public-chain activity — 5 findings
+## Ethereum — 6 findings (official claims and independent observations)
 
 | Finding | Classification | Evidence IDs |
 |---|---|---|
 | [FND-ETH-JPMD-001](findings/ethereum/FND-ETH-JPMD-001.md) — J.P. Morgan announced JPMD availability on Ethereum L1 | OFFICIAL CLAIM | ETH-JPMD-001 |
 | [FND-ETH-USDC-001](findings/ethereum/FND-ETH-USDC-001.md) — Circle outside-EEA USDC Terms distinguish direct redemption by customer type | VERIFIED FACT (scoped to Circle Terms outside EEA) | ETH-USDC-TERMS-001 |
 | [FND-ETH-NRWBANK-001](findings/ethereum/FND-ETH-NRWBANK-001.md) — NRW.BANK announced an eWpG bond on Ethereum with Pontes cash settlement | OFFICIAL CLAIM | ETH-NRWBANK-PONTES-001 |
+| [FND-ETH-NRWBANK-ONCHAIN-001](findings/ethereum/FND-ETH-NRWBANK-ONCHAIN-001.md) — Report-identified NRW.BANK SBC matched to Ethereum Mainnet; captured logs show an asset-transfer sequence | INDEPENDENT OBSERVATION (bounded to researcher RPC capture; raw import pending) | ETH-NRWBANK-ONCHAIN-002 through ETH-NRWBANK-ONCHAIN-007 |
 | [FND-ETH-W3-TRANSPARENCY-001](findings/ethereum/FND-ETH-W3-TRANSPARENCY-001.md) — Ethereum Mainnet standard transactions expose sender, recipient, value and input data | VERIFIED FACT (scoped to official documentation) | W3-PRIMARY-DOCS-001 |
 | [FND-ETH-POS-FINALITY-001](findings/ethereum/FND-ETH-POS-FINALITY-001.md) — Ethereum PoS finalized checkpoints have economic finality, not merely probabilistic confirmation | VERIFIED FACT (scoped to official documentation) | W3-PRIMARY-DOCS-001 |
 
@@ -67,7 +68,7 @@ Each note includes the research question, claim, scope, evidence IDs, source IDs
 
 **Workflow 1:** Evidence supports Canton-linked repo and commercial-bank cash examples, plus an official JPMD launch announcement on Ethereum. It does not establish a like-for-like independently verified interbank settlement comparison. Legal finality, insolvency treatment, liquidity backstops, default waterfalls and matched interbank records remain unresolved. Ethereum PoS checkpoint finality is clarified in FND-ETH-POS-FINALITY-001; this does not establish legal settlement finality.
 
-**Workflow 2:** Evidence spans repo, collateral acceptance, tokenized bond issuance and central-bank cash settlement across different lifecycle stages. This is not a like-for-like comparison of every lifecycle control. SG's release identifies Canton Network but does not independently establish Mainnet execution. DZ BANK describes a public Ethereum asset leg, but the transaction has not been independently traced. Pontes provides the central-bank-money cash rail; the ECB's Dec 2026 presentation says finality in Eurosystem DLT is a planned mid-2027 enhancement. SG collateral acceptance is not repo completion; CIP-0115 stablecoin milestone approval is separate.
+**Workflow 2:** Evidence spans repo, collateral acceptance, tokenized bond issuance and central-bank cash settlement across different lifecycle stages. This is not a like-for-like comparison of every lifecycle control. SG's release identifies Canton Network but does not independently establish Canton Mainnet execution. For NRW.BANK, the report-identified SBC address is matched to a code-bearing Ethereum Mainnet contract (`chainId=0x1`) and a captured event/receipt sequence is recorded in FND-ETH-NRWBANK-ONCHAIN-001. This is a bounded asset-contract observation, not proof that the observed transfer ID resolves to the bond's dynamic ISIN or issue notional. Pontes provides the reported central-bank-money cash rail; no transaction-specific cash-leg record was captured. The ECB's Dec 2026 presentation says finality in Eurosystem DLT is a planned mid-2027 enhancement. SG collateral acceptance is not repo completion; CIP-0115 stablecoin milestone approval is separate.
 
 **Workflow 3:** Official-document findings cover Canton sub-transaction privacy/audit patterns, Ethereum Mainnet transaction transparency, and the distinct Rayls Enygma Sovereign / Enygma Public visibility and auditor models. This is documentation-level adjudication, not production deployment or transaction-level verification. The Rayls auditor role difference remains open. Pontes' current finality arrangement and its planned Eurosystem DLT enhancement must not be conflated.
 
