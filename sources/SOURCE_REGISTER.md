@@ -20,6 +20,8 @@
 | SRC-CAN-011 | https://lists.sync.global/g/tokenomics-announce/topic/tokenomics_outcomes_dec_9th/122676151 | Tokenomics Outcomes, 9 Dec 2026. Direct page could not be opened in this review; indexed excerpt records CIP-0115 approval language and a weight-1 request relating to SG Forge USDCV/EURCV. No transaction hash/value in excerpt. |
 | SRC-CAN-012 | https://docs.canton.network/overview/learn/privacy-model | Official Canton privacy model. Checked 2026-12-12; covers stakeholder/sub-transaction privacy, observer audit patterns and divulgence. Application documentation, not deployment audit. |
 | SRC-CAN-013 | https://docs.canton.network/appdev/modules/m2-privacy-differences | Official Canton AppDev privacy comparison. Checked 2026-12-12; lists synchronizer-visible routing/ordering metadata. Not an independent evaluation.
+| SRC-CAN-014 | https://lists.sync.global/g/tokenomics-announce/topic/tokenomics_outcomes/121510541 | Tokenomics Outcomes, 30 Sep 2026. Records CIP-0115 Milestone #1 as completed, with approval date 27 Apr 2026, delivery date 15 Jul 2026 and a weight-2 release request. Official outcome notice; not a transaction-level record. |
+| SRC-CAN-015 | https://lists.sync.global/g/tokenomics-announce/message/397 | Tokenomics Outcomes, 21 Oct 2026. Records that Canton Coin allocation values for the previously announced completed CIP-0115 Milestone #1 were confirmed by two entities and submitted for on-chain approval/distribution. The allocation process is not proof of a distinct collateral transaction or the November disclosure's identity. |
 
 ## Ethereum Mainnet
 

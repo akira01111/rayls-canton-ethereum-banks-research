@@ -10,8 +10,8 @@
 | Workflow 1 — wholesale payments and settlement | PARTIALLY ADJUDICATED | Five findings in FINDINGS_LOG.md | Legal finality, liquidity/default arrangements, underlying settlement records and like-for-like interbank activity. |
 | Workflow 2 — tokenized assets and collateral | PARTIALLY ADJUDICATED (includes NRW.BANK Mainnet asset-contract observation) | Eight findings in FINDINGS_LOG.md | SG milestone separation/duplicate check, deal-specific getter values, transaction-specific Pontes cash record, matched lifecycle comparison and legal finality remain open. |
 | Workflow 3 — confidential institutional transfers | PARTIALLY ADJUDICATED (DOCUMENTATION) | Six Workflow 3 findings in FINDINGS_LOG.md | Production Daml/deployment settings, auditor/regulator authority, Rayls operator/regulator boundary, CTS ACL/key custody and independent transaction/contract checks. |
-| Source Register | POPULATED | 38 source IDs | SRC-CAN-010 URL recovered; Canton, Ethereum PoS and Rayls implementation/cryptography docs added; verify mutable/unpinned locators before publication. |
-| Findings Log | POPULATED | 19 findings | Seven Workflow 3/cross-cutting documentation findings added. Do not upgrade documented design claims to production behavior without deployment/transaction evidence. |
+| Source Register | POPULATED | 40 source IDs | SRC-CAN-010 URL recovered; Canton, Ethereum PoS and Rayls implementation/cryptography docs added; verify mutable/unpinned locators before publication. |
+| Findings Log | POPULATED | 20 findings | Seven Workflow 3/cross-cutting documentation findings are included. Do not upgrade documented design claims to production behavior without deployment/transaction evidence. |
 | Evidence Register | PARTIALLY MIRRORED | 24 records total: 20 research-related + 2 legacy RPC + 2 tooling tests. The 11-directory Workflow 1–2 transfer payload is imported as 10 complete directories plus partial ETH-JPMD metadata/stderr; six NRW.BANK ONCHAIN-002–007 records are indexed from local captures but their raw folders are not yet mirrored in this branch. | Import the six ONCHAIN raw folders with checksum verification; preserve the ETH-JPMD sensitivity hold and Tokenomics indexed-excerpt limitation. |
 | Evidence reconciliation | CREATED | analysis/EVIDENCE_RECONCILIATION.md | Obtain full Tokenomics outcome and import raw captures. |
 | Comparison Matrix | WORKFLOW 1–2 POPULATED; WORKFLOW 3 DOCUMENTATION PARTIAL | analysis/COMPARISON_MATRIX.md | Workflow 3 and selected aspects of dimensions 2, 3, 6, 9, 11 and 12 now cite findings. All 13 dimensions and deployment-level comparisons remain open. |
@@ -34,7 +34,7 @@ The four imported records remain PENDING REVIEW (the two RPC snapshots) or tooli
 - A hash match proves file integrity, not factual truth.
 - A command exit code of 0 does not prove the interpretation.
 - The SG press release was inspected as indexed PDF text because the prior direct download returned HTTP 404; the original PDF is not archived in the local checkpoint.
-- The 9 Dec Tokenomics outcome page was not directly accessible in this review; the new finding uses an indexed excerpt and is explicitly limited.
+- The 9 Dec Tokenomics outcome page was not directly accessible in this review; its finding uses an indexed excerpt and is explicitly limited. The 30 Sep and 21 Oct Tokenomics outcomes are separately indexed as official source records; both refer to the same CIP-0115 collateral-acceptance milestone, while the relation to the 2 Nov SG press release remains UNKNOWN.
 - Ethereum privacy roadmap pages are roadmap material, not proof of currently deployed Mainnet privacy.
 - Rayls architecture documentation does not prove deployment-specific CTS isolation or access-control configuration.
 
