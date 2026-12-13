@@ -74,3 +74,21 @@ Do not overwrite existing evidence or silently change the scope. Record material
 - Do not upgrade classifications, close open questions, or claim independent verification as a result of restructuring.
 - The 11 Workflow 1–2 raw evidence directories are in the transfer archive and validated there; raw bytes are not included in this branch update.
 - W3-PRIMARY-DOCS-001 is registered as a documentation-review note and supports documentation-scoped findings only.
+
+
+## 2026-12-13 — finding accuracy review
+
+### Confirmed corrections
+- Rewrote the seven Workflow 3/cross-cutting finding records to separate direct observations from interpretation and limitations.
+- Added the missing Canton AppDev source reference to the Canton auditor finding.
+- Removed the unsupported implication that the Société Générale collateral announcement independently establishes Canton Mainnet execution.
+- Kept the NRW.BANK / DZ BANK example as an issuer-reported public Ethereum transaction; no chain ID or transaction hash has yet been independently inspected.
+- Added an ECB presentation source showing current Pontes finality in T2 RTGS and planned Eurosystem DLT finality in mid-2027.
+- Added Q-ETH-NRW-001 and Q-CROSS-PONTES-001 as open questions.
+- The ETH-JPMD page capture contains client-side key-like configuration fields. The raw stdout is withheld until those values are classified; no values are copied into the repository.
+
+### Integrity and change-control
+- Existing finding classifications remain unchanged.
+- The research still has no independently verified banking-workflow transaction observation.
+- No raw evidence bytes were modified or uploaded in this review commit.
+- Main and the original draft PR remain untouched.

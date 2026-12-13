@@ -1,6 +1,6 @@
 # Evidence Register
 
-**Checkpoint:** 13 December 2026. This index separates source captures, legacy RPC snapshots and capture-tool tests. The four 9 Dec RPC/tooling artifact sets below are mirrored in the prior research branch. Eight Workflow 1–2 source captures and three SG artifact sets were recovered and hash-checked in the submitted transfer archive, but their raw bytes are not included in this branch. See RAW_EVIDENCE_IMPORT_STATUS.md.
+**Checkpoint:** 13 December 2026. This index separates source captures, legacy RPC snapshots and capture-tool tests. The four 9 Dec RPC/tooling artifact sets below are committed in the parent PR branch and retained in this review branch. Eight Workflow 1–2 source captures and three SG artifact sets were recovered and hash-checked in the submitted transfer archive, but their raw bytes are not included in this branch. See RAW_EVIDENCE_IMPORT_STATUS.md.
 
 ## Handling rules
 - Preserve original captures; do not edit them to improve readability.
@@ -20,7 +20,7 @@
 | SCRIPT-SMOKE-002 | `evidence/raw-data/2026-12-09/SCRIPT-SMOKE-002/stdout.txt`, `stderr.txt`, `metadata.json` | stdout `9a5dab89a40da8f953fa1751fabf7821b2de9e8a054470f30bdefbc934bd1b0c`; stderr `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`; metadata `91e11d540ddb7e7e52cad8acf0828212eb764edad00823abcbc5a09ab11ee53c` | **Mirrored in this branch; tooling test only.** Command prints text; it does not test link resolution. |
 | CAN-DISH-ICMA-001 | `evidence/raw-data/2026-12-11/CAN-DISH-ICMA-001/source.pdf`, `stdout.txt`, `stderr.txt`, `metadata.json` | PDF `657211ddcafd50e9032ac5272bdbdb1ceed465713f1975230ca64b6209e74909`; stdout `1672cc77f6df143029081b18419806b2e75c9bf0d342afd6388702242ca4778d` | Local hash match reported. Supports FND-CAN-DISH-002, scoped to ICMA report contents. |
 | CAN-DISH-PR-001 | `evidence/raw-data/2026-12-11/CAN-DISH-PR-001/stdout.txt`, `stderr.txt`, `metadata.json` | `8271f404a913ff4c3061c0c43ef84a03e4264aab6c9b98fa62e78241597c838e` | Local hash match reported. Supports FND-CAN-DISH-001 as official announcement only. |
-| ETH-JPMD-001 | `evidence/raw-data/2026-12-11/ETH-JPMD-001/stdout.txt`, `stderr.txt`, `metadata.json` | `91c7897a4a8bfb4d0a16e15dcef6092c0b48f026761de00f44579ace8d71563e` | Local hash match reported. Supports FND-ETH-JPMD-001 as issuer announcement only. |
+| ETH-JPMD-001 | Transfer archive: `evidence/raw-data/2026-12-11/ETH-JPMD-001/stdout.txt`, `stderr.txt`, `metadata.json` | Recorded hash checked in the transfer archive. | **Pending sensitivity review before import.** The raw HTML capture contains client-side key-like configuration fields (`searchApiKey` and `window.BOOMR_API_key`). Their status as public configuration versus restricted credentials has not been established; values are not reproduced here. The stdout file is not to be committed until reviewed. |
 | ETH-USDC-TERMS-001 | `evidence/raw-data/2026-12-11/ETH-USDC-TERMS-001/stdout.txt`, `stderr.txt`, `metadata.json` | `8d4b0e9c26913728974c47098a29521d303f0966d72fa60e03a0883bdc12caab` | Local hash match reported. Supports FND-ETH-USDC-001, limited to outside-EEA terms. |
 | CAN-USDCX-TERMS-001 | `evidence/raw-data/2026-12-11/CAN-USDCX-TERMS-001/stdout.txt`, `stderr.txt`, `metadata.json` | `51714a3600ba5d98e1fb5dba023519bf88bd9272a8c8adcbf0ab4c62dd91e27a` | Local hash match reported. Supports FND-CAN-USDCX-001 as general xReserve terms; Canton-specific holder rights remain unverified. |
 | ETH-NRWBANK-PONTES-001 | `evidence/raw-data/2026-12-11/ETH-NRWBANK-PONTES-001/stdout.txt`, `stderr.txt`, `metadata.json` | `4adb6c9c2582aa278ee371658221327d14085b82020ca03746c27508cc035c99` | Local hash match reported. Supports FND-ETH-NRWBANK-001 as official announcement, not independent settlement proof. |
@@ -30,11 +30,15 @@
 | CAN-SG-CANTONNEWS-001 | `evidence/raw-data/2026-12-12/CAN-SG-CANTONNEWS-001/source.html` | `4719874d99eae9b336a1e5650467050a7fed4f3b0c82c150cab7e257be758eff` | Present in submitted Codespaces archive; not included in this commit. Exact URL is recorded in SRC-CAN-010; secondary source only, not a transaction identifier. |
 | CAN-SG-INDEXED-PDF-001 | `evidence/raw-data/2026-12-12/CAN-SG-INDEXED-PDF-001/observations.md` | `fb6b6baffe0cdee11159e6bfd1c487831207346cf9140527c82e1006e0d0c428` | Local hash match reported. Observation note of indexed SG PDF text, not the original PDF or independent transaction proof. |
 | W3-PRIMARY-DOCS-001 | evidence/raw-data/2026-12-12/W3-PRIMARY-DOCS-001/observations.md | cac5f0132a59868c4529eeba2c6a891db2cbcd07 | **Present in the research branch; documentation-review note only.** Supports seven Workflow 3/cross-cutting findings at official-documentation scope; not a raw page archive, deployment audit, or independent test. |
+| CROSS-ECB-PONTES-ROADMAP-001 | evidence/raw-data/2026-12-13/CROSS-ECB-PONTES-ROADMAP-001/observations.md | Curated observation note; raw PDF hash not stored in this record. | **Present in this review branch; official ECB presentation review only.** Supports the distinction between initial Pontes settlement-finality arrangements and the planned mid-2027 Eurosystem DLT finality enhancement. No individual settlement record or screenshot. |
 | CAN-SG-TOKENOMICS-OUTCOME-001 | `evidence/raw-data/2026-12-12/CAN-SG-TOKENOMICS-OUTCOME-001/observations.md` | Recompute from the observation file in this branch | Indexed Tokenomics Outcomes excerpt; supports an official notice finding only, not an independently inspected transaction. |
 
 ## Integrity and transfer status
 
-Current count: **17 entries** — 13 research-related records, two historical RPC snapshots, and two tooling smoke tests. The Workflow 3 documentation-review note is registered as W3-PRIMARY-DOCS-001.
+Current count: **18 entries** — 14 research-related records, two historical RPC snapshots and two tooling smoke tests. CROSS-ECB-PONTES-ROADMAP-001 is a curated review note, not a raw PDF archive.
+
+
+Current count: **18 entries** — 14 research-related records, two historical RPC snapshots, and two tooling smoke tests. The Workflow 3 documentation-review note is registered as W3-PRIMARY-DOCS-001.
 
 The four auxiliary evidence sets dated 9 Dec 2026 are now mirrored in this branch:
 - `ETH-RPC-LEGACY-001`

@@ -1,6 +1,6 @@
 # Ethereum Mainnet — finding index
 
-Ethereum Mainnet is one of the two primary comparison platforms. Findings distinguish protocol properties, issuer terms, and official announcements. A private EVM, private Besu network, Layer 2, or external settlement rail is not Ethereum Mainnet.
+Ethereum Mainnet is one of the two primary comparison platforms. Findings distinguish protocol properties, issuer terms, and official announcements. The JPMD and NRW.BANK records are issuer-announced Ethereum activity; neither includes an independently inspected chain ID or transaction trace in this repository. A private EVM, private Besu network, Layer 2, or external settlement rail is not Ethereum Mainnet.
 
 ## Workflow 1 — Wholesale payments and settlement
 
