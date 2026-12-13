@@ -73,3 +73,10 @@ These seven notes are linked in [FINDINGS_LOG.md](FINDINGS_LOG.md) and stored un
 ## Disposition rule
 
 Do not edit auto-generated PENDING REVIEW records to make them appear resolved. Record adjudication here and in FINDINGS_LOG.md. Keep the raw files unchanged and create a new evidence ID for any repeat capture.
+
+
+## Cross-platform — Pontes finality roadmap evidence
+
+| Evidence ID | Source / observation | Finding(s) | Disposition |
+|---|---|---|---|
+| CROSS-ECB-PONTES-ROADMAP-001 | Curated review of the ECB presentation “Pontes in motion”, dated 8 Dec 2026 | FND-CROSS-ECB-PONTES-001 | VERIFIED FACT about the contents of the official presentation only. It records initial Pontes finality in T2 RTGS and identifies finality in Eurosystem DLT as a planned mid-2027 enhancement. It is not an individual settlement record or proof that the planned enhancement has been delivered. PDF text was reviewed; screenshot and original-PDF archival were unavailable. |

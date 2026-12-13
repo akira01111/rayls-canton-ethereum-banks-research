@@ -61,9 +61,9 @@ A proposal milestone, press release or successful command is not independent tra
 - Workflow 1: partially adjudicated at source/document level; legal finality, liquidity/default arrangements, transaction-level evidence, and matched interbank comparison remain open.
 - Workflow 2: partially adjudicated at source/document level; SG collateral, repo, and stablecoin milestones remain separate, with duplicate and underlying transaction questions open.
 - Workflow 3: first-pass official-document adjudication recorded; production Daml settings, regulator access, Rayls CTS key custody/ACLs, and independent transaction checks remain open.
-- Source Register: 37 source IDs.
+- Source Register: 38 source IDs.
 - Findings Log: 19 adjudicated findings, each with a separate platform/component-specific detail file.
-- Evidence Register: 17 records (13 research-related + 2 historical RPC + 2 tooling tests), including W3-PRIMARY-DOCS-001.
+- Evidence Register: 18 records (14 research-related + 2 historical RPC + 2 tooling tests), including W3-PRIMARY-DOCS-001.
 - Workflow 1–2 raw evidence: 11 capture directories are hash-checked in the supplied transfer archive but are not committed to this branch.
 - Comparison Matrix: Workflow 1–2 and Workflow 3 documentation findings recorded; 13 dimensions remain partially open.
 - Rayls remains the third architectural reference; its components are distinct.
@@ -71,7 +71,7 @@ A proposal milestone, press release or successful command is not independent tra
 
 ## 6. Immediate work sequence
 
-1. Import the eight Workflow 1–2 source-capture directories and three SG evidence artifacts from the reviewed transfer archive in a separately reviewed change; their hashes were checked during transfer review.
+1. Complete sensitivity review of the ETH-JPMD HTML capture before importing its stdout; then import the remaining raw evidence directories from the transfer archive in a separately validated change.
 2. Restore exact CantonNews URL and archive the full Tokenomics outcome notice.
 3. Resolve whether the July and November SG disclosures refer to one or two collateral transactions.
 4. Search for completion evidence for SG agency/principal repo deliverables separately from the stablecoin milestone.
@@ -101,3 +101,8 @@ Every adjudicated finding is stored as one Markdown file under analysis/findings
 Each finding records the research question, claim, scope, Source IDs, Evidence IDs, observation, finding/classification, interpretation, limitations, confidence, reproduction guidance, banking implication, and related open questions. analysis/FINDINGS_LOG.md remains the master index. Use analysis/findings/TEMPLATE.md for new records.
 
 Never edit raw evidence to fit a conclusion; a hash proves byte integrity, not factual truth. Official announcements remain OFFICIAL CLAIMS unless underlying behavior is independently established.
+
+
+## 9. Content review corrections — 13 December 2026
+
+The 19 existing finding records were reviewed against their source/evidence indices. The seven Workflow 3/cross-cutting notes now state their direct observations. Canton audit access includes both relevant Canton privacy/AppDev source IDs. SG's collateral announcement is not treated as proof of Mainnet execution. The NRW.BANK/DZ BANK Ethereum transaction remains an issuer-reported public Ethereum example pending chain-level identification. Pontes' current T2 RTGS finality is distinguished from the mid-2027 Eurosystem DLT finality roadmap. See `research/reviews/RESEARCH_REVIEW_2026-12-13.md`.

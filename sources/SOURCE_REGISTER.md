@@ -59,6 +59,7 @@
 |---|---|---|
 | SRC-CROSS-001 | https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260921~e754847a7b.mt.html | ECB Pontes press release, 21 Sep 2026. Official description; no individual settlement record. |
 | SRC-CROSS-002 | https://www.dtcc.com/products-and-services/digital-assets/tokenization | DTCC Tokenization Service product documentation. Official claims; not volume/adoption evidence or independent legal advice. |
+| SRC-CROSS-003 | https://www.ecb.europa.eu/press/intro/events/shared/pdf/20261208/Pontes-in-motion.pdf | ECB presentation “Pontes in motion”, 8 Dec 2026, slides/pages 3–4 (deck numbering). Official roadmap; PDF text reviewed, but no screenshot or raw PDF archived. It records Eurosystem DLT finality as a mid-2027 enhancement. |
 
 ## Source-use rules
 
@@ -80,4 +81,4 @@
 - [Rayls component-specific finding notes](../analysis/findings/rayls/README.md)
 - [Cross-platform infrastructure findings](../analysis/findings/cross-platform/README.md)
 
-The register contains 37 source IDs at this checkpoint. This restructuring does not add, delete, or reclassify any source.
+The register contains 38 source IDs at this checkpoint. This restructuring does not add, delete, or reclassify any source.

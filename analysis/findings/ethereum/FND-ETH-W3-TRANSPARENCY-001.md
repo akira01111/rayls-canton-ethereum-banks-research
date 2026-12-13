@@ -7,15 +7,15 @@
 
 ## 1. Research question
 
-Who can observe confidential institutional transfers, and under what access conditions?
+What information is visible to public observers on ordinary Ethereum Mainnet transactions, and which privacy capabilities remain roadmap work?
 
 ## 2. Claim under examination
 
-Ethereum transaction docs identify fields including `from`, `to`, signature, nonce, value, optional input data and fee parameters, and describe transaction broadcast/state propagation. The privacy roadmap treats private reads/writes as ongoing priorities; it does not establish native confidentiality for ordinary Mainnet transactions.
+Ethereum transaction documentation identifies standard transaction fields such as `from`, `to`, signature, nonce, value, optional input data and fee parameters, and describes transaction broadcast and state propagation. The privacy roadmap lists private reads and writes as priorities; it is not evidence that ordinary Mainnet transactions already have native confidentiality.
 
 ## 3. Scope
 
-Ethereum Mainnet base-layer transaction/state model.
+Ethereum Mainnet base-layer transaction and state model. Privacy applications, private order flow, and Layer 2 systems are outside this finding.
 
 ## 4. Evidence
 
@@ -24,41 +24,41 @@ Ethereum Mainnet base-layer transaction/state model.
 
 ## 5. Observation
 
-The original master finding does not contain a separate Direct support field. The observation is limited to content described in the cited source(s) and evidence record; no additional observation has been inferred during restructuring.
+Ethereum's transaction documentation lists sender and recipient addresses, signature, nonce, value, optional input data and fee-related fields. It says transactions are broadcast to the network and state changes are propagated by validators. The privacy roadmap describes private reads and private writes as ongoing priorities rather than capabilities already native to ordinary Mainnet transactions.
 
 ## 6. Finding
 
-Ethereum transaction docs identify fields including `from`, `to`, signature, nonce, value, optional input data and fee parameters, and describe transaction broadcast/state propagation. The privacy roadmap treats private reads/writes as ongoing priorities; it does not establish native confidentiality for ordinary Mainnet transactions.
+Standard Ethereum Mainnet transaction fields and resulting on-chain state are publicly inspectable. Public addresses are pseudonymous: their visibility does not, by itself, reveal the legal identity of the person or institution controlling them.
 
 **Classification:** VERIFIED FACT (scoped to official documentation)
 
 ## 7. Interpretation
 
-Mainnet provides public transaction/state inspection by default; privacy systems must be assessed separately.
+Ethereum Mainnet prioritizes public verification. Confidential institutional activity requires separate application, cryptographic or network-layer arrangements; those arrangements should not be attributed to ordinary L1 transactions.
 
 ## 8. Limitations
 
-Base layer only, not every wallet, private order flow, L2 or application.
+This finding is about the base-layer transaction model and the cited roadmap. It does not assess every wallet, private order flow, Layer 2, privacy application, or off-chain relationship. A roadmap item is not proof of deployment.
 
 ## 9. Confidence
 
-High for standard L1 transaction structure.
+High for the documented structure of standard L1 transactions; no independent transaction sample is included in this evidence record.
 
 ## 10. Reproduction / verification
 
-Curated review of official documentation only; not a raw page archive, source-code audit, deployment audit, regulator-access test, or independent transaction test. Re-open the listed sources and verify exact sections, version, date, and context.
+Re-open SRC-ETH-001, SRC-ETH-006 and SRC-ETH-007. Compare the standard transaction field list and network propagation description with the privacy roadmap's stated work on private reads and writes.
 
 ## 11. Banking implication
 
-Assess which transaction/state information becomes publicly observable.
+A bank using ordinary Mainnet transactions should assume that standard transaction fields and resulting on-chain state can be inspected publicly. Identity attribution and off-chain data exposure require separate analysis.
 
 ## 12. Related records
 
 - **Evidence:** W3-PRIMARY-DOCS-001
 - **Sources:** SRC-ETH-001, SRC-ETH-006, SRC-ETH-007
-- **Open questions:** Q-W3-001; Q-RAY-001; Q-RAY-002 where relevant
+- **Open questions:** Q-W3-001
 - **Master index:** [FINDINGS_LOG.md](../../FINDINGS_LOG.md)
 
 ---
 
-*This per-finding record reorganizes the existing adjudication without changing its classification, confidence, scope, or evidentiary limits. It is not a new independent verification.*
+*Documentation-level finding only. It is not an independent transaction trace or identity-attribution exercise.*

@@ -1,6 +1,6 @@
 # Open Questions and Verification Gaps
 
-**Checkpoint:** 13 December 2026  
+**Checkpoint:** 13 December 2026 (reviewed and expanded)  
 Open questions must be testable. Do not silently convert an unresolved issue into a conclusion.
 
 ## Priority queue
@@ -89,3 +89,22 @@ Close a question only when the evidence and scope are explicit. Link any resulti
 - [Cross-platform infrastructure](findings/cross-platform/README.md)
 
 The migration does not close or downgrade any open question.
+
+
+### Q-ETH-NRW-001 — Can the NRW.BANK / DZ BANK public Ethereum transaction be independently identified on Mainnet?
+- **Project / area:** Ethereum, NRW.BANK tokenized eWpG bond.
+- **Why it matters:** The issuer describes a public Ethereum transaction, but the research has not independently inspected a transaction hash, chain ID or contract address.
+- **Known:** DZ BANK's 17 Nov 2026 announcement describes a market-neutral public blockchain Ethereum asset leg and Pontes central-bank-money cash settlement using DvP.
+- **Unknown:** Transaction hash, contract address, chain ID, block and independently verifiable connection to Ethereum Mainnet.
+- **Next step:** Inspect the linked transaction report for a transaction/contract locator; if none is published, seek a direct issuer or participant record. Do not infer Mainnet execution solely from the press-release wording.
+- **Evidence checked:** ETH-NRWBANK-PONTES-001; SRC-ETH-010.
+- **Priority:** Medium. **Status:** Open.
+
+### Q-CROSS-PONTES-001 — How are cash settlement and finality divided between Pontes, T2 RTGS and the Eurosystem DLT?
+- **Project / area:** ECB Pontes settlement infrastructure.
+- **Why it matters:** Central-bank-money cash settlement is not the same question as finality in the DLT asset ledger or legal discharge of the full DvP obligation.
+- **Known:** The ECB's 21 Sep 2026 launch announcement describes Pontes as enabling tokenized-asset transactions to settle in central bank money. Its 8 Dec 2026 presentation describes current settlement finality in T2 RTGS and plans finality with tokenized central bank money in the Eurosystem DLT for mid-2027.
+- **Unknown:** The detailed legal/operational rulebook, participant-specific integration and how the finality model applies to individual asset-ledger transactions.
+- **Next step:** Obtain Pontes operating documentation and a transaction-specific settlement record; re-check the ECB's mid-2027 enhancement after implementation rather than treating the roadmap as live.
+- **Evidence checked:** CROSS-ECB-PONTES-001; CROSS-ECB-PONTES-ROADMAP-001; SRC-CROSS-001; SRC-CROSS-003.
+- **Priority:** High. **Status:** Partially documented; remains open.

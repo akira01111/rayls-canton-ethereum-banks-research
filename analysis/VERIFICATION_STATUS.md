@@ -1,6 +1,6 @@
 # Verification Status
 
-**Last updated:** 2026-12-13  
+**Last updated:** 2026-12-13 (content review)  
 **Overall status:** Workflows 1 and 2 remain partially adjudicated at source/document level. Workflow 3 has a first-pass official-document adjudication; deployment-specific verification and independent transaction checks remain incomplete. Evidence-byte migration remains incomplete.
 
 ## Tracker
@@ -54,3 +54,20 @@ Mark a check COMPLETE only after its source, method, environment, scope, output,
 - Raw evidence transfer: 11 Workflow 1–2 directories passed recorded transfer-archive integrity checks, but raw bytes remain outside this Git branch. See evidence/RAW_EVIDENCE_IMPORT_STATUS.md.
 
 The per-platform files are a navigation and traceability change. They do not promote findings, close open questions, or claim new production verification.
+
+
+## 13 December 2026 — content review corrections
+
+- Reviewed all 19 detailed finding records against the master Findings Log, Evidence Register, Source Register and the evidence notes.
+- Rewrote the seven Workflow 3/cross-cutting records to include the actual observations recorded in W3-PRIMARY-DOCS-001 and question-specific research prompts.
+- Added SRC-CAN-013 to the Canton audit finding because the AppDev privacy comparison supports the observer/metadata boundary.
+- Tightened SG collateral and NRW.BANK network-identity language; neither finding now claims independently verified Mainnet execution.
+- Added the ECB 8 Dec 2026 Pontes roadmap source and evidence note. The finding now distinguishes current T2 RTGS finality from planned mid-2027 finality in Eurosystem DLT.
+- Added Q-ETH-NRW-001 and Q-CROSS-PONTES-001. Both remain open.
+- Identified key-like client-side configuration fields in the ETH-JPMD raw page capture. That stdout file is withheld from repository import until its sensitivity is classified. No field values are reproduced.
+- **Source Register:** 38 source IDs.
+- **Evidence Register:** 18 records (14 research-related, two historical RPC snapshots, two tooling smoke tests).
+- **Independent bank-workflow transaction observation:** NOT YET ESTABLISHED.
+- **Raw evidence:** 11 directories remain in the transfer archive; ETH-JPMD stdout is on hold pending security review. No raw evidence bytes were altered or imported in this correction.
+
+This is a content and source-traceability review. It does not close open questions, verify production deployments, or make the repository PR-ready by itself.
