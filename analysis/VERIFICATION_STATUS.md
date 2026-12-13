@@ -45,9 +45,9 @@ Mark a check COMPLETE only after its source, method, environment, scope, output,
 
 ## 13 December 2026 — structural migration checkpoint
 
-- Source Register: 37 source IDs.
+- Source Register: 38 source IDs.
 - Findings Log: 19 findings, each with a separate detail file under analysis/findings/.
-- Evidence Register: 17 records (13 research-related, two historical RPC snapshots, two tooling smoke tests), including W3-PRIMARY-DOCS-001.
+- Evidence Register: 18 records (14 research-related, two historical RPC snapshots, two tooling smoke tests), including W3-PRIMARY-DOCS-001 and CROSS-ECB-PONTES-ROADMAP-001.
 - Workflow 1 and 2 remain partially adjudicated at source/document level; legal finality, liquidity/default arrangements, underlying settlement records, and matched comparisons remain open.
 - Workflow 3 remains partially adjudicated at documentation level. Production configuration and independent tests remain open.
 - Independent banking-workflow on-chain observation: NOT YET ESTABLISHED.
